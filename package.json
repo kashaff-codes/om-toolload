@@ -10,9 +10,11 @@
   },
   "scripts": {
     "build:cases": "tsx scripts/build-cases.ts",
+    "build:cases:long": "tsx scripts/build-cases.ts --long",
     "build:audit": "tsx scripts/build-audit.ts",
     "audit:scorers": "tsx src/audit.ts",
     "bench": "tsx src/run.ts",
+    "bench:long": "tsx src/run.ts --long",
     "bench:fix": "tsx src/run.ts --conditions C5,C6",
     "report": "tsx src/report.ts",
     "spike": "tsx scripts/spike.ts",

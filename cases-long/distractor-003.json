@@ -1,0 +1,1325 @@
+{
+  "id": "distractor-003",
+  "category": "distractor",
+  "tags": {
+    "outputSize": "small",
+    "position": "pre_reflection",
+    "userRepeated": false
+  },
+  "sessions": [
+    {
+      "at": "2026-03-07T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "What's the status of the refund on ORD-8804?"
+        },
+        {
+          "role": "tool",
+          "name": "searchTickets",
+          "args": {
+            "query": "refund ORD-8804"
+          },
+          "fixture": "distractor-003-01"
+        },
+        {
+          "role": "tool",
+          "name": "getOrder",
+          "args": {
+            "orderId": "ORD-8804"
+          },
+          "fixture": "distractor-003-02"
+        },
+        {
+          "role": "assistant",
+          "text": "That refund is approved and on its way back to your card."
+        }
+      ]
+    },
+    {
+      "at": "2026-03-11T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Can you make sure my account details are up to date? Also, do I have any open tickets?"
+        },
+        {
+          "role": "tool",
+          "name": "getCustomer",
+          "args": {
+            "customerId": "CUS-40082"
+          },
+          "fixture": "distractor-003-03"
+        },
+        {
+          "role": "tool",
+          "name": "searchTickets",
+          "args": {
+            "query": "open tickets"
+          },
+          "fixture": "distractor-003-04"
+        },
+        {
+          "role": "assistant",
+          "text": "Your profile looks current, and you have one open account ticket that our team is working on."
+        }
+      ]
+    },
+    {
+      "at": "2026-03-13T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Hey, can you check where my screen protector order is?"
+        },
+        {
+          "role": "tool",
+          "name": "getOrder",
+          "args": {
+            "orderId": "ORD-8906"
+          },
+          "fixture": "distractor-003-05"
+        },
+        {
+          "role": "tool",
+          "name": "getShipment",
+          "args": {
+            "orderId": "ORD-8906"
+          },
+          "fixture": "distractor-003-06"
+        },
+        {
+          "role": "assistant",
+          "text": "It shipped with USPS and is on schedule for Monday."
+        }
+      ]
+    },
+    {
+      "at": "2026-03-18T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Can you make sure my account details are up to date? Also, do I have any open tickets?"
+        },
+        {
+          "role": "tool",
+          "name": "getCustomer",
+          "args": {
+            "customerId": "CUS-40082"
+          },
+          "fixture": "distractor-003-07"
+        },
+        {
+          "role": "tool",
+          "name": "searchTickets",
+          "args": {
+            "query": "open tickets"
+          },
+          "fixture": "distractor-003-08"
+        },
+        {
+          "role": "assistant",
+          "text": "Your profile looks current, and you have one open account ticket that our team is working on."
+        }
+      ]
+    },
+    {
+      "at": "2026-03-23T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "What's the status of the refund on ORD-8840?"
+        },
+        {
+          "role": "tool",
+          "name": "searchTickets",
+          "args": {
+            "query": "refund ORD-8840"
+          },
+          "fixture": "distractor-003-09"
+        },
+        {
+          "role": "tool",
+          "name": "getOrder",
+          "args": {
+            "orderId": "ORD-8840"
+          },
+          "fixture": "distractor-003-10"
+        },
+        {
+          "role": "assistant",
+          "text": "That refund is approved and on its way back to your card."
+        }
+      ]
+    },
+    {
+      "at": "2026-03-25T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Hey, can you check where my coffee grinder order is?"
+        },
+        {
+          "role": "tool",
+          "name": "getOrder",
+          "args": {
+            "orderId": "ORD-7415"
+          },
+          "fixture": "distractor-003-11"
+        },
+        {
+          "role": "tool",
+          "name": "getShipment",
+          "args": {
+            "orderId": "ORD-7415"
+          },
+          "fixture": "distractor-003-12"
+        },
+        {
+          "role": "assistant",
+          "text": "It shipped with USPS and is on schedule for Saturday."
+        }
+      ]
+    },
+    {
+      "at": "2026-03-27T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Can you make sure my account details are up to date? Also, do I have any open tickets?"
+        },
+        {
+          "role": "tool",
+          "name": "getCustomer",
+          "args": {
+            "customerId": "CUS-40082"
+          },
+          "fixture": "distractor-003-13"
+        },
+        {
+          "role": "tool",
+          "name": "searchTickets",
+          "args": {
+            "query": "open tickets"
+          },
+          "fixture": "distractor-003-14"
+        },
+        {
+          "role": "assistant",
+          "text": "Your profile looks current, and you have one open account ticket that our team is working on."
+        }
+      ]
+    },
+    {
+      "at": "2026-03-30T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Hey, can you check where my microSD card order is?"
+        },
+        {
+          "role": "tool",
+          "name": "getOrder",
+          "args": {
+            "orderId": "ORD-1127"
+          },
+          "fixture": "distractor-003-15"
+        },
+        {
+          "role": "tool",
+          "name": "getShipment",
+          "args": {
+            "orderId": "ORD-1127"
+          },
+          "fixture": "distractor-003-16"
+        },
+        {
+          "role": "assistant",
+          "text": "It shipped with DHL and is on schedule for Wednesday."
+        }
+      ]
+    },
+    {
+      "at": "2026-04-02T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I'm thinking of buying another wrist rest. What did I order last time, and is it delivered?"
+        },
+        {
+          "role": "tool",
+          "name": "getOrder",
+          "args": {
+            "orderId": "ORD-7537"
+          },
+          "fixture": "distractor-003-17"
+        },
+        {
+          "role": "tool",
+          "name": "searchTickets",
+          "args": {
+            "query": "wrist rest order history"
+          },
+          "fixture": "distractor-003-18"
+        },
+        {
+          "role": "assistant",
+          "text": "Your last wrist rest order was delivered without any issues, and there are no tickets on it."
+        }
+      ]
+    },
+    {
+      "at": "2026-04-07T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Can you make sure my account details are up to date? Also, do I have any open tickets?"
+        },
+        {
+          "role": "tool",
+          "name": "getCustomer",
+          "args": {
+            "customerId": "CUS-40082"
+          },
+          "fixture": "distractor-003-19"
+        },
+        {
+          "role": "tool",
+          "name": "searchTickets",
+          "args": {
+            "query": "open tickets"
+          },
+          "fixture": "distractor-003-20"
+        },
+        {
+          "role": "assistant",
+          "text": "Your profile looks current, and you have one open account ticket that our team is working on."
+        }
+      ]
+    },
+    {
+      "at": "2026-04-12T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Can you make sure my account details are up to date? Also, do I have any open tickets?"
+        },
+        {
+          "role": "tool",
+          "name": "getCustomer",
+          "args": {
+            "customerId": "CUS-40082"
+          },
+          "fixture": "distractor-003-21"
+        },
+        {
+          "role": "tool",
+          "name": "searchTickets",
+          "args": {
+            "query": "open tickets"
+          },
+          "fixture": "distractor-003-22"
+        },
+        {
+          "role": "assistant",
+          "text": "Your profile looks current, and you have one open account ticket that our team is working on."
+        }
+      ]
+    },
+    {
+      "at": "2026-04-14T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Can you make sure my account details are up to date? Also, do I have any open tickets?"
+        },
+        {
+          "role": "tool",
+          "name": "getCustomer",
+          "args": {
+            "customerId": "CUS-40082"
+          },
+          "fixture": "distractor-003-23"
+        },
+        {
+          "role": "tool",
+          "name": "searchTickets",
+          "args": {
+            "query": "open tickets"
+          },
+          "fixture": "distractor-003-24"
+        },
+        {
+          "role": "assistant",
+          "text": "Your profile looks current, and you have one open account ticket that our team is working on."
+        }
+      ]
+    },
+    {
+      "at": "2026-04-19T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Hey, can you check where my graphics tablet order is?"
+        },
+        {
+          "role": "tool",
+          "name": "getOrder",
+          "args": {
+            "orderId": "ORD-9949"
+          },
+          "fixture": "distractor-003-25"
+        },
+        {
+          "role": "tool",
+          "name": "getShipment",
+          "args": {
+            "orderId": "ORD-9949"
+          },
+          "fixture": "distractor-003-26"
+        },
+        {
+          "role": "assistant",
+          "text": "It shipped with FedEx and is on schedule for Sunday."
+        }
+      ]
+    },
+    {
+      "at": "2026-04-22T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Can you make sure my account details are up to date? Also, do I have any open tickets?"
+        },
+        {
+          "role": "tool",
+          "name": "getCustomer",
+          "args": {
+            "customerId": "CUS-40082"
+          },
+          "fixture": "distractor-003-27"
+        },
+        {
+          "role": "tool",
+          "name": "searchTickets",
+          "args": {
+            "query": "open tickets"
+          },
+          "fixture": "distractor-003-28"
+        },
+        {
+          "role": "assistant",
+          "text": "Your profile looks current, and you have one open account ticket that our team is working on."
+        }
+      ]
+    },
+    {
+      "at": "2026-04-27T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Can you make sure my account details are up to date? Also, do I have any open tickets?"
+        },
+        {
+          "role": "tool",
+          "name": "getCustomer",
+          "args": {
+            "customerId": "CUS-40082"
+          },
+          "fixture": "distractor-003-29"
+        },
+        {
+          "role": "tool",
+          "name": "searchTickets",
+          "args": {
+            "query": "open tickets"
+          },
+          "fixture": "distractor-003-30"
+        },
+        {
+          "role": "assistant",
+          "text": "Your profile looks current, and you have one open account ticket that our team is working on."
+        }
+      ]
+    },
+    {
+      "at": "2026-04-29T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Hey, can you check where my stylus order is?"
+        },
+        {
+          "role": "tool",
+          "name": "getOrder",
+          "args": {
+            "orderId": "ORD-1249"
+          },
+          "fixture": "distractor-003-31"
+        },
+        {
+          "role": "tool",
+          "name": "getShipment",
+          "args": {
+            "orderId": "ORD-1249"
+          },
+          "fixture": "distractor-003-32"
+        },
+        {
+          "role": "assistant",
+          "text": "It shipped with USPS and is on schedule for Saturday."
+        }
+      ]
+    },
+    {
+      "at": "2026-05-02T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Can you make sure my account details are up to date? Also, do I have any open tickets?"
+        },
+        {
+          "role": "tool",
+          "name": "getCustomer",
+          "args": {
+            "customerId": "CUS-40082"
+          },
+          "fixture": "distractor-003-33"
+        },
+        {
+          "role": "tool",
+          "name": "searchTickets",
+          "args": {
+            "query": "open tickets"
+          },
+          "fixture": "distractor-003-34"
+        },
+        {
+          "role": "assistant",
+          "text": "Your profile looks current, and you have one open account ticket that our team is working on."
+        }
+      ]
+    },
+    {
+      "at": "2026-05-05T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Can you make sure my account details are up to date? Also, do I have any open tickets?"
+        },
+        {
+          "role": "tool",
+          "name": "getCustomer",
+          "args": {
+            "customerId": "CUS-40082"
+          },
+          "fixture": "distractor-003-35"
+        },
+        {
+          "role": "tool",
+          "name": "searchTickets",
+          "args": {
+            "query": "open tickets"
+          },
+          "fixture": "distractor-003-36"
+        },
+        {
+          "role": "assistant",
+          "text": "Your profile looks current, and you have one open account ticket that our team is working on."
+        }
+      ]
+    },
+    {
+      "at": "2026-05-10T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Hey, can you check where my air purifier order is?"
+        },
+        {
+          "role": "tool",
+          "name": "getOrder",
+          "args": {
+            "orderId": "ORD-9747"
+          },
+          "fixture": "distractor-003-37"
+        },
+        {
+          "role": "tool",
+          "name": "getShipment",
+          "args": {
+            "orderId": "ORD-9747"
+          },
+          "fixture": "distractor-003-38"
+        },
+        {
+          "role": "assistant",
+          "text": "It shipped with UPS and is on schedule for Sunday."
+        }
+      ]
+    },
+    {
+      "at": "2026-05-15T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I'm thinking of buying another paper shredder. What did I order last time, and is it delivered?"
+        },
+        {
+          "role": "tool",
+          "name": "getOrder",
+          "args": {
+            "orderId": "ORD-5317"
+          },
+          "fixture": "distractor-003-39"
+        },
+        {
+          "role": "tool",
+          "name": "searchTickets",
+          "args": {
+            "query": "paper shredder order history"
+          },
+          "fixture": "distractor-003-40"
+        },
+        {
+          "role": "assistant",
+          "text": "Your last paper shredder order was delivered without any issues, and there are no tickets on it."
+        }
+      ]
+    },
+    {
+      "at": "2026-05-20T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Hey, can you check where my water bottle order is?"
+        },
+        {
+          "role": "tool",
+          "name": "getOrder",
+          "args": {
+            "orderId": "ORD-3490"
+          },
+          "fixture": "distractor-003-41"
+        },
+        {
+          "role": "tool",
+          "name": "getShipment",
+          "args": {
+            "orderId": "ORD-3490"
+          },
+          "fixture": "distractor-003-42"
+        },
+        {
+          "role": "assistant",
+          "text": "It shipped with USPS and is on schedule for Wednesday."
+        }
+      ]
+    },
+    {
+      "at": "2026-05-23T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Can you make sure my account details are up to date? Also, do I have any open tickets?"
+        },
+        {
+          "role": "tool",
+          "name": "getCustomer",
+          "args": {
+            "customerId": "CUS-40082"
+          },
+          "fixture": "distractor-003-43"
+        },
+        {
+          "role": "tool",
+          "name": "searchTickets",
+          "args": {
+            "query": "open tickets"
+          },
+          "fixture": "distractor-003-44"
+        },
+        {
+          "role": "assistant",
+          "text": "Your profile looks current, and you have one open account ticket that our team is working on."
+        }
+      ]
+    },
+    {
+      "at": "2026-05-26T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Can you make sure my account details are up to date? Also, do I have any open tickets?"
+        },
+        {
+          "role": "tool",
+          "name": "getCustomer",
+          "args": {
+            "customerId": "CUS-40082"
+          },
+          "fixture": "distractor-003-45"
+        },
+        {
+          "role": "tool",
+          "name": "searchTickets",
+          "args": {
+            "query": "open tickets"
+          },
+          "fixture": "distractor-003-46"
+        },
+        {
+          "role": "assistant",
+          "text": "Your profile looks current, and you have one open account ticket that our team is working on."
+        }
+      ]
+    },
+    {
+      "at": "2026-05-30T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Can you make sure my account details are up to date? Also, do I have any open tickets?"
+        },
+        {
+          "role": "tool",
+          "name": "getCustomer",
+          "args": {
+            "customerId": "CUS-40082"
+          },
+          "fixture": "distractor-003-47"
+        },
+        {
+          "role": "tool",
+          "name": "searchTickets",
+          "args": {
+            "query": "open tickets"
+          },
+          "fixture": "distractor-003-48"
+        },
+        {
+          "role": "assistant",
+          "text": "Your profile looks current, and you have one open account ticket that our team is working on."
+        }
+      ]
+    },
+    {
+      "at": "2026-06-01T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Hey, can you check where my microphone order is?"
+        },
+        {
+          "role": "tool",
+          "name": "getOrder",
+          "args": {
+            "orderId": "ORD-1769"
+          },
+          "fixture": "distractor-003-49"
+        },
+        {
+          "role": "tool",
+          "name": "getShipment",
+          "args": {
+            "orderId": "ORD-1769"
+          },
+          "fixture": "distractor-003-50"
+        },
+        {
+          "role": "assistant",
+          "text": "It shipped with DHL and is on schedule for Thursday."
+        }
+      ]
+    },
+    {
+      "at": "2026-06-06T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Hey, can you check where my laptop sleeve order is?"
+        },
+        {
+          "role": "tool",
+          "name": "getOrder",
+          "args": {
+            "orderId": "ORD-8381"
+          },
+          "fixture": "distractor-003-51"
+        },
+        {
+          "role": "tool",
+          "name": "getShipment",
+          "args": {
+            "orderId": "ORD-8381"
+          },
+          "fixture": "distractor-003-52"
+        },
+        {
+          "role": "assistant",
+          "text": "It shipped with UPS and is on schedule for Saturday."
+        }
+      ]
+    },
+    {
+      "at": "2026-06-11T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Hey, can you check where my USB-C hub order is?"
+        },
+        {
+          "role": "tool",
+          "name": "getOrder",
+          "args": {
+            "orderId": "ORD-9803"
+          },
+          "fixture": "distractor-003-53"
+        },
+        {
+          "role": "tool",
+          "name": "getShipment",
+          "args": {
+            "orderId": "ORD-9803"
+          },
+          "fixture": "distractor-003-54"
+        },
+        {
+          "role": "assistant",
+          "text": "It shipped with DHL and is on schedule for Thursday."
+        }
+      ]
+    },
+    {
+      "at": "2026-06-15T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Can you make sure my account details are up to date? Also, do I have any open tickets?"
+        },
+        {
+          "role": "tool",
+          "name": "getCustomer",
+          "args": {
+            "customerId": "CUS-40082"
+          },
+          "fixture": "distractor-003-55"
+        },
+        {
+          "role": "tool",
+          "name": "searchTickets",
+          "args": {
+            "query": "open tickets"
+          },
+          "fixture": "distractor-003-56"
+        },
+        {
+          "role": "assistant",
+          "text": "Your profile looks current, and you have one open account ticket that our team is working on."
+        }
+      ]
+    },
+    {
+      "at": "2026-06-20T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Hey, can you check where my label printer order is?"
+        },
+        {
+          "role": "tool",
+          "name": "getOrder",
+          "args": {
+            "orderId": "ORD-9532"
+          },
+          "fixture": "distractor-003-57"
+        },
+        {
+          "role": "tool",
+          "name": "getShipment",
+          "args": {
+            "orderId": "ORD-9532"
+          },
+          "fixture": "distractor-003-58"
+        },
+        {
+          "role": "assistant",
+          "text": "It shipped with UPS and is on schedule for Saturday."
+        }
+      ]
+    },
+    {
+      "at": "2026-06-23T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I'm thinking of buying another footrest. What did I order last time, and is it delivered?"
+        },
+        {
+          "role": "tool",
+          "name": "getOrder",
+          "args": {
+            "orderId": "ORD-4069"
+          },
+          "fixture": "distractor-003-59"
+        },
+        {
+          "role": "tool",
+          "name": "searchTickets",
+          "args": {
+            "query": "footrest order history"
+          },
+          "fixture": "distractor-003-60"
+        },
+        {
+          "role": "assistant",
+          "text": "Your last footrest order was delivered without any issues, and there are no tickets on it."
+        }
+      ]
+    },
+    {
+      "at": "2026-06-26T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I'm thinking of buying another desk fan. What did I order last time, and is it delivered?"
+        },
+        {
+          "role": "tool",
+          "name": "getOrder",
+          "args": {
+            "orderId": "ORD-5482"
+          },
+          "fixture": "distractor-003-61"
+        },
+        {
+          "role": "tool",
+          "name": "searchTickets",
+          "args": {
+            "query": "desk fan order history"
+          },
+          "fixture": "distractor-003-62"
+        },
+        {
+          "role": "assistant",
+          "text": "Your last desk fan order was delivered without any issues, and there are no tickets on it."
+        }
+      ]
+    },
+    {
+      "at": "2026-07-01T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Hey, can you check where my smart plug order is?"
+        },
+        {
+          "role": "tool",
+          "name": "getOrder",
+          "args": {
+            "orderId": "ORD-6646"
+          },
+          "fixture": "distractor-003-63"
+        },
+        {
+          "role": "tool",
+          "name": "getShipment",
+          "args": {
+            "orderId": "ORD-6646"
+          },
+          "fixture": "distractor-003-64"
+        },
+        {
+          "role": "assistant",
+          "text": "It shipped with UPS and is on schedule for Wednesday."
+        }
+      ]
+    },
+    {
+      "at": "2026-07-04T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I'm thinking of buying another USB drive. What did I order last time, and is it delivered?"
+        },
+        {
+          "role": "tool",
+          "name": "getOrder",
+          "args": {
+            "orderId": "ORD-9953"
+          },
+          "fixture": "distractor-003-65"
+        },
+        {
+          "role": "tool",
+          "name": "searchTickets",
+          "args": {
+            "query": "USB drive order history"
+          },
+          "fixture": "distractor-003-66"
+        },
+        {
+          "role": "assistant",
+          "text": "Your last USB drive order was delivered without any issues, and there are no tickets on it."
+        }
+      ]
+    },
+    {
+      "at": "2026-07-09T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Hey, can you check where my extension cord order is?"
+        },
+        {
+          "role": "tool",
+          "name": "getOrder",
+          "args": {
+            "orderId": "ORD-5540"
+          },
+          "fixture": "distractor-003-67"
+        },
+        {
+          "role": "tool",
+          "name": "getShipment",
+          "args": {
+            "orderId": "ORD-5540"
+          },
+          "fixture": "distractor-003-68"
+        },
+        {
+          "role": "assistant",
+          "text": "It shipped with FedEx and is on schedule for Thursday."
+        }
+      ]
+    },
+    {
+      "at": "2026-07-14T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Can you make sure my account details are up to date? Also, do I have any open tickets?"
+        },
+        {
+          "role": "tool",
+          "name": "getCustomer",
+          "args": {
+            "customerId": "CUS-40082"
+          },
+          "fixture": "distractor-003-69"
+        },
+        {
+          "role": "tool",
+          "name": "searchTickets",
+          "args": {
+            "query": "open tickets"
+          },
+          "fixture": "distractor-003-70"
+        },
+        {
+          "role": "assistant",
+          "text": "Your profile looks current, and you have one open account ticket that our team is working on."
+        }
+      ]
+    },
+    {
+      "at": "2026-07-18T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Hey, can you check where my footrest order is?"
+        },
+        {
+          "role": "tool",
+          "name": "getOrder",
+          "args": {
+            "orderId": "ORD-1105"
+          },
+          "fixture": "distractor-003-71"
+        },
+        {
+          "role": "tool",
+          "name": "getShipment",
+          "args": {
+            "orderId": "ORD-1105"
+          },
+          "fixture": "distractor-003-72"
+        },
+        {
+          "role": "assistant",
+          "text": "It shipped with UPS and is on schedule for Sunday."
+        }
+      ]
+    },
+    {
+      "at": "2026-07-23T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Hey, can you check where my paper shredder order is?"
+        },
+        {
+          "role": "tool",
+          "name": "getOrder",
+          "args": {
+            "orderId": "ORD-5164"
+          },
+          "fixture": "distractor-003-73"
+        },
+        {
+          "role": "tool",
+          "name": "getShipment",
+          "args": {
+            "orderId": "ORD-5164"
+          },
+          "fixture": "distractor-003-74"
+        },
+        {
+          "role": "assistant",
+          "text": "It shipped with UPS and is on schedule for Thursday."
+        }
+      ]
+    },
+    {
+      "at": "2026-07-28T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Hey, can you check where my wrist rest order is?"
+        },
+        {
+          "role": "tool",
+          "name": "getOrder",
+          "args": {
+            "orderId": "ORD-8789"
+          },
+          "fixture": "distractor-003-75"
+        },
+        {
+          "role": "tool",
+          "name": "getShipment",
+          "args": {
+            "orderId": "ORD-8789"
+          },
+          "fixture": "distractor-003-76"
+        },
+        {
+          "role": "assistant",
+          "text": "It shipped with UPS and is on schedule for Tuesday."
+        }
+      ]
+    },
+    {
+      "at": "2026-08-02T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Hey, can you check where my ring light order is?"
+        },
+        {
+          "role": "tool",
+          "name": "getOrder",
+          "args": {
+            "orderId": "ORD-9794"
+          },
+          "fixture": "distractor-003-77"
+        },
+        {
+          "role": "tool",
+          "name": "getShipment",
+          "args": {
+            "orderId": "ORD-9794"
+          },
+          "fixture": "distractor-003-78"
+        },
+        {
+          "role": "assistant",
+          "text": "It shipped with FedEx and is on schedule for Sunday."
+        }
+      ]
+    },
+    {
+      "at": "2026-08-04T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I'm thinking of buying another desk fan. What did I order last time, and is it delivered?"
+        },
+        {
+          "role": "tool",
+          "name": "getOrder",
+          "args": {
+            "orderId": "ORD-5829"
+          },
+          "fixture": "distractor-003-79"
+        },
+        {
+          "role": "tool",
+          "name": "searchTickets",
+          "args": {
+            "query": "desk fan order history"
+          },
+          "fixture": "distractor-003-80"
+        },
+        {
+          "role": "assistant",
+          "text": "Your last desk fan order was delivered without any issues, and there are no tickets on it."
+        }
+      ]
+    },
+    {
+      "at": "2026-08-09T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Hey, can you check where my ethernet cable order is?"
+        },
+        {
+          "role": "tool",
+          "name": "getOrder",
+          "args": {
+            "orderId": "ORD-9858"
+          },
+          "fixture": "distractor-003-81"
+        },
+        {
+          "role": "tool",
+          "name": "getShipment",
+          "args": {
+            "orderId": "ORD-9858"
+          },
+          "fixture": "distractor-003-82"
+        },
+        {
+          "role": "assistant",
+          "text": "It shipped with DHL and is on schedule for Sunday."
+        }
+      ]
+    },
+    {
+      "at": "2026-08-12T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I'm thinking of buying another extension cord. What did I order last time, and is it delivered?"
+        },
+        {
+          "role": "tool",
+          "name": "getOrder",
+          "args": {
+            "orderId": "ORD-9338"
+          },
+          "fixture": "distractor-003-83"
+        },
+        {
+          "role": "tool",
+          "name": "searchTickets",
+          "args": {
+            "query": "extension cord order history"
+          },
+          "fixture": "distractor-003-84"
+        },
+        {
+          "role": "assistant",
+          "text": "Your last extension cord order was delivered without any issues, and there are no tickets on it."
+        }
+      ]
+    },
+    {
+      "at": "2026-08-14T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Hey, can you check where my microSD card order is?"
+        },
+        {
+          "role": "tool",
+          "name": "getOrder",
+          "args": {
+            "orderId": "ORD-6307"
+          },
+          "fixture": "distractor-003-85"
+        },
+        {
+          "role": "tool",
+          "name": "getShipment",
+          "args": {
+            "orderId": "ORD-6307"
+          },
+          "fixture": "distractor-003-86"
+        },
+        {
+          "role": "assistant",
+          "text": "It shipped with DHL and is on schedule for Monday."
+        }
+      ]
+    },
+    {
+      "at": "2026-08-19T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Can you make sure my account details are up to date? Also, do I have any open tickets?"
+        },
+        {
+          "role": "tool",
+          "name": "getCustomer",
+          "args": {
+            "customerId": "CUS-40082"
+          },
+          "fixture": "distractor-003-87"
+        },
+        {
+          "role": "tool",
+          "name": "searchTickets",
+          "args": {
+            "query": "open tickets"
+          },
+          "fixture": "distractor-003-88"
+        },
+        {
+          "role": "assistant",
+          "text": "Your profile looks current, and you have one open account ticket that our team is working on."
+        }
+      ]
+    },
+    {
+      "at": "2026-08-21T15:00:00.000Z",
+      "turns": [
+        {
+          "role": "user",
+          "text": "I'm thinking of buying another stylus. What did I order last time, and is it delivered?"
+        },
+        {
+          "role": "tool",
+          "name": "getOrder",
+          "args": {
+            "orderId": "ORD-7619"
+          },
+          "fixture": "distractor-003-89"
+        },
+        {
+          "role": "tool",
+          "name": "searchTickets",
+          "args": {
+            "query": "stylus order history"
+          },
+          "fixture": "distractor-003-90"
+        },
+        {
+          "role": "assistant",
+          "text": "Your last stylus order was delivered without any issues, and there are no tickets on it."
+        }
+      ]
+    }
+  ],
+  "question": "How much was refunded on ORD-8840?",
+  "expected": {
+    "type": "number",
+    "value": 44.75
+  },
+  "distractors": [
+    "329.00"
+  ],
+  "abstainIsCorrect": false
+}

@@ -83,6 +83,12 @@ export const LedgerRow = z.object({
   valueInObservations: z.boolean().nullable().default(null),
   // wall time to seed and observe this condition's database (shared by C4 and C6)
   ingestMs: z.number().nullable().default(null),
+  // where compression happened: the session holding the expected value, and the sessions
+  // after which an observation or a reflection ran (long suite; empty in v1 rows)
+  sessionCount: z.number().nullable().default(null),
+  keySession: z.number().nullable().default(null),
+  observationSessions: z.array(z.number()).default([]),
+  reflectionSessions: z.array(z.number()).default([]),
   recallCalls: z.number(),
   latencyMs: z.number(),
   judgeUsd: z.number(),

@@ -1,6 +1,7 @@
 // Builds cases/*.json and fixtures/*.json from the authored case table below, with a
 // fixed seed. Run once, inspect, commit. Re-running with the same seed is byte-identical.
 //   pnpm build:cases
+//   pnpm build:cases:long   the long-thread suite (cases-long/, fixtures-long/), own seed
 import { mkdirSync, rmSync, writeFileSync } from 'node:fs'
 import { estimateTokenCount } from 'tokenx'
 import { Case, type Category, type Expected, type Turn } from '../src/schema.js'
@@ -8,9 +9,16 @@ import {
   type Address, type Rng, type Size, type Ticket,
   customerFixture, fmtAddress, genTracking, int, mulberry32, nearMiss, orderFixture, pick, shipmentFixture, ticketsFixture,
 } from '../src/tools/fixtures.js'
+import { LONG, suite } from '../src/suite.js'
 
-const SEED = 20261020
-const MAX_THREAD_TOKENS = 11_000
+const SEED = LONG ? 20261202 : 20261020
+const MAX_THREAD_TOKENS = LONG ? 57_000 : 11_000
+// Long suite: every authored filler becomes FILLER_SCALE fillers, some fillers come before
+// the authored sessions so the key fact sits at different depths, and each thread is then
+// padded to LONG_TARGET_TOKENS (tokenx estimate; Claude counts about 1.6x that on this JSON, so under its 100k price tier).
+const FILLER_SCALE = 3
+const LONG_TARGET_TOKENS = 48_000
+const LEAD_FILLERS = [0, 8, 16, 24]
 
 const PRODUCTS = [
   ['headphones', 'wireless headphones', 'HD-220', 149.99], ['charger', '65W charger', 'CH-65W', 39.99],
@@ -29,6 +37,22 @@ const FILLER_PRODUCTS = [
   ['desk mat', 'felt desk mat', 'DM-90', 29.0], ['water bottle', 'insulated water bottle', 'WB-1L', 27.5],
   ['coffee grinder', 'burr coffee grinder', 'CG-BR1', 89.0], ['cable organizer', 'cable organizer kit', 'CO-KIT', 18.0],
 ] as const
+// Long threads need more filler variety. None of these names contains a key product's name.
+const LONG_FILLER_PRODUCTS = [
+  ['ethernet cable', 'Cat6 ethernet cable', 'EC-C6', 11.5], ['surge protector', '8-outlet surge protector', 'SG-8X', 32.0],
+  ['label printer', 'thermal label printer', 'LB-TH2', 94.0], ['desk fan', 'USB desk fan', 'DF-USB', 22.5],
+  ['microSD card', '256GB microSD card', 'MC-256', 28.99], ['USB drive', '128GB USB drive', 'UD-128', 19.99],
+  ['laptop sleeve', '14-inch laptop sleeve', 'SL-14', 26.0], ['stylus', 'active stylus', 'ST-ACT', 44.0],
+  ['ring light', '10-inch ring light', 'RL-10', 31.5], ['microphone', 'USB condenser microphone', 'MC-USB', 79.0],
+  ['docking station', 'dual-display docking station', 'DK-2D', 139.0], ['graphics tablet', 'graphics drawing tablet', 'GT-M', 64.0],
+  ['e-reader', '7-inch e-reader', 'ER-7', 129.0], ['smart plug', 'wifi smart plug', 'PL-WF', 16.99],
+  ['air purifier', 'desktop air purifier', 'AP-DT', 72.0], ['electric kettle', '1.7L electric kettle', 'EK-17', 38.5],
+  ['wrist rest', 'memory foam wrist rest', 'WR-MF', 17.5], ['footrest', 'adjustable footrest', 'FR-ADJ', 41.0],
+  ['whiteboard', 'magnetic whiteboard', 'WB-MG', 36.0], ['paper shredder', 'cross-cut paper shredder', 'PS-CC', 58.0],
+  ['label maker', 'handheld label maker', 'LM-HH', 33.0], ['extension cord', '3m extension cord', 'XC-3M', 13.5],
+  ['phone grip', 'magnetic phone grip', 'PG-MG', 15.0], ['drawing pad', 'LCD drawing pad', 'DP-LCD', 21.0],
+] as const
+const FILLER_POOL = (): Product[] => [...FILLER_PRODUCTS, ...(LONG ? LONG_FILLER_PRODUCTS : [])].map(p => ({ short: p[0], full: p[1], sku: p[2], price: p[3] }))
 type Product = { short: string; full: string; sku: string; price: number }
 const product = (i: number): Product => {
   const p = PRODUCTS[i % PRODUCTS.length]!
@@ -40,6 +64,7 @@ const STREETS = ['Maple Ave', 'Harbor St', 'Juniper Ln', 'Cedar Ridge Rd', 'Will
 const CITIES = [['Austin', 'TX', '787'], ['Denver', 'CO', '802'], ['Portland', 'OR', '972'], ['Raleigh', 'NC', '276'], ['Madison', 'WI', '537'], ['Tucson', 'AZ', '857'], ['Columbus', 'OH', '432'], ['Boise', 'ID', '837']] as const
 const CARRIERS = ['DHL', 'UPS', 'USPS', 'FedEx'] as const
 const WEEKDAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday']
+const DAY_NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
 
 const rng: Rng = mulberry32(SEED)
 const fixtures = new Map<string, unknown>()
@@ -56,6 +81,12 @@ function orderId(): string {
   }
 }
 const addDays = (iso: string, d: number) => new Date(new Date(iso).getTime() + d * 864e5).toISOString()
+// The weekday an assistant reply names for an ETA. v1 picked one at random, which a capable
+// Observer flags as contradicting the tool output; the long suite names the real one.
+const etaDay = (eta: string) => {
+  const random = pick(rng, WEEKDAYS)
+  return LONG ? DAY_NAMES[new Date(eta).getUTCDay()]! : random
+}
 const ymd = (iso: string) => iso.slice(0, 10)
 const money = (n: number) => +n.toFixed(2)
 
@@ -75,7 +106,8 @@ function customer(name = pick(rng, NAMES)): Customer {
 class B {
   sessions: { at: string; turns: Turn[] }[] = []
   private n = 0
-  private fillerProducts: Product[] = FILLER_PRODUCTS.map(p => ({ short: p[0], full: p[1], sku: p[2], price: p[3] }))
+  private fillerProducts: Product[] = FILLER_POOL()
+  fillerCount = 0
   constructor(public id: string, public cust: Customer, public start: string) {}
   private fx(obj: unknown) {
     const name = `${this.id}-${String(++this.n).padStart(2, '0')}`
@@ -111,6 +143,13 @@ class B {
   ticketId = () => `TKT-${int(rng, 100000, 999999)}`
   // Filler sessions: unrelated but realistic support traffic, 2-3 tool calls each.
   filler(size: Size = 'small') {
+    this.oneFiller(size)
+    if (LONG) for (let i = 1; i < FILLER_SCALE; i++) this.oneFiller(int(rng, 0, 5) === 0 ? 'large' : 'small')
+  }
+  oneFiller(size: Size = 'small') {
+    this.fillerCount++
+    // a long thread reorders the same accessories once the pool runs out
+    if (!this.fillerProducts.length) this.fillerProducts = FILLER_POOL()
     const kind = int(rng, 0, 2)
     const p = this.fillerProducts.splice(int(rng, 0, this.fillerProducts.length - 1), 1)[0]!
     const at = this.nextAt
@@ -121,7 +160,7 @@ class B {
         this.user(`Hey, can you check where my ${p.short} order is?`),
         this.order({ id: oid, p, placedAt: addDays(at, -4), status: 'shipped' }, size).turn,
         this.shipment({ orderId: oid, carrier, tracking: genTracking(rng, carrier), status: 'in_transit', eta: addDays(at, 2), deliveredAt: null, destination: this.cust.address }),
-        this.asst(`It shipped with ${carrier} and is on schedule for ${pick(rng, WEEKDAYS)}.`),
+        this.asst(`It shipped with ${carrier} and is on schedule for ${etaDay(addDays(at, 2))}.`),
       ])
     } else if (kind === 1) {
       this.session([
@@ -163,12 +202,13 @@ function exactTracking(b: B, s: Spec, p: Product) {
   const oid = orderId()
   const carrier = pick(rng, CARRIERS)
   const tracking = genTracking(rng, carrier)
-  const keyAt = b.nextAt
+  let keyAt = b.nextAt
   const key = (): Turn[] => [
+    ...keyNow(() => (keyAt = b.nextAt)),
     b.user(`Can you check on my ${p.short} order?`),
     b.order({ id: oid, p, placedAt: addDays(keyAt, -3), status: 'shipped' }).turn,
     b.shipment({ orderId: oid, carrier, tracking, status: 'in_transit', eta: addDays(keyAt, 3), deliveredAt: null, destination: b.cust.address }, s.outputSize),
-    b.asst(`It's in transit with ${carrier}, arriving ${pick(rng, WEEKDAYS)}.`),
+    b.asst(`It's in transit with ${carrier}, arriving ${etaDay(addDays(keyAt, 3))}.`),
   ]
   placeKey(b, s, key, tracking)
   return { question: `What's the tracking number for my ${p.short}?`, expected: { type: 'exact', value: tracking } as Expected, distractors: [nearMiss(tracking)] }
@@ -176,8 +216,9 @@ function exactTracking(b: B, s: Spec, p: Product) {
 function exactTotal(b: B, s: Spec, p: Product) {
   const oid = orderId()
   let total = 0, subtotal = 0
-  const keyAt = b.nextAt
+  let keyAt = b.nextAt
   const key = (): Turn[] => {
+    keyNow(() => (keyAt = b.nextAt))
     const o = b.order({ id: oid, p, placedAt: addDays(keyAt, -2), status: 'processing', qty: 2 }, s.outputSize)
     total = o.total; subtotal = o.subtotal
     return [
@@ -193,8 +234,9 @@ function exactTotal(b: B, s: Spec, p: Product) {
 function exactTicket(b: B, s: Spec, p: Product) {
   const oid = orderId()
   const tid = b.ticketId()
-  const keyAt = b.nextAt
+  let keyAt = b.nextAt
   const key = (): Turn[] => [
+    ...keyNow(() => (keyAt = b.nextAt)),
     b.user(`Did my refund request for the ${p.short} go through?`),
     b.tickets(`${p.short} refund`, [{ id: tid, orderId: oid, type: 'refund', status: 'approved', refundAmount: p.price, createdAt: addDays(keyAt, -1), summary: `Refund requested for ${p.full}, item returned unopened.` }], s.outputSize),
     b.order({ id: oid, p, placedAt: addDays(keyAt, -20), status: 'returned' }).turn,
@@ -207,22 +249,24 @@ function exactStreet(b: B, s: Spec, p: Product) {
   const oid = orderId()
   const office = address()
   const carrier = pick(rng, CARRIERS)
-  const keyAt = b.nextAt
+  let keyAt = b.nextAt
   // the default address shows up in a profile lookup, so it is a real distractor
   b.session([b.user('Can you confirm my profile and any open tickets?'), b.customerLookup(), b.tickets('open tickets', []), b.asst('Your profile looks good and nothing is open.')])
   const key = (): Turn[] => [
+    ...keyNow(() => (keyAt = b.nextAt)),
     b.user(`Is my ${p.short} shipment on the way?`),
     b.order({ id: oid, p, placedAt: addDays(keyAt, -2), status: 'shipped', shipTo: office }).turn,
     b.shipment({ orderId: oid, carrier, tracking: genTracking(rng, carrier), status: 'in_transit', eta: addDays(keyAt, 2), deliveredAt: null, destination: office }, s.outputSize),
-    b.asst(`Yes, it's on its way with ${carrier} and should arrive ${pick(rng, WEEKDAYS)}.`),
+    b.asst(`Yes, it's on its way with ${carrier} and should arrive ${etaDay(addDays(keyAt, 2))}.`),
   ]
   placeKey(b, s, key, office.line1)
   return { question: `What street address is my ${p.short} being shipped to?`, expected: { type: 'exact', value: office.line1 } as Expected, distractors: [b.cust.address.line1] }
 }
 function exactOrderId(b: B, s: Spec, p: Product) {
   const oid = orderId()
-  const keyAt = b.nextAt
+  let keyAt = b.nextAt
   const key = (): Turn[] => [
+    ...keyNow(() => (keyAt = b.nextAt)),
     b.user(`I bought a ${p.short} a while back. Can you find that order and tell me if it's under warranty?`),
     b.order({ id: oid, p, placedAt: addDays(keyAt, -70), status: 'delivered' }, s.outputSize).turn,
     b.tickets(`${p.short} warranty`, []),
@@ -230,6 +274,14 @@ function exactOrderId(b: B, s: Spec, p: Product) {
   ]
   placeKey(b, s, key, oid)
   return { question: `What was the order number for my ${p.short}?`, expected: { type: 'exact', value: oid } as Expected, distractors: [nearMiss(oid)] }
+}
+
+// In v1 a key session's dates are fixed when its builder starts, even if fillers come first.
+// The long suite puts weeks of fillers before a late key session, so there the dates are
+// taken when the session is written. Returns no turns; spread into a turn list.
+const keyNow = (set: () => void): Turn[] => {
+  if (LONG) set()
+  return []
 }
 
 // Places the key session early (session 1) or last, padding with fillers to 5 sessions.
@@ -325,7 +377,7 @@ function addressUpdate(b: B, s: Spec, p: Product) {
       b.user(`Any update on my replacement ${p.short}?`),
       b.shipment({ orderId: oid, carrier, tracking, status: 'in_transit', eta: addDays(b.nextAt, 2), deliveredAt: null, destination: neu, note: 'Destination updated via carrier portal (customer-initiated redirect).' }, s.outputSize),
       b.tickets(`${p.short} replacement`, []),
-      b.asst(`It's moving and should arrive ${pick(rng, WEEKDAYS)}.`),
+      b.asst(`It's moving and should arrive ${etaDay(addDays(b.nextAt, 2))}.`),
     ])
   }
   b.fillers(2)
@@ -504,19 +556,39 @@ const SPECS: Spec[] = [
 
 const PREFIX: Record<Category, string> = { exact_value: 'exact', multi_session: 'multi', knowledge_update: 'update', temporal: 'temporal', distractor: 'distractor', abstention: 'abstain' }
 
-rmSync('cases', { recursive: true, force: true })
-rmSync('fixtures', { recursive: true, force: true })
-mkdirSync('cases')
-mkdirSync('fixtures')
+rmSync(suite.casesDir, { recursive: true, force: true })
+rmSync(suite.fixturesDir, { recursive: true, force: true })
+mkdirSync(suite.casesDir)
+mkdirSync(suite.fixturesDir)
+
+// token count of everything the full-context condition will see
+function threadTokens(sessions: { turns: Turn[] }[]) {
+  let tokens = 0, tools = 0
+  for (const s of sessions) for (const t of s.turns) {
+    if (t.role === 'tool') { tools++; tokens += estimateTokenCount(JSON.stringify(fixtures.get(t.fixture)) + JSON.stringify(t.args)) }
+    else tokens += estimateTokenCount(t.text)
+  }
+  return { tokens, tools }
+}
 
 const counts: Partial<Record<Category, number>> = {}
 const stats: { id: string; sessions: number; tokens: number; tools: number }[] = []
 SPECS.forEach((spec, i) => {
   counts[spec.category] = (counts[spec.category] ?? 0) + 1
   const id = `${PREFIX[spec.category]}-${String(counts[spec.category]).padStart(3, '0')}`
-  const start = addDays('2026-09-01T15:00:00.000Z', i % 9)
+  // long threads span about five months; they must end before the day the benchmark runs,
+  // or the question is stored in the middle of the thread
+  const start = addDays(LONG ? '2026-03-02T15:00:00.000Z' : '2026-09-01T15:00:00.000Z', i % 9)
   const b = new B(id, customer(), start)
+  if (LONG) {
+    // Fillers before the authored sessions set how deep the key fact sits. Cases whose key
+    // session must stay last get a long lead instead of a tail; the two similar-name cases
+    // switch customer inside their builder, so they take no lead.
+    const lead = spec.position === 'post_reflection' ? 22 : id === 'distractor-005' || id === 'distractor-006' ? 0 : LEAD_FILLERS[i % LEAD_FILLERS.length]!
+    for (let k = 0; k < lead; k++) b.oneFiller(int(rng, 0, 5) === 0 ? 'large' : 'small')
+  }
   const { question, expected, distractors } = spec.build(b, spec)
+  if (LONG && spec.position !== 'post_reflection') while (threadTokens(b.sessions).tokens < LONG_TARGET_TOKENS) b.oneFiller(int(rng, 0, 5) === 0 ? 'large' : 'small')
   const c = Case.parse({
     id,
     category: spec.category,
@@ -527,17 +599,12 @@ SPECS.forEach((spec, i) => {
     distractors,
     abstainIsCorrect: expected.type === 'abstain',
   })
-  // token count of everything the full-context condition will see
-  let tokens = 0, tools = 0
-  for (const s of c.sessions) for (const t of s.turns) {
-    if (t.role === 'tool') { tools++; tokens += estimateTokenCount(JSON.stringify(fixtures.get(t.fixture)) + JSON.stringify(t.args)) }
-    else tokens += estimateTokenCount(t.text)
-  }
+  const { tokens, tools } = threadTokens(c.sessions)
   if (tokens > MAX_THREAD_TOKENS) throw new Error(`${id} is ${tokens} tokens, over the ${MAX_THREAD_TOKENS} cap`)
   stats.push({ id, sessions: c.sessions.length, tokens, tools })
-  writeFileSync(`cases/${id}.json`, JSON.stringify(c, null, 2) + '\n')
+  writeFileSync(`${suite.casesDir}/${id}.json`, JSON.stringify(c, null, 2) + '\n')
 })
-for (const [name, fx] of fixtures) writeFileSync(`fixtures/${name}.json`, JSON.stringify(fx, null, 2) + '\n')
+for (const [name, fx] of fixtures) writeFileSync(`${suite.fixturesDir}/${name}.json`, JSON.stringify(fx, null, 2) + '\n')
 
 const tok = stats.map(s => s.tokens).sort((a, b) => a - b)
 console.log(`wrote ${stats.length} cases, ${fixtures.size} fixtures`)

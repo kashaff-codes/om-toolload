@@ -4,6 +4,7 @@
 import { readFileSync } from 'node:fs'
 import { createTool } from '@mastra/core/tools'
 import { z } from 'zod'
+import { suite } from '../suite.js'
 
 export const toolInputSchemas = {
   getOrder: z.object({ orderId: z.string().describe('Order ID, e.g. ORD-4471') }),
@@ -13,7 +14,7 @@ export const toolInputSchemas = {
 } as const
 export type ToolName = keyof typeof toolInputSchemas
 
-export const loadFixture = (name: string): unknown => JSON.parse(readFileSync(`fixtures/${name}.json`, 'utf8'))
+export const loadFixture = (name: string): unknown => JSON.parse(readFileSync(`${suite.fixturesDir}/${name}.json`, 'utf8'))
 
 export class FixtureQueue {
   private queues = new Map<ToolName, string[]>()

@@ -1,28 +1,49 @@
 // C1-C6 memory configurations. Only the Memory config changes between conditions; the
 // actor model, instructions and seeded threads are identical.
+import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { LibSQLStore, LibSQLVector } from '@mastra/libsql'
 import { Memory } from '@mastra/memory'
 import { estimateTokenCount } from 'tokenx'
 import { env, omModel } from './models.js'
 import { messageText } from './seed.js'
+import { LONG } from './suite.js'
 
-export type ConditionId = 'C1' | 'C2' | 'C3' | 'C4' | 'C5' | 'C6'
-export const ALL_CONDITIONS: ConditionId[] = ['C1', 'C2', 'C3', 'C4', 'C5', 'C6']
-export const MAIN_CONDITIONS: ConditionId[] = ['C1', 'C2', 'C3', 'C4']
+// C7 exists only in the long suite, where C2 is dropped.
+export type ConditionId = 'C1' | 'C2' | 'C3' | 'C4' | 'C5' | 'C6' | 'C7'
+export const ALL_CONDITIONS: ConditionId[] = LONG ? ['C1', 'C3', 'C4', 'C6', 'C7', 'C5'] : ['C1', 'C2', 'C3', 'C4', 'C5', 'C6']
+export const MAIN_CONDITIONS: ConditionId[] = LONG ? ALL_CONDITIONS : ['C1', 'C2', 'C3', 'C4']
 
-export const CONDITION_LABELS: Record<ConditionId, string> = {
-  C1: 'Full context',
-  C2: 'Truncated (last 4)',
-  C3: 'Semantic recall',
-  C4: 'Observational Memory',
-  C5: 'OM + pinned values',
-  C6: 'OM + retrieval',
-}
+export const CONDITION_LABELS: Record<ConditionId, string> = LONG
+  ? {
+      C1: 'Full context',
+      C2: 'Truncated (last 4)',
+      C3: 'Semantic recall',
+      C4: 'OM, default thresholds',
+      C5: 'OM, frequent compression + pinned values',
+      C6: 'OM, default thresholds + retrieval',
+      C7: 'OM, frequent compression',
+    }
+  : {
+      C1: 'Full context',
+      C2: 'Truncated (last 4)',
+      C3: 'Semantic recall',
+      C4: 'Observational Memory',
+      C5: 'OM + pinned values',
+      C6: 'OM + retrieval',
+      C7: 'OM, frequent compression',
+    }
 
 // OM defaults are 30k/40k. Threads here are ~4-9k tokens (sized for a 16k local context),
 // so thresholds are scaled down until both observation and reflection fire. Recorded in
 // every ledger row and in the README.
 export const OM_THRESHOLDS = { messageTokens: 3_000, observationTokens: 1_500 }
+// Long suite: C4 and C6 run OM's defaults, under which a ~50k-token thread is observed once
+// and never reflected. C7 and C5 lower both thresholds so the same thread passes through
+// about ten observation cycles and several reflections: the question is what survives
+// repeated compression, and that needs cycles, not a particular thread length.
+export const OM_DEFAULTS = { messageTokens: 30_000, observationTokens: 40_000 }
+export const OM_FREQUENT = { messageTokens: 5_000, observationTokens: 2_000 }
+export const omThresholds = (cond: ConditionId) => (!LONG ? OM_THRESHOLDS : cond === 'C5' || cond === 'C7' ? OM_FREQUENT : OM_DEFAULTS)
 
 // Tool calls are stored inside assistant messages, so a thread is only 8-12 messages
 // (median 10). The PRD's "last 10" would be full context here; 4 is about the last one
@@ -31,7 +52,7 @@ export const RECENT_MESSAGES = 4
 
 // Which seeded database a condition reads. C4 and C6 read copies of one ingestion, so the
 // recall tool is the only difference between them.
-export const INGEST_GROUP: Record<ConditionId, string> = { C1: 'plain', C2: 'plain', C3: 'vector', C4: 'om', C5: 'om-pinned', C6: 'om' }
+export const INGEST_GROUP: Record<ConditionId, string> = { C1: 'plain', C2: 'plain', C3: 'vector', C4: 'om', C5: 'om-pinned', C6: 'om', C7: 'om-frequent' }
 
 export interface OMStats {
   observerInputTokens: number
@@ -76,9 +97,12 @@ function pinLines(messages: any[]): string[] {
   return lines
 }
 
-function hooks(stats: OMStats, pin: boolean) {
+// `pinFile` (long suite only) keeps every pinned line beside the database. The question is
+// asked from a copy of the ingested database in a fresh Memory, and a reflection can fire
+// there; without the file that reflection would rewrite the pinned block away.
+function hooks(stats: OMStats, pin: boolean, pinFile: string | null = null) {
   const pending = new Map<string, string[]>()
-  const all = new Map<string, string[]>()
+  const all = new Map<string, string[]>(pin && pinFile && existsSync(pinFile) ? Object.entries(JSON.parse(readFileSync(pinFile, 'utf8'))) : [])
   const block = (lines: string[]) => `\n\nPinned values (copied verbatim from tool results):\n${lines.join('\n')}`
   return {
     onObservationEnd: ({ usage }: any) => {
@@ -97,6 +121,7 @@ function hooks(stats: OMStats, pin: boolean) {
         const lines = pinLines(messages)
         pending.set(threadId, lines)
         all.set(threadId, [...(all.get(threadId) ?? []), ...lines])
+        if (pinFile) writeFileSync(pinFile, JSON.stringify(Object.fromEntries(all)))
       }
     },
     afterObservation: ({ observations, threadId }: any) => {
@@ -132,6 +157,8 @@ const embedder = () => ({
   },
 })
 
+export const pinFileFor = (dbFile: string) => `${dbFile}.pins.json`
+
 export function buildMemory(cond: ConditionId, dbFile: string, stats: OMStats, phase: 'ingest' | 'ask') {
   const storage = new LibSQLStore({ id: `om-${cond}-${phase}`, url: `file:${dbFile}` })
   if (cond === 'C1') return { storage, memory: new Memory({ storage, options: { lastMessages: 1000 } }) }
@@ -143,9 +170,10 @@ export function buildMemory(cond: ConditionId, dbFile: string, stats: OMStats, p
       memory: new Memory({ storage, vector, embedder: embedder() as any, options: { lastMessages: RECENT_MESSAGES, semanticRecall: { topK: 5, messageRange: 1, scope: 'thread' } } }),
     }
   }
-  // C4 / C5 / C6. Ingestion for the shared C4/C6 database runs with retrieval on, so
+  // C4 / C5 / C6 / C7. Ingestion for the shared C4/C6 database runs with retrieval on, so
   // observation groups carry message ranges; C4 then asks without the recall tool.
   const retrieval = cond === 'C6' || (cond === 'C4' && phase === 'ingest')
+  const thresholds = omThresholds(cond)
   return {
     storage,
     memory: new Memory({
@@ -153,10 +181,10 @@ export function buildMemory(cond: ConditionId, dbFile: string, stats: OMStats, p
       options: {
         observationalMemory: {
           model: omModel(),
-          observation: { messageTokens: OM_THRESHOLDS.messageTokens, bufferTokens: false },
-          reflection: { observationTokens: OM_THRESHOLDS.observationTokens },
+          observation: { messageTokens: thresholds.messageTokens, bufferTokens: false },
+          reflection: { observationTokens: thresholds.observationTokens },
           ...(retrieval ? { retrieval: { scope: 'thread' as const } } : {}),
-          hooks: hooks(stats, cond === 'C5'),
+          hooks: hooks(stats, cond === 'C5', LONG ? pinFileFor(dbFile) : null),
         },
       },
     }),

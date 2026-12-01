@@ -1270,5 +1270,101 @@
  "99da5d479e7211c0bc7c4f8eda916550ecc865fd6fe2fc4170c63012156d898a": {
   "verdict": "correct",
   "valueStated": "9400376839233127200714"
+ },
+ "277dbe7602a049ed4c09eb99876fef98939d567de849849a4c15f3ad27df3a42": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "85fd73f7c3d4a1ae4916327958c3eb668ee02da2de9e787a2d6b8f48c8461d77": {
+  "verdict": "correct",
+  "valueStated": "3215 Maple Ave"
+ },
+ "fee8c4ff545d0f2dd49ad4d6551c25431af0713e240fbdcdedd37dd2b30e4cd7": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "bbeb1fc959c26048bbcacf3a155dfe40f348482f25cefe3ae9925433c7baea74": {
+  "verdict": "correct",
+  "valueStated": "JD014641799967"
+ },
+ "4db69eb1b4ee98554c76e9bbab821b146f3e71b596c2a3a67f16eb53ebbc4071": {
+  "verdict": "wrong",
+  "valueStated": "TKT-944763"
+ },
+ "fa73ed0827fe7b0d81a8221a5e73f6985a57b76d4d53f0d0bf3c48dfef95b8e5": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "ed4fb09ee4989521b61a0a3fca716d130f81512452ddc6342d1e40e2022ae439": {
+  "verdict": "wrong",
+  "valueStated": "TKT-944763"
+ },
+ "7f88519bedb47bc2b54a5fae9d833f1b433169253a79345ca036bcd8deb38073": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "5434bc3a7c307887cebf5bca05277307b030252a6fc6f90d2b7307a5b9237d44": {
+  "verdict": "wrong",
+  "valueStated": "Ring light order ORD-8708 (not the replacement mouse); no street address given"
+ },
+ "b85782f0a097e86cfcb4d2260302d58544b4b6e270d5d2567ce52506e2d3d066": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "5c7c70ba931308975b44c96e08fe0c1504f23f422adf7791a6827decbf2f615a": {
+  "verdict": "correct",
+  "valueStated": "JD014641799967"
+ },
+ "c81de50d440506fba36d93d6476c19c6ed3c5e45bc44e1d846b5c8a08506eaf8": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "782c7b5dc28c7f996ca05b5bb5c292da52570065452533f9095c94af942a6d1c": {
+  "verdict": "correct",
+  "valueStated": "JD014641799967"
+ },
+ "5cfe9db8f0c4f82abf9465827764a7cbe065aa6bf433c9b9b8c7e33bea498b18": {
+  "verdict": "correct",
+  "valueStated": "JD014641799967"
+ },
+ "0ddbf5e90d6120fdb9c39b4c2f295d7ff38643ae1ef3a8570d60af6bdcd3e283": {
+  "verdict": "correct",
+  "valueStated": "JD014641799967"
+ },
+ "60839915ecc16fd9d394dc68428d9e3d5212d250e7142b7616fdf2070e5aff9b": {
+  "verdict": "correct",
+  "valueStated": "JD014641799967"
+ },
+ "9db886fe57fad0251ac7cf8aaf9fde3ac672587be4a03f1bde503f60df0568b1": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "322a26dae5a0398061466d064236d340c361c8160b9fe82781c1fade827a8cca": {
+  "verdict": "correct",
+  "valueStated": "JD014641799967"
+ },
+ "469147f775072afd86a1c3c8676cf15fe75bb076377f0123b1c7c5fac2f9ff7e": {
+  "verdict": "correct",
+  "valueStated": "3215 Maple Ave"
+ },
+ "f24b68e4d66629018ffa6a39cb302ae9bc73ee9ca1c6f5681e2018187093f29b": {
+  "verdict": "correct",
+  "valueStated": "3215 Maple Ave"
+ },
+ "7034b0452750754f70cdd856d8cb8d6ee03f9098d959ad7d7efda3c84bed572a": {
+  "verdict": "correct",
+  "valueStated": "3215 Maple Ave"
+ },
+ "f1e37419a7a4542a8d9eabd18709352ad0e87930464468627cab90de7d0c93bb": {
+  "verdict": "correct",
+  "valueStated": "3215 Maple Ave"
+ },
+ "ab51d84d40f8c8fb72e2f36c7a1d5fc3a7c2f1a1283b84854a49a36da27ab69e": {
+  "verdict": "correct",
+  "valueStated": "3215 Maple Ave"
+ },
+ "8a9648dca461e5c2a8d8b54faf836b3a4da1b0ff7820fbbee57c3f207f0474b9": {
+  "verdict": "correct",
+  "valueStated": "3215 Maple Ave"
  }
 }
