@@ -10,8 +10,11 @@ Threads of 46,115-50,630 tokens (tokenx) and 16-21 sessions. Agent anthropic/cla
 | C6 OM, default thresholds + retrieval | 42% [26%, 58%] | - | 0% | 58% | 16,187 | 2.1s |
 | C7 OM, frequent compression | 32% [16%, 47%] | - | 0% | 68% | 4,571 | 1.3s |
 | C5 OM, frequent compression + pinned values | 89% [79%, 97%] | - | 0% | 11% | 24,924 | 12.2s |
+| C10 OM, default thresholds + pinned values | 84% [71%, 95%] | - | 0% | 16% | 31,179 | 1.5s |
+| C8 Rolling summary (8k recent + LLM summary) | 47% [32%, 63%] | - | 0% | 53% | 19,324 | 1.4s |
+| C9 Mem0 (open source, defaults) | 50% [34%, 66%] | - | 0% | 50% | 2,133 | 1.5s |
 
-#### Planned comparisons (6, p-values unadjusted)
+#### Planned comparisons (10, p-values unadjusted)
 
 | Comparison | Accuracy difference [95% CI] | McNemar p (majority of runs) |
 |---|---|---|
@@ -21,16 +24,20 @@ Threads of 46,115-50,630 tokens (tokenx) and 16-21 sessions. Agent anthropic/cla
 | Pinned values vs plain, both under frequent compression (C5 - C7) | +58 pts [+42, +74] | < 0.001 |
 | Retrieval vs plain, both at default thresholds (C6 - C4) | +0 pts [+0, +0] | 1.000 |
 | Semantic recall vs full context (C3 - C1) | -68 pts [-82, -53] | < 0.001 |
+| Pinned values vs plain, both at default thresholds (exploratory) (C10 - C4) | +42 pts [+26, +61] | < 0.001 |
+| Pinned values at default thresholds vs full context (exploratory) (C10 - C1) | -16 pts [-29, -5] | 0.031 |
+| Rolling summary vs OM at default thresholds (C8 - C4) | +5 pts [-13, +24] | 0.774 |
+| Mem0 vs OM at default thresholds (C9 - C4) | +8 pts [-5, +21] | 0.453 |
 
 #### Correct answers by category (case runs)
 
-| Category | Cases | C1 | C3 | C4 | C6 | C7 | C5 |
-|---|---|---|---|---|---|---|---|
-| exact_value | 16 | 16 of 16 | 3 of 16 | 4 of 16 | 4 of 16 | 3 of 16 | 13 of 16 |
-| multi_session | 4 | 4 of 4 | 0 of 4 | 0 of 4 | 0 of 4 | 1 of 4 | 4 of 4 |
-| knowledge_update | 6 | 6 of 6 | 3 of 6 | 6 of 6 | 6 of 6 | 3 of 6 | 6 of 6 |
-| distractor | 8 | 8 of 8 | 2 of 8 | 2 of 8 | 2 of 8 | 1 of 8 | 7 of 8 |
-| abstention | 4 | 4 of 4 | 4 of 4 | 4 of 4 | 4 of 4 | 4 of 4 | 4 of 4 |
+| Category | Cases | C1 | C3 | C4 | C6 | C7 | C5 | C10 | C8 | C9 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| exact_value | 16 | 16 of 16 | 3 of 16 | 4 of 16 | 4 of 16 | 3 of 16 | 13 of 16 | 13 of 16 | 5 of 16 | 6 of 16 |
+| multi_session | 4 | 4 of 4 | 0 of 4 | 0 of 4 | 0 of 4 | 1 of 4 | 4 of 4 | 4 of 4 | 1 of 4 | 0 of 4 |
+| knowledge_update | 6 | 6 of 6 | 3 of 6 | 6 of 6 | 6 of 6 | 3 of 6 | 6 of 6 | 6 of 6 | 3 of 6 | 6 of 6 |
+| distractor | 8 | 8 of 8 | 2 of 8 | 2 of 8 | 2 of 8 | 1 of 8 | 7 of 8 | 5 of 8 | 5 of 8 | 3 of 8 |
+| abstention | 4 | 4 of 4 | 4 of 4 | 4 of 4 | 4 of 4 | 4 of 4 | 4 of 4 | 4 of 4 | 4 of 4 | 4 of 4 |
 
 #### Where the value was lost
 
@@ -42,22 +49,23 @@ Each answer records whether the expected value is literally in the thread and in
 | C6 OM, default thresholds + retrieval | 7 of 30 (23%) | 22 | 18 | 0 | 4 | 3,633 |
 | C7 OM, frequent compression | 6 of 30 (20%) | 26 | 21 | 2 | 3 | 1,684 |
 | C5 OM, frequent compression + pinned values | 27 of 30 (90%) | 4 | 0 | 4 | 0 | 17,635 |
+| C10 OM, default thresholds + pinned values | 25 of 30 (83%) | 6 | 0 | 6 | 0 | 19,316 |
 
 #### Retention against compression (L3)
 
 For answers with a checkable value: how often the value was still in the log, grouped by how many reflections ran at or after the session that held it. A value observed and never reflected is in group 0.
 
-| Reflections after the value | C4 OM, default thresholds | C7 OM, frequent compression | C5 OM, frequent compression + pinned values |
-|---|---|---|---|
-| 0 | 7 of 30 | 0 of 3 | 1 of 4 |
-| 1-2 | n/a | 1 of 3 | 2 of 2 |
-| 3 or more | n/a | 5 of 24 | 24 of 24 |
+| Reflections after the value | C4 OM, default thresholds | C7 OM, frequent compression | C5 OM, frequent compression + pinned values | C10 OM, default thresholds + pinned values |
+|---|---|---|---|---|
+| 0 | 7 of 30 | 0 of 3 | 1 of 4 | 25 of 30 |
+| 1-2 | n/a | 1 of 3 | 2 of 2 | n/a |
+| 3 or more | n/a | 5 of 24 | 24 of 24 | n/a |
 
-| Value's session, as a share of the thread | C4 OM, default thresholds | C7 OM, frequent compression | C5 OM, frequent compression + pinned values |
-|---|---|---|---|
-| first third | 2 of 13 | 1 of 13 | 13 of 13 |
-| middle third | 5 of 12 | 5 of 12 | 12 of 12 |
-| last third | 0 of 5 | 0 of 5 | 2 of 5 |
+| Value's session, as a share of the thread | C4 OM, default thresholds | C7 OM, frequent compression | C5 OM, frequent compression + pinned values | C10 OM, default thresholds + pinned values |
+|---|---|---|---|---|
+| first third | 2 of 13 | 1 of 13 | 13 of 13 | 13 of 13 |
+| middle third | 5 of 12 | 5 of 12 | 12 of 12 | 12 of 12 |
+| last third | 0 of 5 | 0 of 5 | 2 of 5 | 0 of 5 |
 
 #### Compression and cost per thread
 
@@ -68,8 +76,9 @@ Per-cycle ratio = tokens of messages handed to the Observer / tokens of observat
 | C4 OM, default thresholds | 2 | 0 | 12.6x | 13.4x | 112,436 | $0.014 | 47s |
 | C7 OM, frequent compression | 9 | 6.5 | 7.4x | 28.1x | 417,340 | $0.064 | 291s |
 | C5 OM, frequent compression + pinned values | 9 | 10 | 2.0x | 2.7x | 570,460 | $0.086 | 321s |
+| C10 OM, default thresholds + pinned values | 2 | 0 | 2.3x | 2.5x | 123,539 | $0.015 | 27s |
 
-Answering one question, agent tokens at list prices (median): C1 $0.0081, C3 $0.0007, C4 $0.0014, C6 $0.0018, C7 $0.0005, C5 $0.0026.
+Answering one question, agent tokens at list prices (median): C1 $0.0081, C3 $0.0007, C4 $0.0014, C6 $0.0018, C7 $0.0005, C5 $0.0026, C10 $0.0032, C8 $0.0020, C9 $0.0003.
 
 C6 called `recall` on 1 of 38 questions (0.11 calls per question).
 
@@ -83,4 +92,4 @@ C6 called `recall` on 1 of 38 questions (0.11 calls per question).
 
 2 case runs failed twice and are left out of every condition for that run (`results/tau/errors.jsonl`): update-001 r1, update-003 r1.
 
-API spend logged for the tau suite, pilots included: $7.50 (Observer and Reflector $6.88, agent $0.61, judge $0.02).
+API spend logged for the tau suite, pilots included: $12.35 (Observer and Reflector $11.50, agent $0.83, judge $0.02).

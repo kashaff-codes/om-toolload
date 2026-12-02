@@ -127,3 +127,5 @@ It runs on the same 40 cases under the main run's id, one run, with a $1.50 cap.
 to be close to C5 in accuracy with a normal answer time. It was chosen after seeing that C5
 worked, so it is reported as exploratory, with C10-C4 and C10-C1 as its comparisons. The
 baselines (C8, C9) are run after it as planned above, with their $3 cap.
+
+Notes on how the follow-ups ran (2026-12-03): C10 ran as described ($0.74). C8 ran as planned. C9 needed three Mem0 settings to work with `claude-haiku-5-5` (`temperature: 1`, `maxTokens: 8000`, `disableHistory: true`) and two extra packages (`ollama`, a built `better-sqlite3`); its code was not changed. Its first attempt failed on all 40 cases before any model call, because the runner passed a `timestamp` option that the open-source SDK rejects. That was a runner bug, no result existed, and the run was repeated without the option. The baselines cost $4.10 against the $3 cap written above; the user approved the higher spend before C9 ran.

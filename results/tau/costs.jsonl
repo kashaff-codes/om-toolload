@@ -1,2 +1,6 @@
 {"runId":"2026-12-02T16-55-18-541Z","judgeCalls":11,"judgeCached":1,"judgeUsd":0.0007,"observer":"anthropic/claude-haiku-5-5","observerUsd":0.3203,"actor":"anthropic/claude-haiku-5-5","actorUsd":0.031,"at":"2026-12-02T17:04:28.734Z"}
 {"runId":"2026-12-02T17-05-10-027Z","judgeCalls":222,"judgeCached":6,"judgeUsd":0.0145,"observer":"anthropic/claude-haiku-5-5","observerUsd":6.5586,"actor":"anthropic/claude-haiku-5-5","actorUsd":0.5793,"at":"2026-12-02T18:10:13.798Z"}
+{"runId":"2026-12-02T17-05-10-027Z","judgeCalls":37,"judgeCached":3,"judgeUsd":0.0025,"observer":"anthropic/claude-haiku-5-5","observerUsd":0.6085,"actor":"anthropic/claude-haiku-5-5","actorUsd":0.1287,"at":"2026-12-02T19:27:24.248Z"}
+{"runId":"2026-12-02T17-05-10-027Z-baselines","judgeUsd":0.002,"observerUsd":1.9617,"actorUsd":0.0662,"at":"2026-12-02T23:20:19.216Z"}
+{"runId":"2026-12-02T17-05-10-027Z-baselines","note":"first C8 process, stopped after 6 cases and resumed; recomputed from those ledger rows, in-flight work (under about $0.20) not included","judgeUsd":0.0005,"observerUsd":0.31,"actorUsd":0.012,"at":"2026-12-02T23:20:40.922Z"}
+{"runId":"2026-12-02T17-05-10-027Z-baselines","judgeUsd":0.0026,"observerUsd":1.7361,"actorUsd":0.0122,"at":"2026-12-02T23:57:20.421Z"}

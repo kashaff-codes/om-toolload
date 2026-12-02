@@ -19,14 +19,17 @@ Correct answers. "Frequent compression" lowers OM's thresholds so a thread is ob
 about ten times and reflected several times; it is a stress setting, not a recommended
 config.
 
-| Study | Threads | Models | Full context | OM, default thresholds | OM, frequent compression | Frequent compression + pinned values |
-|---|---|---|---|---|---|---|
-| **3. tau-bench**: recorded conversations from a public benchmark | 38 cases, about 48k tokens, 1 run | Claude Haiku 5.5 for agent, Observer and Reflector | 38 of 38 | 16 of 38 | 12 of 38 | 34 of 38 |
-| **2. Long suite**: synthetic, long | 40 cases, about 49k tokens, 3 runs | same | 110 of 119 | 113 of 119 | 102 of 119 | 115 of 119 |
-| **1. v1**: synthetic, short | 38 cases, about 7k tokens, 1 run | local llama3.1:8b | 23 of 38 | not run | 17 of 38 | 29 of 38 |
+| Study | Threads | Models | Full context | OM, default thresholds | Default thresholds + pinned values | OM, frequent compression | Frequent compression + pinned values |
+|---|---|---|---|---|---|---|---|
+| **3. tau-bench**: recorded conversations from a public benchmark | 38 cases, about 48k tokens, 1 run | Claude Haiku 5.5 for agent, Observer and Reflector | 38 of 38 | 16 of 38 | 32 of 38 (exploratory) | 12 of 38 | 34 of 38 |
+| **2. Long suite**: synthetic, long | 40 cases, about 49k tokens, 3 runs | same | 110 of 119 | 113 of 119 | not run | 102 of 119 | 115 of 119 |
+| **1. v1**: synthetic, short | 38 cases, about 7k tokens, 1 run | local llama3.1:8b | 23 of 38 | not run | not run | 17 of 38 | 29 of 38 |
 
 In v1 the single OM setting had thresholds scaled down to its short threads, so it sits in
 the frequent-compression column.
+
+Two other memory approaches on the study 3 cases, at their defaults: a rolling summary
+answered 18 of 38 and Mem0 19 of 38.
 
 ## What the studies found
 
@@ -54,13 +57,19 @@ points [+42, +74], McNemar p < 0.001) and from 102 to 115 of 119 in study 2 (+11
 each time, and the agent refused to give one customer's order details to what it took to
 be another customer.
 
+A follow-up run, added after those results and so exploratory, put the add-on on OM's
+default thresholds, the setting someone would deploy. It answered 32 of 38 against plain
+OM's 16 (+42 points [+26, +61], McNemar p < 0.001), for the same ingestion cost (about
+$0.015 a thread) and a normal answer time (1.5 s). It is still short of full context's 38
+(-16 points [-29, -5]); all six misses were the same refusal, with the value in the log.
+
 **4. The fix has costs, and one way it makes answers worse.**
 - The log grows. In study 3 the agent read a median of 24,924 tokens with pinned values,
   against 4,571 without and 80,187 for full context.
 - Under the stress thresholds the pinned block is larger than the reflection threshold,
   so OM reflects on every turn: median answer time was 12.2 s against 1.3 s. At default
-  thresholds the block is under half the threshold. That configuration has not been
-  measured yet.
+  thresholds the block is under half the threshold and nothing reflects, but the agent
+  reads more: a median of 31,179 tokens per question, against 12,770 for plain OM.
 - In study 2's knowledge-update cases, plain OM was right in 17 of 17 case runs. With
   pinned values it was right in 13. All four misses were cases where the customer stated
   a new value that no tool result ever showed, and the agent answered from the older tool
@@ -72,7 +81,17 @@ tool available, the agent called it on 1 of 38 questions in study 3 and 0 of 119
 2, and gave the same answers as plain OM. Semantic recall (top 5) answered 12 of 38 in
 study 3.
 
-**6. With a weak Observer, OM gives wrong answers; with a capable one, it abstains.** In
+**6. A rolling summary and Mem0 lost the same values.** On the study 3 cases a rolling
+summary (the newest 8,000 tokens kept, the rest folded into one summary) answered 18 of
+38 and Mem0 at its defaults 19 of 38, against OM's 16. Neither difference is
+distinguishable from zero (+5 points [-13, +24]; +8 [-5, +21]), and all of their misses
+were abstentions too. The expected value was in the rolling summary for 9 of 30 checkable
+answers and somewhere in Mem0's stored memories for 14 of 30. Building the summary cost
+about $0.059 a thread and Mem0 about $0.043, against $0.014 for OM at default thresholds.
+Dropping exact tool values is what model-written memory does on this data; it is not
+particular to OM.
+
+**7. With a weak Observer, OM gives wrong answers; with a capable one, it abstains.** In
 study 1 (local 8B model in every role) OM gave a confident wrong answer on 17 of 38 cases.
 In studies 2 and 3 (Haiku) the failures were almost all "I don't know".
 
@@ -101,7 +120,15 @@ a local embedding error and are left out of every condition, as pre-registered.
 | T1 | OM at default thresholds is within 10 points of full context | Not supported: 16 against 38 of 38 (-58 points [-74, -42]) |
 | T2 | OM under frequent compression is less accurate than full context | Supported: 12 against 38 |
 | T3 | The add-on at defaults beats plain OM under frequent compression and keeps at least 95% of checkable values | Accuracy supported: 34 against 12. The log held 27 of 30 values; the other three were in a final session that had not been observed yet and was still read in full |
-| T4, T5 | Rolling summary and Mem0 against OM | Not run yet |
+| T4 | A rolling summary is less accurate than OM at default thresholds | Not supported: 18 against 16 of 38 (+5 points [-13, +24]) |
+| T5 | Mem0 is less accurate than OM at default thresholds | Not supported: 19 against 16 of 38 (+8 points [-5, +21]) |
+
+C10 (the add-on at default thresholds) was added after the main run and is exploratory.
+Mem0 needed three settings to run with `claude-haiku-5-5`: `temperature: 1` (its wrapper
+sends 0.1, which this model rejects), `maxTokens: 8000`, and `disableHistory: true`. Its
+code is unchanged. A first attempt failed on every case before any model call because my
+runner passed a `timestamp` option that the open-source SDK rejects; I removed it and ran
+again. Mem0 therefore saw no session dates.
 
 <!-- report-tau:start -->
 ### tau-bench suite (38 cases, 1 run, scored by the judge scorer)
@@ -116,8 +143,11 @@ Threads of 46,115-50,630 tokens (tokenx) and 16-21 sessions. Agent anthropic/cla
 | C6 OM, default thresholds + retrieval | 42% [26%, 58%] | - | 0% | 58% | 16,187 | 2.1s |
 | C7 OM, frequent compression | 32% [16%, 47%] | - | 0% | 68% | 4,571 | 1.3s |
 | C5 OM, frequent compression + pinned values | 89% [79%, 97%] | - | 0% | 11% | 24,924 | 12.2s |
+| C10 OM, default thresholds + pinned values | 84% [71%, 95%] | - | 0% | 16% | 31,179 | 1.5s |
+| C8 Rolling summary (8k recent + LLM summary) | 47% [32%, 63%] | - | 0% | 53% | 19,324 | 1.4s |
+| C9 Mem0 (open source, defaults) | 50% [34%, 66%] | - | 0% | 50% | 2,133 | 1.5s |
 
-#### Planned comparisons (6, p-values unadjusted)
+#### Planned comparisons (10, p-values unadjusted)
 
 | Comparison | Accuracy difference [95% CI] | McNemar p (majority of runs) |
 |---|---|---|
@@ -127,16 +157,20 @@ Threads of 46,115-50,630 tokens (tokenx) and 16-21 sessions. Agent anthropic/cla
 | Pinned values vs plain, both under frequent compression (C5 - C7) | +58 pts [+42, +74] | < 0.001 |
 | Retrieval vs plain, both at default thresholds (C6 - C4) | +0 pts [+0, +0] | 1.000 |
 | Semantic recall vs full context (C3 - C1) | -68 pts [-82, -53] | < 0.001 |
+| Pinned values vs plain, both at default thresholds (exploratory) (C10 - C4) | +42 pts [+26, +61] | < 0.001 |
+| Pinned values at default thresholds vs full context (exploratory) (C10 - C1) | -16 pts [-29, -5] | 0.031 |
+| Rolling summary vs OM at default thresholds (C8 - C4) | +5 pts [-13, +24] | 0.774 |
+| Mem0 vs OM at default thresholds (C9 - C4) | +8 pts [-5, +21] | 0.453 |
 
 #### Correct answers by category (case runs)
 
-| Category | Cases | C1 | C3 | C4 | C6 | C7 | C5 |
-|---|---|---|---|---|---|---|---|
-| exact_value | 16 | 16 of 16 | 3 of 16 | 4 of 16 | 4 of 16 | 3 of 16 | 13 of 16 |
-| multi_session | 4 | 4 of 4 | 0 of 4 | 0 of 4 | 0 of 4 | 1 of 4 | 4 of 4 |
-| knowledge_update | 6 | 6 of 6 | 3 of 6 | 6 of 6 | 6 of 6 | 3 of 6 | 6 of 6 |
-| distractor | 8 | 8 of 8 | 2 of 8 | 2 of 8 | 2 of 8 | 1 of 8 | 7 of 8 |
-| abstention | 4 | 4 of 4 | 4 of 4 | 4 of 4 | 4 of 4 | 4 of 4 | 4 of 4 |
+| Category | Cases | C1 | C3 | C4 | C6 | C7 | C5 | C10 | C8 | C9 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| exact_value | 16 | 16 of 16 | 3 of 16 | 4 of 16 | 4 of 16 | 3 of 16 | 13 of 16 | 13 of 16 | 5 of 16 | 6 of 16 |
+| multi_session | 4 | 4 of 4 | 0 of 4 | 0 of 4 | 0 of 4 | 1 of 4 | 4 of 4 | 4 of 4 | 1 of 4 | 0 of 4 |
+| knowledge_update | 6 | 6 of 6 | 3 of 6 | 6 of 6 | 6 of 6 | 3 of 6 | 6 of 6 | 6 of 6 | 3 of 6 | 6 of 6 |
+| distractor | 8 | 8 of 8 | 2 of 8 | 2 of 8 | 2 of 8 | 1 of 8 | 7 of 8 | 5 of 8 | 5 of 8 | 3 of 8 |
+| abstention | 4 | 4 of 4 | 4 of 4 | 4 of 4 | 4 of 4 | 4 of 4 | 4 of 4 | 4 of 4 | 4 of 4 | 4 of 4 |
 
 #### Where the value was lost
 
@@ -148,22 +182,23 @@ Each answer records whether the expected value is literally in the thread and in
 | C6 OM, default thresholds + retrieval | 7 of 30 (23%) | 22 | 18 | 0 | 4 | 3,633 |
 | C7 OM, frequent compression | 6 of 30 (20%) | 26 | 21 | 2 | 3 | 1,684 |
 | C5 OM, frequent compression + pinned values | 27 of 30 (90%) | 4 | 0 | 4 | 0 | 17,635 |
+| C10 OM, default thresholds + pinned values | 25 of 30 (83%) | 6 | 0 | 6 | 0 | 19,316 |
 
 #### Retention against compression (L3)
 
 For answers with a checkable value: how often the value was still in the log, grouped by how many reflections ran at or after the session that held it. A value observed and never reflected is in group 0.
 
-| Reflections after the value | C4 OM, default thresholds | C7 OM, frequent compression | C5 OM, frequent compression + pinned values |
-|---|---|---|---|
-| 0 | 7 of 30 | 0 of 3 | 1 of 4 |
-| 1-2 | n/a | 1 of 3 | 2 of 2 |
-| 3 or more | n/a | 5 of 24 | 24 of 24 |
+| Reflections after the value | C4 OM, default thresholds | C7 OM, frequent compression | C5 OM, frequent compression + pinned values | C10 OM, default thresholds + pinned values |
+|---|---|---|---|---|
+| 0 | 7 of 30 | 0 of 3 | 1 of 4 | 25 of 30 |
+| 1-2 | n/a | 1 of 3 | 2 of 2 | n/a |
+| 3 or more | n/a | 5 of 24 | 24 of 24 | n/a |
 
-| Value's session, as a share of the thread | C4 OM, default thresholds | C7 OM, frequent compression | C5 OM, frequent compression + pinned values |
-|---|---|---|---|
-| first third | 2 of 13 | 1 of 13 | 13 of 13 |
-| middle third | 5 of 12 | 5 of 12 | 12 of 12 |
-| last third | 0 of 5 | 0 of 5 | 2 of 5 |
+| Value's session, as a share of the thread | C4 OM, default thresholds | C7 OM, frequent compression | C5 OM, frequent compression + pinned values | C10 OM, default thresholds + pinned values |
+|---|---|---|---|---|
+| first third | 2 of 13 | 1 of 13 | 13 of 13 | 13 of 13 |
+| middle third | 5 of 12 | 5 of 12 | 12 of 12 | 12 of 12 |
+| last third | 0 of 5 | 0 of 5 | 2 of 5 | 0 of 5 |
 
 #### Compression and cost per thread
 
@@ -174,8 +209,9 @@ Per-cycle ratio = tokens of messages handed to the Observer / tokens of observat
 | C4 OM, default thresholds | 2 | 0 | 12.6x | 13.4x | 112,436 | $0.014 | 47s |
 | C7 OM, frequent compression | 9 | 6.5 | 7.4x | 28.1x | 417,340 | $0.064 | 291s |
 | C5 OM, frequent compression + pinned values | 9 | 10 | 2.0x | 2.7x | 570,460 | $0.086 | 321s |
+| C10 OM, default thresholds + pinned values | 2 | 0 | 2.3x | 2.5x | 123,539 | $0.015 | 27s |
 
-Answering one question, agent tokens at list prices (median): C1 $0.0081, C3 $0.0007, C4 $0.0014, C6 $0.0018, C7 $0.0005, C5 $0.0026.
+Answering one question, agent tokens at list prices (median): C1 $0.0081, C3 $0.0007, C4 $0.0014, C6 $0.0018, C7 $0.0005, C5 $0.0026, C10 $0.0032, C8 $0.0020, C9 $0.0003.
 
 C6 called `recall` on 1 of 38 questions (0.11 calls per question).
 
@@ -189,7 +225,7 @@ C6 called `recall` on 1 of 38 questions (0.11 calls per question).
 
 2 case runs failed twice and are left out of every condition for that run (`results/tau/errors.jsonl`): update-001 r1, update-003 r1.
 
-API spend logged for the tau suite, pilots included: $7.50 (Observer and Reflector $6.88, agent $0.61, judge $0.02).
+API spend logged for the tau suite, pilots included: $12.35 (Observer and Reflector $11.50, agent $0.83, judge $0.02).
 <!-- report-tau:end -->
 
 ## Study 2: long suite
@@ -558,7 +594,8 @@ cp .env.example .env
 
 Studies 2 and 3 call the Anthropic API for the agent, the Observer and the Reflector, so
 they need `ANTHROPIC_API_KEY` and cost money: about $0.18 per case per run for all six
-conditions, $21.50 for study 2 and $7.50 for study 3 as run here. Ollama is still needed
+conditions, $21.50 for study 2 and $12.35 for study 3 with its follow-up condition and
+baselines as run here. Ollama is still needed
 for C3's embeddings.
 
 | Command | What it does |
@@ -569,7 +606,7 @@ for C3's embeddings.
 | `pnpm build:cases:tau` | Rebuilds `cases-tau/` from tau-bench (clone it first, see below) |
 | `pnpm bench:tau --runs 1 --cap 8` | Study 3 |
 | `pnpm report:tau` | Study 3 tables into `results/tau/` and this README |
-| `pnpm bench:baselines --tau --run-id <id>` | Rolling-summary and Mem0 baselines beside a study 3 run (not run yet) |
+| `pnpm bench:baselines --tau --run-id <id>` | Rolling-summary and Mem0 baselines beside a study 3 run |
 | `npx tsx scripts/pin-coverage.ts --tau` | Offline: what the add-on would pin on a suite's threads, and how large the block is |
 
 Run one `--runs N --resume <runId>` invocation per run in studies 2 and 3: the runner's
@@ -622,9 +659,12 @@ Studies 2 and 3:
   it is not a general memory benchmark.
 - One model (`claude-haiku-5-5`) as agent, Observer and Reflector. A stronger Observer may
   keep more.
-- The frequent-compression settings are a proxy for a much longer thread. The add-on has
-  been measured only under them, where it reflects on every turn; its behaviour at default
-  thresholds is not measured yet.
+- The frequent-compression settings are a proxy for a much longer thread. The add-on at
+  default thresholds was measured in one exploratory run on study 3 only.
+- The baselines are default configurations of a rolling summary and of Mem0, with tool
+  results written into the message text. Neither is tuned for tool-heavy threads, and Mem0
+  answers from 10 retrieved memories plus the last 4 messages, a far smaller prompt (a
+  median of 2,133 tokens) than any other condition.
 - Neither study reached the 100k+ thread length at which OM's defaults reflect on their own.
 - Study 2 ran across two interruptions, so its wall-clock times are not meaningful; token
   counts and per-call medians are unaffected.

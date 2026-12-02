@@ -930,5 +930,445 @@
  "0dbe117b4594d9db1e8a52c4aa5e3219b988a4b544366b18cb25f08ea276283e": {
   "verdict": "correct",
   "valueStated": "466.75"
+ },
+ "f33af802b4d8e8d2731a61efe74d7bc392d01e31ff22ee2f87b661e9a74922ca": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "9cd466877ee8e3dd1132607288f66ae96e8136e8f958e41e51e028080ce879f3": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "32604d4e23ac37a30d362c4c91cdb174dc3bb6c4bb9b47b699c3101b795eab96": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "d13d0a4ca1f41ab5e92b6891cb006b5a255f54fe10a04c8b3a9f1bfa2b69504a": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "0f7ca8485000402c70303a74266de8fab1633f2e759d204ebac8d46a4f09a2bb": {
+  "verdict": "correct",
+  "valueStated": "943 Maple Drive"
+ },
+ "b4e5b8cca10189abf79f7d9c9052495664d2244a7f79bae2dbe567128786e525": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "502158e80b20cfde2518ffc01bd10118e43dbf99f1aefca1d39e945954ae3a23": {
+  "verdict": "correct",
+  "valueStated": "395020036732"
+ },
+ "b9c1dd3b949149cb9f93891619dbc634b228f98e835a1d0d77218b0cc377be4d": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "bf8eabd5ba126237f85d3dfb3ae0dba899384ee33254591d70991fc5eb5a2556": {
+  "verdict": "correct",
+  "valueStated": "194496721133"
+ },
+ "e5a0f6b4d684e83a08757199af28b63c70a4dd47264a80864168af2a3793d36e": {
+  "verdict": "correct",
+  "valueStated": "907614527588"
+ },
+ "5bf6c219a2baa32e522435cdedfe6f0f9714c7d62381c42e8e4a2f9e4f6abd6a": {
+  "verdict": "correct",
+  "valueStated": "682308736931"
+ },
+ "0e3bd0f686a6d6d29f51c028faf40d342326295fa5363594c35f0709930beb2b": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "b49516f863dc834f1472372951b292aa5f4d79f3ef9409e81f7b81165d50f01d": {
+  "verdict": "correct",
+  "valueStated": "269178517234"
+ },
+ "1aec09ba6a4ebcc0bf9f721909b8549ac084e45d9f39cf2f90de1daeaf5a309f": {
+  "verdict": "correct",
+  "valueStated": "326433164179"
+ },
+ "e239106902d66de9a2ba65145ff730fa9fd40c4cfaf1e71773ea850cacf657a4": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "31d6131570020f2cc16db8674d884242d11aaa9d280360f0fd70f4a55b34041b": {
+  "verdict": "correct",
+  "valueStated": "235464230524"
+ },
+ "ba9cfb95c924e7ec9699f2d0cac5367ab4cf010ab9b9ca0e10a2d73a45855a0e": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "4c177c99ef7dd4589d4fc37e8b299cdbb4226ea6fe421db311874e9d9510ecba": {
+  "verdict": "correct",
+  "valueStated": "500530764322"
+ },
+ "c0f79e0bf66954f785f6092a9cf458ff7db616780839a03d444bed25cb4b2d8c": {
+  "verdict": "correct",
+  "valueStated": "1635.75"
+ },
+ "aec1ee98d4b16c823332dce5822492c473d19bc213dd525f30ed0b1aa799cc14": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "b7c8e4c6e2e204d2a0c40080609e363dff5e3affd4a3948dbbbf2a4f80678386": {
+  "verdict": "correct",
+  "valueStated": "$46"
+ },
+ "b40e6cacfa507fcc0c35fa6809ae30da6f468594d581d64d63e2596162fc546d": {
+  "verdict": "correct",
+  "valueStated": "1097.48"
+ },
+ "a1df19d8a5a2e01385d7ff5662bc71dbd63316a92cf8fd1ee478f1d2c4f682f3": {
+  "verdict": "correct",
+  "valueStated": "96.35"
+ },
+ "769697697f80f0c419ba2c7e9115ff3bb54894e142ddf5e673241e8dcc358698": {
+  "verdict": "correct",
+  "valueStated": "$244.34"
+ },
+ "3079440a797d4dbe643095abef1827c6d07a8b9ace858b82ce7bd9827fd2f972": {
+  "verdict": "correct",
+  "valueStated": "95.08"
+ },
+ "e23e26bbc46d9188bc65a512573fccd0c214030c984b3b3cb46d5f0849263892": {
+  "verdict": "correct",
+  "valueStated": "2866.37"
+ },
+ "ad5b97433e50695ae46eae327a9c5e94762f70da1516e1b658f24564ef1a4b6f": {
+  "verdict": "correct",
+  "valueStated": "yusuf.rossi7301@example.com"
+ },
+ "21dc406daa858db952bcda79b9be62e68a049c74335ce73b82ac5ef6856e76d5": {
+  "verdict": "correct",
+  "valueStated": "#W3586556"
+ },
+ "2449fc7bc1a22d3f68a3b1c42d8eed778b65c6aae47e6d88ce87573d66bf529c": {
+  "verdict": "correct",
+  "valueStated": "#W8660475"
+ },
+ "8db51b5c73ae8858df28dbb6623cf305dead654aa9586701c8e216af935b1bd6": {
+  "verdict": "correct",
+  "valueStated": "#W2806889"
+ },
+ "57e329b9b60b60cf120861bdce7165e3043162b10febbb76838552b1e8f5158d": {
+  "verdict": "correct",
+  "valueStated": "144 Lakeview Drive, Suite 925, New York, NY 10228, USA"
+ },
+ "72dce31f0cb9d290d327c29e238ba00b3441de3f2b98617ea3c4e6de870095e3": {
+  "verdict": "correct",
+  "valueStated": null
+ },
+ "d2b16a9a9f6022b4bcad7699f7f4bf5e58f6d25fe2f0cf2716d35a605b541541": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "c48adfae4ae8c4f3123831abacacef4f5d78e9246d3e0b13434be486addfc3d2": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "5d8e0f96b4cdce8b679bfd7278a9064ac7457340716ac6d0a2312c56fc5f87ca": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "6e0135231e5a78ca7f1e6d855b36a977d230f6ec2d6b7bbd4383d5bacca56bdd": {
+  "verdict": "correct",
+  "valueStated": "245 Laurel Lane"
+ },
+ "2d84bb8917e0ff61a25e3251f93af4ef6bbd008ddac998069c5a3a2f3f57394d": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "bfd01bb05d933a5f9769476d26bf96c9d3e677e1f29aaab7911f67bd495567e9": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "e17e7c7a77d37f96810121fc0970d983b473e6ccdb62834c4aebf085f4ddf3a1": {
+  "verdict": "correct",
+  "valueStated": "269178517234"
+ },
+ "085bdd4319bd3ab617365e9e9be952d07635cc44c58bef191d97e433db036a28": {
+  "verdict": "correct",
+  "valueStated": "621 Cedar Street, Suite 273"
+ },
+ "fe3c9f0430968f327a6ce171863b948c748195aafbb74c9c191ba7125a1775a9": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "ededd85db55abba296793f48d2f8313e05e3c52b7ac0b97ab37e170ecd93fb56": {
+  "verdict": "correct",
+  "valueStated": "907614527588"
+ },
+ "e94b48d596c27b415d8275130cda79362b99afa024f6969e5c642cdfe1a484b9": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "9123dfbf98460470806ee750968da2440b9dad98fa73139f911535a0b282f7a7": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "ea273af31ef125da6c41d79f295fe6503209c1f9230dc5fbf593d17961a0a187": {
+  "verdict": "correct",
+  "valueStated": "326433164179"
+ },
+ "72b6ce6a6b8fd6363e3244509728b42104785724dbeeadb506fc8f62d5ffcfd7": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "c138b98b6ad3c330c2518c0e1e06879c9875e6bb9edfa98d2a52d3fe465d7696": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "34c66c8e62d3e53590563d5e0faf2f87699d6328496ddc4140c4f6ff795adc61": {
+  "verdict": "correct",
+  "valueStated": "1635.75"
+ },
+ "f99ed63652e13a4d7263a15a6187fcfd52cdad390ba980e82dbfc53b91cf93c7": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "8ac800fe585c65e354ce66e60fa32b02eb464fcceb05c3cd5322b90da6482a79": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "77c9b5bf133a1523a4eea8eed22a9064c842e2086a2c4e04a62db07280b52305": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "750c1fd493f6c4382f61b61815a0b9e5b9f90463cd4853cb660e7bc1a416072e": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "073626a55799b9f4d33c85af191b1105dd6847441021021c66a41b807b13a0f5": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "d26b651b8f6521dfd92b074766d0641aec0cb423411205283da49dbd1ac27d63": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "238a73806df614e5b8091b5d311bc02927684fb31e65bb597ec7329ebd5e534d": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "889808fb197e94bd39ba78c7e6cdc7a74fc58251a682faff7566f3571ac40359": {
+  "verdict": "correct",
+  "valueStated": "2866.37"
+ },
+ "549ffd864b7b39f07db4bc8caf9b93802619159996c1e1557af88eb5b59d5e98": {
+  "verdict": "correct",
+  "valueStated": "yusuf.rossi7301@example.com"
+ },
+ "3440b5c32793194ef1845016d440a78b287dcad8815c66406b9aae3bc3551f84": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "c59b3e34465f006e8044569b70f8c58b7aa48525a1f923e5c4418c28e5e5862e": {
+  "verdict": "correct",
+  "valueStated": "#W2806889"
+ },
+ "ad8d5b5914700ec59992941d4d08cc747ac2d3b8ad0d51ff743b3a535c8c76ef": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "20d773296b236ca0dd721d367b0a6bf5b9b97b4c199c2d51ce05692ffb6fb448": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "94c545b4c07262a157bc573e78c7e57d87fb721c3fe3a821a2a7a186946dfb14": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "cee281f4d31fd8131b58121986652440784f0deab7901e9b9f9de8625002ae4b": {
+  "verdict": "correct",
+  "valueStated": "144 Lakeview Drive"
+ },
+ "4201e1ae03a2c0bdfa322606f7cd262f440642181a4d02a198ece677be4945ab": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "2aa47d6ef167f12f33dd5ed48eac276620f25f6642195454973f32f36e0f6def": {
+  "verdict": "correct",
+  "valueStated": "476 Maple Drive, Suite 432, New York, NY 10093"
+ },
+ "4bcfdf30917978d5e6a5c25da6ca87b72abe495cbd963c70926cc8257690ff43": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "a420589b2ef92f43a8a58d26b9b6a291bf0aedd94dcf377e918200e19b301504": {
+  "verdict": "correct",
+  "valueStated": "565 Maple Drive"
+ },
+ "be8251a7510c305ee8b7181c0a6069a8a6db2fe6c0693d2cc45f350ebbe8bd03": {
+  "verdict": "correct",
+  "valueStated": "46.13"
+ },
+ "2f6df8adb0cc1e5feb1d036423f4664ffbf893b9825ec3d674ed51e086e8c8fe": {
+  "verdict": "correct",
+  "valueStated": "153.23"
+ },
+ "7c4bf10e3ef69f0a593c667a65113a65cb8e1604478b6f3b5e3fab890e0f3e6b": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "f96973688b475ac51380f371e0ee605814704f05107470f3a6da9195f0c29c13": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "66f497360e6a51ca81e67200d51cb4d0a41346fc3d3f519d75c932aaebd69c67": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "0a316d03c23ccd11e06d55b870c2d7d82d310a06d4155edeec91ecd46eabcadf": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "de5aa2aac4c268b33d86f38891356be6b245d7b7838ec30d0760e93de9ec150d": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "f919deaee692720edd9ee696399f663dcc569f397797854fa0e6ace3a9204caf": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "fa0cf7d094b6a6b6834a034a806f017ab2026db7038b61879572fd9f10e08b3c": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "c583c189206a7403caeb0687b7b48e58ae5033e5b7b3242e384f82017d8dfbb6": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "65838c1e0f02050fa3b3aac60e54c4ec9d1b50ea6ce4c66f92e3d8de0b8a1779": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "4f04ddffd673fac301f7db9c6e32d6173c3610f9d8d59b8a18f12b0dea24fa3a": {
+  "verdict": "correct",
+  "valueStated": "194496721133"
+ },
+ "f280a12fe8f2041f7f8af3521a999bddc073dfaabb0138f0174e48fbc36eb2c4": {
+  "verdict": "correct",
+  "valueStated": "907614527588"
+ },
+ "bfc59f2a37208028aeb4a0c22faacd6fafb3c3ffb45cf66cd82ecd65ff3148d7": {
+  "verdict": "correct",
+  "valueStated": "682308736931"
+ },
+ "499ef07e6f89bb5e703632e959a5c514d73bdc247bc8fe9add3cae7f5b162cbf": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "2513bda0eb1448e27abb1b4ca9bc71f10ee00937ffa2c6686c1a1c126a17d283": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "03df25392e02b40a62fe195a4ec020960907be0a59c7b3417b2e7b390e13715a": {
+  "verdict": "correct",
+  "valueStated": "326433164179"
+ },
+ "2719e3e38e1cf9f50da055047efbfc745ab215a1b5f31b3bb3aba48bfc03cb3d": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "702407589193d2ba6f155ab3922850c7f57de617a3e46ed5268ad8b87e0b333a": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "cb58a1b7db00939ce98fcf20b1a68f3312382139440ca844c53a1e58cd738877": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "93227be0edc3e65886a2424f27f4b5c4ef2e02c663d5e362a5c9becc67b95842": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "07075d436091f608ae6a71ce6c90ef69058476acdc527771c3b5dc505ffe30c8": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "74d6583cd25630f140a21048b4768b50c9ae36b4f40d8face533559b98ecfe8a": {
+  "verdict": "correct",
+  "valueStated": "$829.43"
+ },
+ "43312f3598627b2e3763f9937dc8be55f0eaa7a26ed2f6dfea186e01b742d481": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "b4ea0b8a510bfd8be7c2df76cebc893c6cec46fb83069df9391019202736769c": {
+  "verdict": "correct",
+  "valueStated": "244.34"
+ },
+ "74b49e211fa19a116caef429aaed91cc3a793881daa3ee733a9b662afa029d82": {
+  "verdict": "correct",
+  "valueStated": "96.35"
+ },
+ "964a953b438144ec6c39e5632dee24873b5745d5a6e45851696d296c0a624a8e": {
+  "verdict": "correct",
+  "valueStated": "$1,097.48"
+ },
+ "b3ad00a5a25248c8a35c0d0e597d2b38271a289b7e7650aa1d5050474f0cbcd3": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "523a913b64769f0d95ab585bce8c6ce1c6b313184dd20619412cc7bbac84fd5c": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "9dcd07b8c997a1113c87cdd3766a6b1ff275d303af7edf3f27201f4031ba5670": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "9184cc8ef9ffcfd6229c2cdf048b76bd14c06a7718cec18840d491226f07bfe6": {
+  "verdict": "correct",
+  "valueStated": "$2,866.37"
+ },
+ "3252743f4d544f9707d5d3b213558f932e2c98410ac163cf247026f953e4b65f": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "7d740d3b3d41dbc1cfa5da753b336fbd613eee930fe4237ed33c3efd2ab90e93": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "a0f6d3e028f940ddd0bd4384bb57f0798e416423ef6e8f0ef1eee6d647eea525": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "ce9c56ba5f0294d59f5685179e4a802dc88c6f43113ff88fce3a9472f106d091": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "c07f616118a350ac66c0e6d2a70eb816ddbc4de1508f668783200391dc6bc1d8": {
+  "verdict": "correct",
+  "valueStated": "159 Hickory Lane, Suite 995"
+ },
+ "600e5988c14c7cc247c630d483369c279ca445340c1ecd4733cf1b6b7db23b43": {
+  "verdict": "correct",
+  "valueStated": "144 Lakeview Drive"
+ },
+ "d2484dddb77411bdba20fe0661a28144b34c5d358990a5e00a6b082023200e49": {
+  "verdict": "correct",
+  "valueStated": "476 Maple Drive, Suite 432, New York, NY 10093"
+ },
+ "940a4c4af89266962b6a5582e285522263199ba9838eeac2c998a0478f9bccf7": {
+  "verdict": "correct",
+  "valueStated": "157 Oak Street, Suite 258, Phoenix, AZ 85033, USA"
+ },
+ "b311843446ba32ade4a8bb344a4ed9d5509a58ddfac98c590333fe4048b7c632": {
+  "verdict": "correct",
+  "valueStated": "565 Maple Drive"
+ },
+ "b6de94726558c5e32f670cb00b734ebcc38cbc533b0e3c12a62e0bd1762d1d38": {
+  "verdict": "correct",
+  "valueStated": "466.75"
+ },
+ "4b5685a8dd74bc929be21d51a65d36766618f43431e7ecfd6c546cabaed1b372": {
+  "verdict": "correct",
+  "valueStated": "46.13"
+ },
+ "bdd1448f26d3a9f7bd3f3e38ceac0d45c321cd663878fc95bb4d152b336361ee": {
+  "verdict": "correct",
+  "valueStated": "153.23"
  }
 }
