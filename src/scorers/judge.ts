@@ -7,15 +7,17 @@ import Anthropic from '@anthropic-ai/sdk'
 import { createScorer } from '@mastra/core/evals'
 import { anthropicClient, env, usd } from '../models.js'
 import type { Expected, Label } from '../schema.js'
+import { suite } from '../suite.js'
 
 export interface JudgeInput { question: string; expected: Expected }
 export interface Verdict { verdict: 'correct' | 'wrong' | 'abstained'; valueStated: string | null }
 
-const CACHE_FILE = 'results/judge-cache.json'
+// one cache per suite, so two suites can be run without overwriting each other's file
+const CACHE_FILE = suite.name === 'tau' ? 'results/tau/judge-cache.json' : 'results/judge-cache.json'
 let cache: Record<string, Verdict> | undefined
 const loadCache = () => (cache ??= existsSync(CACHE_FILE) ? JSON.parse(readFileSync(CACHE_FILE, 'utf8')) : {})
 const saveCache = () => {
-  mkdirSync('results', { recursive: true })
+  mkdirSync(suite.name === 'tau' ? 'results/tau' : 'results', { recursive: true })
   writeFileSync(CACHE_FILE, JSON.stringify(cache, null, 1))
 }
 
