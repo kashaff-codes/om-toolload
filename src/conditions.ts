@@ -10,9 +10,11 @@ import { LONG, TAU } from './suite.js'
 import { pinnedValues } from '../packages/pinned-values/src/index.js'
 
 // C7 exists only in the long suite, where C2 is dropped.
-export type ConditionId = 'C1' | 'C2' | 'C3' | 'C4' | 'C5' | 'C6' | 'C7'
-export const ALL_CONDITIONS: ConditionId[] = LONG ? ['C1', 'C3', 'C4', 'C6', 'C7', 'C5'] : ['C1', 'C2', 'C3', 'C4', 'C5', 'C6']
-export const MAIN_CONDITIONS: ConditionId[] = LONG ? ALL_CONDITIONS : ['C1', 'C2', 'C3', 'C4']
+// C10 exists only in the tau suite: the add-on at OM's default thresholds, an exploratory
+// follow-up added after the main tau run (PREREGISTRATION-TAU.md).
+export type ConditionId = 'C1' | 'C2' | 'C3' | 'C4' | 'C5' | 'C6' | 'C7' | 'C10'
+export const ALL_CONDITIONS: ConditionId[] = LONG ? ['C1', 'C3', 'C4', 'C6', 'C7', 'C5', ...(TAU ? (['C10'] as const) : [])] : ['C1', 'C2', 'C3', 'C4', 'C5', 'C6']
+export const MAIN_CONDITIONS: ConditionId[] = LONG ? ALL_CONDITIONS.filter(k => k !== 'C10') : ['C1', 'C2', 'C3', 'C4']
 
 export const CONDITION_LABELS: Record<ConditionId, string> = LONG
   ? {
@@ -23,6 +25,7 @@ export const CONDITION_LABELS: Record<ConditionId, string> = LONG
       C5: 'OM, frequent compression + pinned values',
       C6: 'OM, default thresholds + retrieval',
       C7: 'OM, frequent compression',
+      C10: 'OM, default thresholds + pinned values',
     }
   : {
       C1: 'Full context',
@@ -32,6 +35,7 @@ export const CONDITION_LABELS: Record<ConditionId, string> = LONG
       C5: 'OM + pinned values',
       C6: 'OM + retrieval',
       C7: 'OM, frequent compression',
+      C10: 'OM, default thresholds + pinned values',
     }
 
 // Other memory approaches, run by src/run-baselines.ts on the long and tau suites.
@@ -58,7 +62,7 @@ export const RECENT_MESSAGES = 4
 
 // Which seeded database a condition reads. C4 and C6 read copies of one ingestion, so the
 // recall tool is the only difference between them.
-export const INGEST_GROUP: Record<ConditionId, string> = { C1: 'plain', C2: 'plain', C3: 'vector', C4: 'om', C5: 'om-pinned', C6: 'om', C7: 'om-frequent' }
+export const INGEST_GROUP: Record<ConditionId, string> = { C1: 'plain', C2: 'plain', C3: 'vector', C4: 'om', C5: 'om-pinned', C6: 'om', C7: 'om-frequent', C10: 'om-pinned-default' }
 
 export interface OMStats {
   observerInputTokens: number
@@ -212,7 +216,7 @@ export function buildMemory(cond: ConditionId, dbFile: string, stats: OMStats, p
           observation: { messageTokens: thresholds.messageTokens, bufferTokens: false },
           reflection: { observationTokens: thresholds.observationTokens },
           ...(retrieval ? { retrieval: { scope: 'thread' as const } } : {}),
-          hooks: TAU ? addonHooks(stats, cond === 'C5') : hooks(stats, cond === 'C5', LONG ? pinFileFor(dbFile) : null),
+          hooks: TAU ? addonHooks(stats, cond === 'C5' || cond === 'C10') : hooks(stats, cond === 'C5', LONG ? pinFileFor(dbFile) : null),
         },
       },
     }),

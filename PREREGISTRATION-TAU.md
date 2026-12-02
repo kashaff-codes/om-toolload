@@ -111,3 +111,19 @@ orders for different customers.
 - Questions are templated and all ask for a value from a tool result.
 - The recordings come from gpt-4o agents in 2024; the agent answering here is a different
   model reading their history.
+
+## Exploratory follow-up, added 2026-12-03 after the main run's results were seen
+
+The main run measured the add-on only under the frequent-compression thresholds, where its
+pinned block is larger than the reflection threshold and OM reflects on every turn. The
+setting someone would deploy is the add-on at OM's default thresholds, so one condition is
+added:
+
+| ID | Condition | Memory config |
+|---|---|---|
+| C10 | OM, default thresholds + pinned values | C4's thresholds (30,000 / 40,000), no retrieval, the add-on at its defaults |
+
+It runs on the same 40 cases under the main run's id, one run, with a $1.50 cap. I expect it
+to be close to C5 in accuracy with a normal answer time. It was chosen after seeing that C5
+worked, so it is reported as exploratory, with C10-C4 and C10-C1 as its comparisons. The
+baselines (C8, C9) are run after it as planned above, with their $3 cap.

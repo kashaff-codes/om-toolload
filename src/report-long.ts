@@ -52,7 +52,7 @@ const num = (x: number) => (Number.isNaN(x) ? 'n/a' : Math.round(x).toLocaleStri
 const pval = (p: number) => (p < 0.001 ? '< 0.001' : p.toFixed(3))
 const of = (xs: boolean[]) => (xs.length ? `${xs.filter(Boolean).length} of ${xs.length}` : 'n/a')
 const name = (k: ConditionId) => `${k} ${LABELS[k]}`
-const om = conds.filter(k => ['C4', 'C5', 'C6', 'C7'].includes(k))
+const om = conds.filter(k => ['C4', 'C5', 'C6', 'C7', 'C10'].includes(k))
 const price = (model: string) => PRICES[hostedId(model) ?? ''] ?? { input: 0, output: 0 }
 
 const out: string[] = []
@@ -81,6 +81,8 @@ const PLANNED: [ConditionId, ConditionId, string][] = [
   ['C5', 'C7', 'L4: pinned values vs plain, both under frequent compression'],
   ['C6', 'C4', 'L5: retrieval vs plain, both at default thresholds'],
   ['C3', 'C1', 'L6: semantic recall vs full context'],
+  ['C10', 'C4', 'Pinned values vs plain, both at default thresholds (exploratory)'],
+  ['C10', 'C1', 'Pinned values at default thresholds vs full context (exploratory)'],
   ['C8' as ConditionId, 'C4', 'Rolling summary vs OM at default thresholds'],
   ['C9' as ConditionId, 'C4', 'Mem0 vs OM at default thresholds'],
 ]

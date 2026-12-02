@@ -56,8 +56,8 @@ function versions(cond: ConditionId): Record<string, string> {
   }
 }
 
-const usesOM = (c: ConditionId) => c === 'C4' || c === 'C5' || c === 'C6' || c === 'C7'
-const INGEST_AS: Record<string, ConditionId> = { plain: 'C1', vector: 'C3', om: 'C4', 'om-pinned': 'C5', 'om-frequent': 'C7' }
+const usesOM = (c: ConditionId) => c === 'C4' || c === 'C5' || c === 'C6' || c === 'C7' || c === 'C10'
+const INGEST_AS: Record<string, ConditionId> = { plain: 'C1', vector: 'C3', om: 'C4', 'om-pinned': 'C5', 'om-frequent': 'C7', 'om-pinned-default': 'C10' }
 
 async function ingest(group: string, c: Case, sessions: Awaited<ReturnType<typeof sessionMessages>>, dir: string) {
   const cond = INGEST_AS[group]!

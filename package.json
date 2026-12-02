@@ -33,6 +33,7 @@
     "@mastra/core": "1.78.0",
     "@mastra/libsql": "1.26.2",
     "@mastra/memory": "1.38.0",
+    "mem0ai": "3.3.1",
     "ollama-ai-provider-v2": "^4.0.1",
     "tokenx": "^2.2.0",
     "zod": "^4.6.7"
