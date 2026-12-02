@@ -11,6 +11,7 @@
 //
 //   pnpm bench:baselines --tau --run-id <main run id> [--conditions C8,C9] [--cases a,b] [--cap 3]
 import { appendFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { AsyncLocalStorage } from 'node:async_hooks'
 import { parseArgs } from 'node:util'
 import { Agent } from '@mastra/core/agent'
 import type { MastraDBMessage } from '@mastra/core/agent'
@@ -68,6 +69,26 @@ async function ingestSummary(sessions: MastraDBMessage[][]): Promise<Ingested> {
   return { context, memoryText: summary, writerIn, writerOut, calls, ingestMs: Date.now() - t0 }
 }
 
+// Mem0 does not report token usage, so its Anthropic calls are metered here: every
+// /v1/messages response made while a case is being ingested adds its usage to that case.
+const meter = new AsyncLocalStorage<{ input: number; output: number; calls: number }>()
+const realFetch = globalThis.fetch
+globalThis.fetch = async (input: any, init?: any) => {
+  const res = await realFetch(input, init)
+  const tally = meter.getStore()
+  if (tally && String(typeof input === 'string' ? input : (input?.url ?? input)).includes('/v1/messages')) {
+    try {
+      const usage = ((await res.clone().json()) as any)?.usage
+      if (usage) {
+        tally.input += usage.input_tokens ?? 0
+        tally.output += usage.output_tokens ?? 0
+        tally.calls++
+      }
+    } catch {}
+  }
+  return res
+}
+
 // ---- C9: Mem0. Loaded on demand so C8 runs without the package installed.
 async function ingestMem0(caseId: string, sessions: MastraDBMessage[][], question: string, dir: string): Promise<Ingested> {
   const t0 = Date.now()
@@ -80,16 +101,18 @@ async function ingestMem0(caseId: string, sessions: MastraDBMessage[][], questio
     vectorStore: { provider: 'memory', config: { collectionName: caseId, dimension: 768, dbPath: `${dir}/mem0-${caseId}.db` } },
     disableHistory: true,
   })
-  for (const msgs of sessions) {
-    await memory.add(msgs.map(m => ({ role: m.role === 'user' ? 'user' : 'assistant', content: messageText(m) })), { userId: caseId })
-  }
+  const tally = { input: 0, output: 0, calls: 0 }
+  await meter.run(tally, async () => {
+    for (const msgs of sessions) {
+      await memory.add(msgs.map(m => ({ role: m.role === 'user' ? 'user' : 'assistant', content: messageText(m) })), { userId: caseId, timestamp: msgs[0]!.createdAt })
+    }
+  })
   const found = await memory.search(question, { filters: { user_id: caseId }, topK: 10 })
   const everything = await memory.getAll({ filters: { user_id: caseId }, topK: 1000 })
   const text = (r: any) => (r.results ?? r).map((x: any) => `- ${x.memory}`).join('\n')
   const recent = sessions.flat().slice(-RECENT_MESSAGES)
   const context = `## Memories relevant to the question\n\n${text(found) || '(none)'}\n\n## Most recent messages\n\n${render(recent)}`
-  // Mem0 does not report token usage; its cost is taken from the API account, not this ledger
-  return { context, memoryText: text(everything), writerIn: 0, writerOut: 0, calls: sessions.length, ingestMs: Date.now() - t0 }
+  return { context, memoryText: text(everything), writerIn: tally.input, writerOut: tally.output, calls: tally.calls, ingestMs: Date.now() - t0 }
 }
 
 async function main() {
@@ -119,7 +142,8 @@ async function main() {
     for (let job = queue.shift(); job; job = queue.shift()) {
       if (spent() >= Number(args.cap)) return console.error(`spend $${spent().toFixed(2)} reached the cap; stopping`)
       const { c, k } = job
-      try {
+      // as in the main runner: one retry, then the case is logged and left out
+      for (let attempt = 1; attempt <= 2; attempt++) try {
         const sessions = await sessionMessages(c)
         const thread = sessions.flat().map(messageText).join('\n')
         const ing = k === 'C8' ? await ingestSummary(sessions) : await ingestMem0(c.id, sessions, c.question, dir)
@@ -152,8 +176,10 @@ async function main() {
         appendFileSync(LEDGER, JSON.stringify(row) + '\n')
         writeFileSync(`${suite.resultsDir}/transcripts/${runId}/${k}-${c.id}-r${run}.md`, `# ${k} ${c.id} run ${run}\n\n**Q:** ${c.question}\n\n**Expected:** ${JSON.stringify(c.expected)}\n\n**Answer:** ${answer}\n\n**Exact:** ${exact.label} · **Judge:** ${row.judgeLabel ?? 'n/a'}\n\n## Memory the agent read (${row.finalObservationTokens} tokens)\n\n\`\`\`\n${ing.memoryText}\n\`\`\`\n`)
         console.log(`  [${c.id}] ${k}: exact=${exact.label} judge=${row.judgeLabel ?? '-'} ($${spent().toFixed(2)}) "${answer.slice(0, 90).replace(/\n/g, ' ')}"`)
+        break
       } catch (e) {
-        console.error(`  [${c.id}] ${k} failed: ${e instanceof Error ? e.message : e}`)
+        console.error(`  [${c.id}] ${k} attempt ${attempt} failed: ${e instanceof Error ? e.message : e}`)
+        if (attempt === 1) continue
         appendFileSync(`${suite.resultsDir}/errors-baselines.jsonl`, JSON.stringify({ runId, run, condition: k, caseId: c.id, error: String(e), at: new Date().toISOString() }) + '\n')
       }
     }
