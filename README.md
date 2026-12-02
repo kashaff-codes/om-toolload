@@ -35,8 +35,10 @@ study 3, full context answered 38 of 38 and OM answered 16. The other 22 answers
 don't know", not wrong values: there was no silent failure in any OM condition. The log
 explains it. The expected value was in the observation log for 7 of 30 checkable answers.
 The Observer was handed about 30,000 tokens of conversation at a time and wrote notes a
-twelfth of that size. In `exact-001`, for example, its notes list the order's items,
-prices and payment and leave out the tracking number.
+twelfth of that size. Tracking numbers were in the log for 0 of 11 questions about them,
+emails for 0 of 2, payment amounts 1 of 4, item prices 2 of 7 and addresses 4 of 6. In
+`exact-001`, for example, the notes list the order's items, prices and payment and leave
+out the tracking number.
 
 **2. My own synthetic threads did not show this.** Study 2 used the same models, the same
 settings and threads of the same length, and OM at default thresholds matched full
