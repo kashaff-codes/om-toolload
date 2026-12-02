@@ -22,6 +22,7 @@
     "report": "tsx src/report.ts",
     "report:long": "tsx src/report-long.ts --long",
     "report:tau": "tsx src/report-long.ts --tau",
+    "demo": "tsx demo/server.ts",
     "spike": "tsx scripts/spike.ts",
     "typecheck": "tsc",
     "test": "vitest run",

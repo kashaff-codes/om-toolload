@@ -356,8 +356,9 @@ const squash = (s: string) => s.toLowerCase().replace(/[^a-z0-9.]/g, '')
 /**
  * Checks an observation log against the tool results it was built from: every value the
  * extractor would pin is looked up in the log, ignoring case, spacing and punctuation.
- * Run it on a thread's stored messages and its current observations to see what compression
- * dropped. It makes no model calls.
+ * Run it on the messages the Observer has been given (collect them in `beforeObservation`)
+ * and the thread's current observations to see what compression dropped. Messages not yet
+ * observed are still read in full by the agent, so leave them out. It makes no model calls.
  *
  * Booleans and values shorter than `minLength` (default 4) are left out: they match by chance.
  */

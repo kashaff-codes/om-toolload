@@ -9,5 +9,5 @@
     "resolveJsonModule": true,
     "noEmit": true
   },
-  "include": ["src", "scripts", "test", "packages/*/src", "packages/*/test"]
+  "include": ["src", "scripts", "test", "demo", "packages/*/src", "packages/*/test"]
 }
