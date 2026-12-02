@@ -73,16 +73,18 @@ async function ingestMem0(caseId: string, sessions: MastraDBMessage[][], questio
   const t0 = Date.now()
   const { Memory } = (await import('mem0ai/oss' as string)) as any
   const memory = new Memory({
-    llm: { provider: 'anthropic', config: { apiKey: env.anthropicKey, model: SUMMARY_MODEL } },
+    // Mem0's Anthropic wrapper always sends a temperature (0.1 unless set) and caps output at
+    // 2,000 tokens; claude-haiku-5-5 only accepts the default temperature, so both are set here.
+    llm: { provider: 'anthropic', config: { apiKey: env.anthropicKey, model: SUMMARY_MODEL, temperature: 1, maxTokens: 8000 } },
     embedder: { provider: 'ollama', config: { model: 'nomic-embed-text', url: env.ollamaBaseURL.replace(/\/api$/, '') } },
     vectorStore: { provider: 'memory', config: { collectionName: caseId, dimension: 768, dbPath: `${dir}/mem0-${caseId}.db` } },
-    historyDbPath: `${dir}/mem0-history-${caseId}.db`,
+    disableHistory: true,
   })
   for (const msgs of sessions) {
     await memory.add(msgs.map(m => ({ role: m.role === 'user' ? 'user' : 'assistant', content: messageText(m) })), { userId: caseId })
   }
-  const found = await memory.search(question, { userId: caseId, limit: 10 })
-  const everything = await memory.getAll({ userId: caseId, limit: 1000 })
+  const found = await memory.search(question, { filters: { user_id: caseId }, topK: 10 })
+  const everything = await memory.getAll({ filters: { user_id: caseId }, topK: 1000 })
   const text = (r: any) => (r.results ?? r).map((x: any) => `- ${x.memory}`).join('\n')
   const recent = sessions.flat().slice(-RECENT_MESSAGES)
   const context = `## Memories relevant to the question\n\n${text(found) || '(none)'}\n\n## Most recent messages\n\n${render(recent)}`
