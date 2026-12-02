@@ -104,7 +104,7 @@ async function ingestMem0(caseId: string, sessions: MastraDBMessage[][], questio
   const tally = { input: 0, output: 0, calls: 0 }
   await meter.run(tally, async () => {
     for (const msgs of sessions) {
-      await memory.add(msgs.map(m => ({ role: m.role === 'user' ? 'user' : 'assistant', content: messageText(m) })), { userId: caseId, timestamp: msgs[0]!.createdAt })
+      await memory.add(msgs.map(m => ({ role: m.role === 'user' ? 'user' : 'assistant', content: messageText(m) })), { userId: caseId })
     }
   })
   const found = await memory.search(question, { filters: { user_id: caseId }, topK: 10 })
