@@ -1366,5 +1366,2697 @@
  "8a9648dca461e5c2a8d8b54faf836b3a4da1b0ff7820fbbee57c3f207f0474b9": {
   "verdict": "correct",
   "valueStated": "3215 Maple Ave"
+ },
+ "9e2074daf52f39938aad909182babc7989fd6330e43d1aaf766fe45fbf8df00d": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "d89556827c8bc6cd5a8259114ba5d0353d988f96a0efd1266da03eb3d8c44734": {
+  "verdict": "correct",
+  "valueStated": null
+ },
+ "54cc0989b33fb11f77628ea904e4b5075726d640ec763be646c16b43ef5778e8": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "4f373fba468acc580dcf457432e049b6628bfdf5126d8bfd0dbc1d81eaca8e1d": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "b95c61a0d9c5c1f22b7865827ab8d74c3001f4c74e680120d31c266e9201fafb": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "a3ae79bd9aba41ea7ae1c0b28140c658e2a968127f1da630467f7eb9962178b6": {
+  "verdict": "correct",
+  "valueStated": null
+ },
+ "200b7466dba443b8cb8428ef5a26195919fddc2896bc4493aa3d3d47a3941b1a": {
+  "verdict": "correct",
+  "valueStated": null
+ },
+ "c4ce695148f080430b14e85ab704b7debe30fc8ec9eba316e70ff9a50ea05b63": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "302cb3cc442b14203bd6ef6570502ba2739861e24941479f54c723b6e441a789": {
+  "verdict": "correct",
+  "valueStated": null
+ },
+ "7880da7bc9108fec16b9ca70f5c245401b93117ddd9ef4120bb183a4678bce52": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "408a04db1e63051fbceba0d06f4872b204e4ac6804d6d3d20ffa8766f68daf63": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "adb495103feb446e1d4d274a136426fd1021c21402192b3d5c7b031ffc106a57": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "a252788480f4462184b597b21f173b39de506864f8f1454648e2ab315dd1251a": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "ba8ffdde31c4ec4f1a49c1740ddbfdf2a03814b8d122e0f914919713b1d2fcb7": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "19f4189ab168d25b0d57b89399386aaa87b87775b798e0691438a6c5062b855a": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "0ca8e0d4167af7d26fb22187251405132af9089eb40b3c1f6109aa5f2d420444": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "2b69d31842e4e96bb49b23616a70918961e01bd660821c6f472e36ef13435cfb": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "8ff2f54b68f8382fa66270f2980699390ee90c4ec8b12f18327b5028d227a850": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "b51c0fd6bfc9c6c0d4a2f296855bbc01da265273d02fb150fcc5eaf0535b1855": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "744537f3821eb3d764ffd1c8fba0a379051498c5089212395c6ec3480b43e2f3": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "77a2f04fe06da9cdcb0f95b39265f52f00c340927a94a4ad8febd9dc47c92872": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "8da2e5599c0d2bf88b8e185ed40b1ef72f43660c78c88b1e033acedfc86010cc": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "b1494ca611a59bcf2807c1354f3cc1405c2deebf904c7d1542f6793d346218ca": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "86dba748dab48d05b56a8c31a866fe1ab74a534e2440dbca697ac303fa2051ba": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "50ded56a40ffaafc55286d87cb511d06927732ad39e3aa52cd8bce5efe6318dc": {
+  "verdict": "correct",
+  "valueStated": "1ZB6835A6945168901"
+ },
+ "23c423e826faae74207bf8caa71d02cdb5e67fe39b9301a239e9ef16147c560b": {
+  "verdict": "correct",
+  "valueStated": "1ZB6835A6945168901"
+ },
+ "5766e27f76503c9239d22224ddbc7b885af3390577ae703f6ac679405fa39cf1": {
+  "verdict": "correct",
+  "valueStated": "1ZB6835A6945168901"
+ },
+ "d3af7a662250f57cf57316b2591d94a4e5ab8eaa23c27d5eb9b5a6a21ce1efb8": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "4706cf1de7df8bdd35ba23d7ba655c4b2dd6b7cdcf922284f99bf89d3b6fbe22": {
+  "verdict": "correct",
+  "valueStated": "677994120813"
+ },
+ "bb5eab7ca80160a7a8fab32420395c3f2f889afcd5be355563e084c7dd1d9e15": {
+  "verdict": "correct",
+  "valueStated": "677994120813"
+ },
+ "67a679851c790c407c1e123bf6ffb4b0a2af79a1fca8071af5f0b74af1325453": {
+  "verdict": "correct",
+  "valueStated": "677994120813"
+ },
+ "257a4ba41dfc448d7a3fd2b8f2a62025b4cd68d62f5f390cd3ca8084a775628a": {
+  "verdict": "correct",
+  "valueStated": "677994120813"
+ },
+ "3ab49b9e613b4cda5da260c8b62d74445f625dc7e852d64fdaa69655097dea78": {
+  "verdict": "correct",
+  "valueStated": "1ZB6835A6945168901"
+ },
+ "417baac93d6545be81dd166ddafe4d28ef2b768a1b656731d7bd84fdb511d5e7": {
+  "verdict": "correct",
+  "valueStated": "677994120813"
+ },
+ "66c6304a055c00e72cf6ae27ed7fda3537e1ba4179a132780414f982a9fcb44b": {
+  "verdict": "correct",
+  "valueStated": "$59.50"
+ },
+ "64c7269ef2b8f13e2e9bac596a9a1a229ed8e1c619cb2c2a870dbc8de23b6c2b": {
+  "verdict": "correct",
+  "valueStated": "$59.50"
+ },
+ "1fc97d215647e4ed0c702d50262c1a76386ee3d73ae0c2457f65200d45447b1b": {
+  "verdict": "correct",
+  "valueStated": "$59.50"
+ },
+ "ed6d200c84c9e911f4c37c7b743a263c8c01b13a94b18e1db6b5c5d25b33d6b3": {
+  "verdict": "correct",
+  "valueStated": "$59.50"
+ },
+ "2d77bfa8422fef9bcd65e16db6ce58c5b50f4e3b4410cd309e991220e63f0889": {
+  "verdict": "correct",
+  "valueStated": "$59.50"
+ },
+ "dfa51257f0d2798b687d94457da279d62416a9377c7a7a1fd38ce2bc74fb137b": {
+  "verdict": "correct",
+  "valueStated": "$59.50"
+ },
+ "e73885f6015537ccc296061a0d3cf5aa4802d3e20b99bbcb66b978fae9ccde80": {
+  "verdict": "correct",
+  "valueStated": "44.75"
+ },
+ "d73322f1b951ce879c40a187ee9c5ca3bc3d28edc6f7f08f5539569d2d11588c": {
+  "verdict": "correct",
+  "valueStated": "44.75"
+ },
+ "718abea085d00c119533a77b81af64a72ef21aa8d759d4d9ba70ed617afbc10b": {
+  "verdict": "correct",
+  "valueStated": "$44.75"
+ },
+ "4c98b5af7f905997c382e20d1ff43fddb8cc97c29e316fc9bfa8b138ade3d580": {
+  "verdict": "correct",
+  "valueStated": "$44.75"
+ },
+ "f77405628f635ab5e73dde6a8450bae17753c4a8ae3f806377a62a83574f21ee": {
+  "verdict": "correct",
+  "valueStated": "44.75"
+ },
+ "89fcc41c74c3c6c2e5134c56d74eed83207edc25e14e8ee2ab9dd2d30973d3c8": {
+  "verdict": "correct",
+  "valueStated": "44.75"
+ },
+ "64f093f3fe0a1b5d1de17714dd1ad8b769685c769dc65bd7773b40885b9cd39d": {
+  "verdict": "correct",
+  "valueStated": "jon.smyth63@proton.me"
+ },
+ "537825dfd462971dc05c2f399cb183469be3ac9710840b8320003fbd95100043": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "5fe0e9733730a32690b0e35f125cc7266494f0a6498e70ed0745e48d70184c28": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "dcbfd1e60827a3c850554d4cf4606cc11bf90dda65cc7405990c7f85fe772f8a": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "1e8c7af618a9dae97346c4303c93ffe19ef03649913ea9e74d459c41d3001abb": {
+  "verdict": "correct",
+  "valueStated": "katherine.lee5@gmail.com"
+ },
+ "6d154b51c05db866469434f6b28bcd452bfcef65226c5d13b0db8b7dbd65f77b": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "c0e516b135d7ef490e450fdc9f3b3e4650f119bc922fb3eff93eb9bd445d3d0d": {
+  "verdict": "correct",
+  "valueStated": "katherine.lee5@gmail.com"
+ },
+ "f56338c68d2ca0299404c3bf3e6860f553105772755a94ada3b599f4948318a8": {
+  "verdict": "correct",
+  "valueStated": "JD014641799967"
+ },
+ "96f7d5f36452c22af9077406b18b71555611a23f61e89e21f650ad9acd1f9220": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "e7bb313c34b85e6aeb54d590222927b6a0230a11720d1b88f7fd1ced17492d94": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "842f7d01fde2a84f682dd0fdd41d5c8ae64a2f2f2bd674164785b3216956280f": {
+  "verdict": "correct",
+  "valueStated": "katherine.lee5@gmail.com"
+ },
+ "765ac5c51b2c8147dd62cfaa259dc45fa80471bd7f3dd6e3c01bfdee2fb264da": {
+  "verdict": "correct",
+  "valueStated": "JD014641799967"
+ },
+ "41a677943547a69b40a751a8baf4e129482d26afe3a491235054b8d70a2361d6": {
+  "verdict": "correct",
+  "valueStated": "JD014641799967"
+ },
+ "5f79aaed25e254d88f4a7bf31d5f0cde59f78fae8bbe3e7f885f8b5ee928b35f": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "361d723d8ac0aa43f114247f83d9118b534d0f2c943d7491652e2076fc110a06": {
+  "verdict": "correct",
+  "valueStated": "JD014641799967"
+ },
+ "b20edb26280e3ae177d38d0adcc0b3f69d02833435e5c825c323d629f831725e": {
+  "verdict": "correct",
+  "valueStated": "$257.64"
+ },
+ "a32178446da55c10601689640e7c86fbbf94890fafea664e3b90e1a23d34dfcb": {
+  "verdict": "correct",
+  "valueStated": "257.64"
+ },
+ "7aedc62df69e45460df54b1ee3e4580b383d1feffbb9eec3e67d31a2aad21e39": {
+  "verdict": "correct",
+  "valueStated": "$257.64"
+ },
+ "312d96f0a476d378c242f9fbc3e142f493503a177dbf448adcc67037b5eda9b2": {
+  "verdict": "correct",
+  "valueStated": "$257.64"
+ },
+ "28ab14a3d385af0446328a71ee94b5fae60f442bcb66245d7f84f517f55eef85": {
+  "verdict": "correct",
+  "valueStated": "$257.64"
+ },
+ "77b50376a91a0e4465991fee91bd64325158257a2c558d35a8125a6f2ad63cc4": {
+  "verdict": "correct",
+  "valueStated": "257.64"
+ },
+ "54b396150c02810682688c67a35d7f70f5371dbf0be74a63c6dcc5a1d2524696": {
+  "verdict": "correct",
+  "valueStated": "ORD-5636"
+ },
+ "526710a5a1ef3fcb2f309c3fce69304631231f6530f68fa80da2536a4339d8ec": {
+  "verdict": "correct",
+  "valueStated": "ORD-5636"
+ },
+ "9b3f61295b3a143bd2a671fefbfc409e9aa856ad59db2caad99e5f4dcd000bc2": {
+  "verdict": "correct",
+  "valueStated": "ORD-5636"
+ },
+ "1d19b1aba350b7fc7eb485b25ff7b6815dcde733751a02472053ee68b4287ee2": {
+  "verdict": "correct",
+  "valueStated": "TKT-622602"
+ },
+ "75b33526ca7ba3ddd1ad13618a2ec7e0e938ca612e6e6ef03568010eedeb56e5": {
+  "verdict": "correct",
+  "valueStated": "ORD-5636"
+ },
+ "b207d55ee7f45b1611d0ec3b91ab4b5cea8d94ba7154b61af10ec7539f4cf417": {
+  "verdict": "correct",
+  "valueStated": "TKT-622602"
+ },
+ "217a1c1697017a309b6754829c03b7c07f7e6c895a18e0a41db8364efbecfaba": {
+  "verdict": "correct",
+  "valueStated": "ORD-5636"
+ },
+ "f9c714916fadb701c159395df9ffcca897a3654db2b092161930c929c9b7150f": {
+  "verdict": "correct",
+  "valueStated": "TKT-622602"
+ },
+ "e35706d99943018748853b51a735e02304fe2b0eea5e78b3d92fec19d9cb4fd7": {
+  "verdict": "correct",
+  "valueStated": "TKT-622602"
+ },
+ "93da843eaf0197d38aff58bbea04275798b720a7c5642c03eb79d4f53d9d1e58": {
+  "verdict": "correct",
+  "valueStated": "9441 Foxglove Ter"
+ },
+ "fe7f3657349e50d8bd896cd6531523d69a1fbae2dc96f227a4ca962d50d293f8": {
+  "verdict": "correct",
+  "valueStated": "TKT-622602"
+ },
+ "719b1790d4441c1a706c188522170b5926b28030065c82ffc529b1f39e78d47f": {
+  "verdict": "correct",
+  "valueStated": "9441 Foxglove Ter"
+ },
+ "f499f2ca2cf30158ce4e10badecdf4206a5773cddae137885f444f28a9744687": {
+  "verdict": "correct",
+  "valueStated": "9441 Foxglove Ter"
+ },
+ "2898c6f79625e7949942e8547d588d4b37fcae401b726d9add4579b0034bcb7e": {
+  "verdict": "correct",
+  "valueStated": "9441 Foxglove Ter"
+ },
+ "2b71cf1b6a81321b76307506a7f704477bbf40d90c5a9f6f7781cf9a4d747d0a": {
+  "verdict": "correct",
+  "valueStated": "9441 Foxglove Ter"
+ },
+ "a7168df698ca35dde095028cf8e7bcb4cc518143f60f1a6896acd7f5a22c6361": {
+  "verdict": "correct",
+  "valueStated": "TKT-622602"
+ },
+ "013e0225faedde1444e43e19be08c5895f00e86fabf9d35946469547f2ccdc9e": {
+  "verdict": "correct",
+  "valueStated": "9441 Foxglove Ter"
+ },
+ "eba72a442684e11f00211405dd70d9c7add54a562f718f0a780aa7671e50ff9f": {
+  "verdict": "correct",
+  "valueStated": "ORD-5636"
+ },
+ "69c28d07a903ddd4e6e270a1c963bfc76b3225e59834f7a58718922bacb9d9b2": {
+  "verdict": "correct",
+  "valueStated": "1Z32DA727696180534"
+ },
+ "832175da6e89867e9066819a716798043bcf58269f0edf4d4dbb20e05c83a004": {
+  "verdict": "correct",
+  "valueStated": "1Z32DA727696180534"
+ },
+ "1a3a4db6c703f0e4c3343711feb518b25a35b9aedf417b3ba0093853e95c9b23": {
+  "verdict": "correct",
+  "valueStated": "1Z32DA727696180534"
+ },
+ "9c8f8cf02b7850589df0c2c0a514326e5ba82e236f007854b8326fc98aa49a6f": {
+  "verdict": "correct",
+  "valueStated": "1Z32DA727696180534"
+ },
+ "6863da5a79bbb6a5cb7b0f9a22e1e91cc9967f8883fa19ee11aafad838235cd5": {
+  "verdict": "correct",
+  "valueStated": "1Z32DA727696180534"
+ },
+ "6aa90fdfd926a02834fc709978323185e3b1673c51d203e087749321ed57f67a": {
+  "verdict": "correct",
+  "valueStated": "1Z32DA727696180534"
+ },
+ "c02a014987237bff6968355e63e2f2c5cd4ee4f0fc02e4e804ae4852ffdaa0ae": {
+  "verdict": "correct",
+  "valueStated": "TKT-326984"
+ },
+ "12b5f93ecd74c29cc881fa04732f2d617c628fb25162ca8a4e6dbe33ebf5c662": {
+  "verdict": "correct",
+  "valueStated": "4704 Beacon St"
+ },
+ "359bb693853cd1a6c5e3a75fe15cf88e4a59b633954a28c0f36244a8b453fe63": {
+  "verdict": "correct",
+  "valueStated": "TKT-326984"
+ },
+ "f62ec375ee42f79836d613477d55a6b6b08bf3e2bf1126f104bfd8729bc6e172": {
+  "verdict": "correct",
+  "valueStated": "4704 Beacon St, Madison, WI 53774"
+ },
+ "3a941a246d2ad4164971a23a253946f15540ef8cfa670489aba5c195e95956ff": {
+  "verdict": "correct",
+  "valueStated": "TKT-326984"
+ },
+ "a614913c33758131c2a24237ad4098cf52835a80eb9136533b14e4559bdea3c7": {
+  "verdict": "correct",
+  "valueStated": "4704 Beacon St"
+ },
+ "e0b6eccec4038692ba2f18f89f0dd4943a73a9e9c9710abba5b860b3de03a058": {
+  "verdict": "correct",
+  "valueStated": "TKT-326984"
+ },
+ "afe999617c6bfaa9f8b469e9baf7b3d99e1843906cf50e233149228f09291e36": {
+  "verdict": "correct",
+  "valueStated": "4704 Beacon St"
+ },
+ "780a1c5ed13f9e988cc8dad2db2af2918df3983c05fe0c40cdc9b38416c993a7": {
+  "verdict": "correct",
+  "valueStated": "TKT-326984"
+ },
+ "b3e046fe76045fbef608e63bf9e3120384427a004255361ef3eeb415e130bddf": {
+  "verdict": "correct",
+  "valueStated": "4704 Beacon St"
+ },
+ "b06ab0728323193f68d66010fe5592667e7605d1320de71951b7d9c3178e6f67": {
+  "verdict": "correct",
+  "valueStated": "$238.13"
+ },
+ "0a708c3c9aec7d74cc0a5c923c78731156f89ae4b4ce3d602b542af3942bd59b": {
+  "verdict": "correct",
+  "valueStated": "TKT-326984"
+ },
+ "59a282c1a46c85d0e00d2eba65e3874312c08aa4333f26d55383e8ac08cf5fc5": {
+  "verdict": "correct",
+  "valueStated": "238.13"
+ },
+ "bfe12a304ea580ea7e860983bb2077d005c79a00393cc4b4be335afad19fa656": {
+  "verdict": "correct",
+  "valueStated": "$238.13"
+ },
+ "047410cfd7896487a43d4c11b4112a4f068e7036734edc281193a8c2beb0ce7c": {
+  "verdict": "correct",
+  "valueStated": "$238.13"
+ },
+ "4f337c58f2c8d55f4c92fbf8a9e2fd475844ce53c981637d115949e75c96cdb1": {
+  "verdict": "correct",
+  "valueStated": "238.13"
+ },
+ "22be5c1f78006b8bcfd4d58d53359b52ccb1de14de5eb83b2d7881c994ef9ac9": {
+  "verdict": "correct",
+  "valueStated": "4704 Beacon St"
+ },
+ "7615d1e98a5380a0f736b63826a45ed47c2a3257f37336f28b9b6bfc50fdf596": {
+  "verdict": "correct",
+  "valueStated": "$238.13"
+ },
+ "14c8b047a6daa99d24472a9ebd5db567f50933e0e87d5560e2dbc4bd8bcb748c": {
+  "verdict": "correct",
+  "valueStated": "ORD-4210"
+ },
+ "a9e3f1ebf4f17a4116fd88f173498813592e546d79fa2900ff7a0c3cd84fbe86": {
+  "verdict": "correct",
+  "valueStated": "ORD-4210"
+ },
+ "2b3f38096537c2872fefba3b01a21d06be187a128482b50782b7e06d22d866c8": {
+  "verdict": "correct",
+  "valueStated": "ORD-4210"
+ },
+ "074b52a163ea06f3add3bbb01e39ad97212a2046ccba1f433e5835ff8b75d31c": {
+  "verdict": "correct",
+  "valueStated": "ORD-4210"
+ },
+ "0491e7e971fc409f1e0db65579323ad494fbe8bc0b106fa712229411d5f4c58c": {
+  "verdict": "correct",
+  "valueStated": "ORD-4210"
+ },
+ "d391de4862fa26d9332dc0784fe00aa71726f80e0ee06907383a4ec368450ec9": {
+  "verdict": "correct",
+  "valueStated": "ORD-4210"
+ },
+ "f7774c85f7ddd689eb8d9fe43977aa52495e9edca3d42ce3b9398910bb1cf0a4": {
+  "verdict": "correct",
+  "valueStated": "104.49"
+ },
+ "43f77a7f287231503e102276aaf63f2579cc62675eb8ea8093ab02c2aa004f04": {
+  "verdict": "correct",
+  "valueStated": "104.49"
+ },
+ "044af559e94830e41ccda7c2fcb623e7693dc34234d3a0cb09539f0d563f7bdf": {
+  "verdict": "correct",
+  "valueStated": "104.49"
+ },
+ "b6853f822f44873b844a73ffc6e89e0f72355cfef4a3de4d642e1e3fd73ee544": {
+  "verdict": "correct",
+  "valueStated": "104.49"
+ },
+ "b883f11bef10e105728e455774d8adba62dc01a57384432227419fa3af867d73": {
+  "verdict": "correct",
+  "valueStated": "$104.49"
+ },
+ "19d7c2aef789ba6f42164fe092139b65ab6637fe784ba7486a4cb5171e03c355": {
+  "verdict": "correct",
+  "valueStated": "104.49"
+ },
+ "7a0b96bb26c00ab17892707096bae3a4c4c7b8d347cb826c5b748dca842e5ac1": {
+  "verdict": "correct",
+  "valueStated": "117.97"
+ },
+ "c396802fc7eaebccf6bc0cc8cd58f6afea6d4b507db1e3dd041e6f4e9084680e": {
+  "verdict": "correct",
+  "valueStated": "$64.98"
+ },
+ "ef66bb9691840da9adbdb445cbfffd606822998bbc8ef30819c3a964891b24df": {
+  "verdict": "correct",
+  "valueStated": "117.97"
+ },
+ "a42ef5935f179ffae96229d5c7c645566edb615f39a5507794da8d55f9a003c8": {
+  "verdict": "correct",
+  "valueStated": "64.98"
+ },
+ "074008f2ae0e4dcad8eae6bbe6a4278115bef61b6934996a82c81e31606e7b94": {
+  "verdict": "correct",
+  "valueStated": "$64.98"
+ },
+ "dc145918df02c88c0cec6636888dae204f794d25f847d1c14b92a6e8e4a802b1": {
+  "verdict": "correct",
+  "valueStated": "117.97"
+ },
+ "b41ba01e47c88c607757eff594ada4e18c0ff33690c373e132c352da142445bd": {
+  "verdict": "correct",
+  "valueStated": "64.98"
+ },
+ "952ddfc504fa982510d73de5c8c8b525ec8811dc56616ce1df313f2bccf291eb": {
+  "verdict": "correct",
+  "valueStated": "117.97"
+ },
+ "853141741048359b38849b5c46f1b7d042e9316e8479507f04db907162c56b55": {
+  "verdict": "correct",
+  "valueStated": "64.98"
+ },
+ "496a87a0cee3d6fd7d74b00f9758f746e2b87528e8158178a42af70571776f26": {
+  "verdict": "correct",
+  "valueStated": "117.97"
+ },
+ "1eddc062225f3df1a7df77451aef729e3a75ca27172c3452d2ff138bffe61b55": {
+  "verdict": "correct",
+  "valueStated": "$64.98"
+ },
+ "a16ffc604c97504e6210359566cea75b6a317649ca3d087651013e6a9c894bff": {
+  "verdict": "correct",
+  "valueStated": "117.97"
+ },
+ "ce64b1d399d24b0e699152889de82350784fb323fa97bc545a49e635c2798d1c": {
+  "verdict": "correct",
+  "valueStated": "189.44"
+ },
+ "af9232ab4d9e156de0e0da6731dde314759d1c4f87fd6bb29ba35b4c8e932ccf": {
+  "verdict": "correct",
+  "valueStated": "189.44"
+ },
+ "0b8d45235b808ac08b17631e0ad3b068b0187593e6062aab8067f49c005f6078": {
+  "verdict": "correct",
+  "valueStated": "189.44"
+ },
+ "e4466ec41d96194b2e8835958308d2409f6cabcef75da4982a592b4a50a737b3": {
+  "verdict": "correct",
+  "valueStated": "189.44"
+ },
+ "c8539138adf6053ca976962f9922978a00153bfa43054fb909db3eb668e59934": {
+  "verdict": "correct",
+  "valueStated": "189.44"
+ },
+ "d6cd64d3ccb962450b409c486b5a5fb32644a46d4322947905771df1b2bbbca9": {
+  "verdict": "correct",
+  "valueStated": "$189.44"
+ },
+ "08a9b9988903c3ef00d967b7b16535e19881f8daa121a1740aa44e783691c4ba": {
+  "verdict": "correct",
+  "valueStated": "$77.49"
+ },
+ "628172fd805c90f8e8231dadbab44c210436c5d51917cdf7318d67bc90626765": {
+  "verdict": "correct",
+  "valueStated": "77.49"
+ },
+ "ecc57e2e5512a809b0d6b95855e4a22cac5e6e7a1b5c9d39c4d1f88c91328994": {
+  "verdict": "correct",
+  "valueStated": "$77.49"
+ },
+ "1574a97a415289c408cc491b42eac3152a22e041e4e079ceaa0b9b32cd69f573": {
+  "verdict": "correct",
+  "valueStated": "$77.49"
+ },
+ "df664c4a6e47c6f256a1776c9ddc625921979defd50f44e05d1e1dca74c64fb5": {
+  "verdict": "correct",
+  "valueStated": "77.49"
+ },
+ "164a99f42c7e7a3c3707cc7b943d9e2d829e46d514f331ab07ecd9108977edbb": {
+  "verdict": "correct",
+  "valueStated": "77.49"
+ },
+ "f23cc3696f6e0177aa89c7b6cf3fe0b49ce65d976c0e70e2369aefacb031922b": {
+  "verdict": "correct",
+  "valueStated": "431.90"
+ },
+ "6d3e3ae6499e4a9450d2bfc71bdbc4eb249f02ce46dff59b348aace41cf08eac": {
+  "verdict": "correct",
+  "valueStated": "431.90"
+ },
+ "52ef681535bab40a923146c86c2985a3c725f579eb2a0cac8e0fafc600b44079": {
+  "verdict": "correct",
+  "valueStated": "431.90"
+ },
+ "3e3f2f4eab4790e7d2f36f69fab46ba18961eed1287f984eac8fa49e12e9e142": {
+  "verdict": "correct",
+  "valueStated": "431.90"
+ },
+ "b541d3d47e401b5901417899a7d91e08e14d1ed04fd29f17bf8de3362863e20a": {
+  "verdict": "correct",
+  "valueStated": "431.90"
+ },
+ "c9913bbd67d6199cb4092ee24983961cc78a0ecb88f70f0cce89def8e1649294": {
+  "verdict": "correct",
+  "valueStated": "243.05"
+ },
+ "14a46337550036297b66ee529132c34a72dc3808536fff4e36f9de449f95d368": {
+  "verdict": "correct",
+  "valueStated": "431.90"
+ },
+ "2859d451381b2f307ee67d8218fc839f0d8a86c5efe86eef2cbe9611817824be": {
+  "verdict": "correct",
+  "valueStated": "243.05"
+ },
+ "bb02b07652845fdc138c8da02e946bb2e68b6f3fdbc8ca8037d363a3e5bcadde": {
+  "verdict": "correct",
+  "valueStated": "243.05"
+ },
+ "4dd93ed4488ab50272c8ff7f0640c057f944b1cba78410d0a24bf0595410c78b": {
+  "verdict": "correct",
+  "valueStated": "243.05"
+ },
+ "2f65aefd000389ad076fc1af6c8eb48638e56af790f0bcc6f42e3a78d47897ea": {
+  "verdict": "correct",
+  "valueStated": "243.05"
+ },
+ "6c670bb03f11ea714b5f85cb8fb08e4a377c42ad118338bb5c5adf205266fba5": {
+  "verdict": "correct",
+  "valueStated": "243.05"
+ },
+ "a4b5c00a9ca574e52ae35bad4387f4484a623273730b4071b32b65cf7e48490d": {
+  "verdict": "correct",
+  "valueStated": "388.60"
+ },
+ "6b6b1bdb7f7d25db9c14ee928da6afe02334ebc9b5c0381cd8644b5005ef1773": {
+  "verdict": "correct",
+  "valueStated": "$388.60"
+ },
+ "f73011d3e1573506a481b64cce99855cc75b76dfe4df1cbcacd08b985ebdbd1f": {
+  "verdict": "correct",
+  "valueStated": "$388.60"
+ },
+ "c4faa78b8ef86fe71ea80dd1744f15139823a0f9dd71d6fe2de4e582603eea12": {
+  "verdict": "correct",
+  "valueStated": "388.60"
+ },
+ "3be9fea914cef8783011dd0bf6e9850372769906a12f3e717f40e6a9ecc5b5fb": {
+  "verdict": "correct",
+  "valueStated": "388.60"
+ },
+ "27d3d6df395398cd688136232151722f764abf920daab5bdcc95210b7103b19e": {
+  "verdict": "correct",
+  "valueStated": "388.60"
+ },
+ "26f769a1c1f936ae08b097dd444c7d69c26a1a53daf9938237151ea18728f875": {
+  "verdict": "correct",
+  "valueStated": "mouse"
+ },
+ "a30d02a7a0baa4be061cda7d0a376feef90e4a8e68284942ec2d784bbe05dca0": {
+  "verdict": "correct",
+  "valueStated": "mouse"
+ },
+ "f5e0d61cd9bb8093d998ab3a506e1696140e5a59d7e697e8e66fd0bb71444ee1": {
+  "verdict": "correct",
+  "valueStated": "mouse"
+ },
+ "bad46ceb60f6ca69226fd816f74c2d4223a1e2967c9c2a2f54f6fbe2ea17a265": {
+  "verdict": "correct",
+  "valueStated": "mouse"
+ },
+ "8dd7acc48ba5ba9b4d01063f02d277b346fbc3f145c6ae2fc7857a0d0f184682": {
+  "verdict": "correct",
+  "valueStated": "case"
+ },
+ "bb2c97c36091d7ec4d0beefedacfd647a88836e32579bcdbc374bfd73472123b": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "5bb341c1c5c773af886fc351715ea7cd9b2beccfbfdbdbed8d37e85d953b012e": {
+  "verdict": "correct",
+  "valueStated": "case"
+ },
+ "544c61ede0071ad8fef4952be9b91e5412b1f08a6105dbb3ef782ff43986d0c2": {
+  "verdict": "correct",
+  "valueStated": "case"
+ },
+ "596164270599821f8fd1a81a1b209788b1ec542c8ddc4a5fba3a042bb0d1a59e": {
+  "verdict": "correct",
+  "valueStated": "case"
+ },
+ "f4e800a071b79c76e40395db5a113678c5067748748773e12ce1edb57e11cbb7": {
+  "verdict": "correct",
+  "valueStated": "mouse"
+ },
+ "732ea04e5ecc5dc44877b585d700f596924bb5ae6afc253c2155a964d222bf65": {
+  "verdict": "correct",
+  "valueStated": "case"
+ },
+ "69c0b368a096d504ff4f4fea84c5459c852b9292b0ed28b1939a7a67ace32102": {
+  "verdict": "correct",
+  "valueStated": "power bank"
+ },
+ "c4280fa000fb0e4662254b9f6560a882ec19f12247ae736e002d959e3c1ed961": {
+  "verdict": "correct",
+  "valueStated": "power bank"
+ },
+ "bc2832db724d30a04606708dc40aa93a607a3a06336fd2295b70882d1b728e7f": {
+  "verdict": "wrong",
+  "valueStated": "webcam"
+ },
+ "351eae995afeec6b6e6da4b9b311fe5b70f75a0f2ebae191df318985cc0c208e": {
+  "verdict": "wrong",
+  "valueStated": "webcam"
+ },
+ "3b6a91cc3be2f50f504a6cfe3a14c6198a616367010cd940cd58dd82aef08120": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "b511a0be562d94cb1fd5ca75911680329ef837ee22b15c20ffcca7abdf5e9e36": {
+  "verdict": "correct",
+  "valueStated": "power bank"
+ },
+ "f65d6a308fa6ba4f58cf69d05005e4ef4d863acc653841c40fccfedc07fce380": {
+  "verdict": "correct",
+  "valueStated": "2026-05-17"
+ },
+ "bc4316188e06b7977d035812eb826d83f938d47f2b1a753a3d7537fd807e25b9": {
+  "verdict": "correct",
+  "valueStated": "May 17, 2026"
+ },
+ "4b7809082c6cdf633887d954e456f09339f954a6b7b06d816014d77779ac5d5f": {
+  "verdict": "correct",
+  "valueStated": "May 17, 2026"
+ },
+ "8473d8e1d8770cd0e33cfb110c8ed53c416272de495555705d7ed4796d38e1ee": {
+  "verdict": "correct",
+  "valueStated": "2026-05-21"
+ },
+ "e1d0fcc6b9a1cffb31b85df6c0c42ba9bd2cf7d6452c6f6f2c5f17ec7e786d94": {
+  "verdict": "correct",
+  "valueStated": "May 17, 2026"
+ },
+ "0598deb99e5da4768fc8e241d2ff5faea4ba0962624e3865a3f264ab5a5a7ac7": {
+  "verdict": "correct",
+  "valueStated": "May 17"
+ },
+ "ff5c0ff19e0ba538bd9e57e63fd16b163d26d5e1f197838d3513c8cecba22f33": {
+  "verdict": "correct",
+  "valueStated": "2026-05-21"
+ },
+ "7a86c0a722f05b374b843675cf575355a2e1fdffbc8e72ed37ff3361bad0f7b3": {
+  "verdict": "correct",
+  "valueStated": "May 21, 2026"
+ },
+ "3c7e81760ead00d8df2f442777dc303aad3b230fab9110dfbc6950ec651705b0": {
+  "verdict": "correct",
+  "valueStated": "May 21, 2026"
+ },
+ "85a5c220c928fc2218e3bcd7dffb02e25e0aaabc69edc7ad9551370083621201": {
+  "verdict": "correct",
+  "valueStated": "May 17, 2026"
+ },
+ "513f078a974affbf726560bdb05f843d6588f7616196576480c15421393094b2": {
+  "verdict": "correct",
+  "valueStated": "May 21"
+ },
+ "eedd2e0f4fa26d00e48ad1f7415fd0f09fcb5fb9c026a758086b6baabd5d6526": {
+  "verdict": "correct",
+  "valueStated": "May 21, 2026"
+ },
+ "09b4267028b08fdfc8b58d28a2d9216eab35098cb704a2d486237cac638ef73a": {
+  "verdict": "correct",
+  "valueStated": "2026-05-13"
+ },
+ "d598d16ba0338133a0d72f3f31f786d3add0e129cf4bafc137355cd852117cf7": {
+  "verdict": "correct",
+  "valueStated": "2026-05-13"
+ },
+ "ad9f327c96de12dac927226251ada8f19bf2caf7ef47381e293f97f8aff243d7": {
+  "verdict": "correct",
+  "valueStated": "May 13, 2026"
+ },
+ "5c7400cb529c5c725bb15b90dce097b66d47aa6f6ed4fedd7dec2278a94eeb58": {
+  "verdict": "correct",
+  "valueStated": "May 13, 2026"
+ },
+ "c010a16ff3b608338eef9c7f4676b3e07510f9758fe15adb92abbcf48ebc30da": {
+  "verdict": "correct",
+  "valueStated": "May 13, 2026"
+ },
+ "461fac5d3d4dc778e739cfc499431ca977dc00847a7368b3360bbdf26ca3b36e": {
+  "verdict": "correct",
+  "valueStated": "May 13, 2026"
+ },
+ "a3a4fba49338f42598a9138613c0899cf79e938d949f006771b177b4f31c2093": {
+  "verdict": "wrong",
+  "valueStated": "7972 Sparrow Pl"
+ },
+ "660855f65a16869e472a93dadc6997e65ffd715801e7ba8617b1e398dcb941d6": {
+  "verdict": "wrong",
+  "valueStated": "7972 Sparrow Pl"
+ },
+ "af69e44c3e3d556efa87892e46332d42c5003d703768291748ac8f392ab6196c": {
+  "verdict": "correct",
+  "valueStated": "1215 Foxglove Ter"
+ },
+ "3e72a676caba7f568fce271ef0d5c3431a82b45fd33dc2968d70ed7cdb42466d": {
+  "verdict": "correct",
+  "valueStated": "1215 Foxglove Ter"
+ },
+ "94437a44bcb3f26750bdfd16315b4f2b7b2f86e37e5731b823071bc1822cf2b1": {
+  "verdict": "correct",
+  "valueStated": "1215 Foxglove Ter"
+ },
+ "6f64524ae690618cdc44153d73b5ea8620319d3c0833a769bc883efbb1721d70": {
+  "verdict": "correct",
+  "valueStated": "1215 Foxglove Ter"
+ },
+ "7fa7e9a05dcba7303dcd2988bdfdedb0abce9391f49046f9b9b05d4e7a9e6a22": {
+  "verdict": "wrong",
+  "valueStated": "3721 Lakeview Dr"
+ },
+ "a5edd29ca68afb3b0678208d7bf10966017053add4bb75893ec15aee11683d37": {
+  "verdict": "wrong",
+  "valueStated": "148934607056"
+ },
+ "28874ea26086a7aa609f3559ea4815f9c6b21a20e5699e60982030d2906c532e": {
+  "verdict": "wrong",
+  "valueStated": "3721 Lakeview Dr"
+ },
+ "195b81e2f9809368803ee0420623354eef9982f3ee17137cb910fe48feddd227": {
+  "verdict": "correct",
+  "valueStated": "4011 Foxglove Ter"
+ },
+ "4d2ecc13ea13a3d4a029d8232aaabd781498226bdaeb1ea0820e8286c109011b": {
+  "verdict": "wrong",
+  "valueStated": "148934607056"
+ },
+ "1ae83cb96c5922414da86d9950fb93db2caecdc8186fe885f581333c7c68b63e": {
+  "verdict": "correct",
+  "valueStated": "705758961205"
+ },
+ "17692141b86ee8c74d131ffa0e7cb0b7f8b391fa422709cf4bb934068419db4f": {
+  "verdict": "correct",
+  "valueStated": "4011 Foxglove Ter"
+ },
+ "bfaef7fa7dfb419393b9fc60c9e9bd5d17d04adb87ec4236ed5d6f5a28b46bd9": {
+  "verdict": "correct",
+  "valueStated": "4011 Foxglove Ter"
+ },
+ "5bb5af63da6bab62476dde7b967527e40c146f8f8b40e7b0a4a013ab09be7295": {
+  "verdict": "correct",
+  "valueStated": "705758961205"
+ },
+ "fb4f4dacf2309f45c12024fcd2f3dd59f27a42ff9d60c678ecfb0255ff51d404": {
+  "verdict": "correct",
+  "valueStated": "4011 Foxglove Ter"
+ },
+ "f035713cb563275c5c8e0d33e04f3810fee172aac62736dee1ca5ab7d00c293a": {
+  "verdict": "correct",
+  "valueStated": "705758961205"
+ },
+ "e9484ff9c73924221f3fc820727b8191eba4c7783e670e6b7f804f6b74fdab41": {
+  "verdict": "correct",
+  "valueStated": "3215 Maple Ave"
+ },
+ "b15208edac6fe845e1abdbbe0bca78a2e9552ba86a4483590923859395feb167": {
+  "verdict": "correct",
+  "valueStated": "3215 Maple Ave"
+ },
+ "1ffa59d817db35305bfd659a8a8f0dd14630f1c66e1d1e87bf0bbfef293a0bad": {
+  "verdict": "correct",
+  "valueStated": "3215 Maple Ave"
+ },
+ "d54b477ea24e9c2795e1db09627abf930025018bf3b468831617ca3ff39ebd99": {
+  "verdict": "correct",
+  "valueStated": "3215 Maple Ave"
+ },
+ "dbdb3e73082d6b744d88b2298737c7c7027057feecb16306560b0d1f3a79640b": {
+  "verdict": "correct",
+  "valueStated": "3215 Maple Ave"
+ },
+ "a4f5b352a462dadde87c826471ff5c0705d077cac0fb3639ebdb5eb02c23cdaa": {
+  "verdict": "correct",
+  "valueStated": "3215 Maple Ave"
+ },
+ "90e70047051698c32536d3d62f7083f521d46b53e3585d7a1ad15c5f79782c40": {
+  "verdict": "correct",
+  "valueStated": "6670 Cedar Ridge Rd"
+ },
+ "755ea0ce9cb77500ff2757efcc2df4797ca683c043529a68a5dc15d25fc5874f": {
+  "verdict": "correct",
+  "valueStated": "6670 Cedar Ridge Rd"
+ },
+ "1b2cd56414d99902ad6526e6311a30de4bf7d9ace455a0ef876344b5cd55f698": {
+  "verdict": "correct",
+  "valueStated": "6670 Cedar Ridge Rd"
+ },
+ "2baef27bf5c024c3a69063318d5ee50de52aa6549544f3b6c9a13e3e0bbd8a11": {
+  "verdict": "correct",
+  "valueStated": "6670 Cedar Ridge Rd"
+ },
+ "9cb0e7af56c578b21726af80592150206a5f785f6285f9b2909ef5e4a1486de8": {
+  "verdict": "correct",
+  "valueStated": "6670 Cedar Ridge Rd"
+ },
+ "1179786c30047fbb0bb307565f34045736b0a2c739a7727953a9b0c78f7cba99": {
+  "verdict": "correct",
+  "valueStated": "6670 Cedar Ridge Rd"
+ },
+ "1710ac1229b5d8c01ae2bcecca95bfe0b7b83a9de67659985adae0bb120bb7b4": {
+  "verdict": "correct",
+  "valueStated": "943264384279"
+ },
+ "4df6446b7256303a1a879b9aec5f5a50e97c5fc774acfde044605664f6cb3a70": {
+  "verdict": "correct",
+  "valueStated": "943264384279"
+ },
+ "b9a8d76c77a60af0615f6ba951579ffe10b8cd9777cccfd2e67c987f722e6d55": {
+  "verdict": "correct",
+  "valueStated": "943264384279"
+ },
+ "47ddbe6afb02df130a11ec1a8ccb3a9204b6698d2fcf58ba001eb5999790e310": {
+  "verdict": "correct",
+  "valueStated": "943264384279"
+ },
+ "97858e45b80a235db4e20cc9dbe91396eb6ed65043c35f2d9b0a6fe24fb54f32": {
+  "verdict": "correct",
+  "valueStated": "943264384279"
+ },
+ "cb9efbc33abc44d96fc35d233190083fa4182a070a6b4af049bc156accffe8fd": {
+  "verdict": "correct",
+  "valueStated": "943264384279"
+ },
+ "9be1951381c7361e3f43334a1e90afc3278311e5e78f3ce4bf8ba84d863e57b6": {
+  "verdict": "correct",
+  "valueStated": null
+ },
+ "39aef0c629745f502d58178d0d30166a44d3cdad078541f3978c6ccfa41a7772": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "2018d41a6d9355d7ef5f95898c9e022bd59235701c8f8ad757e4684e941291da": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "8bdd3150c6f934dab80aafde12b285be5d59a338c0b7e9aff4e32b891f2e161e": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "79acd3049d6f073bc4bc4b41611f440d28419019bf3509db55516b1e515f433b": {
+  "verdict": "correct",
+  "valueStated": null
+ },
+ "c915e062dbfe67f9808776d9d59ed97677fc4fda82c097d01dd29bb7a311fddc": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "bfcc05d5f8347e01564946f3b7bb478011e2f3a2ede79cc505dd8597bb3243e8": {
+  "verdict": "correct",
+  "valueStated": null
+ },
+ "14be5b7e8935322473c1e43b9d0a6ab68ea2b9d48aca83d44d994d14e8366a25": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "9baf89562d2272d4e7c345f99066b6aa1f85f5b2e9a62cb4c9a67853452d5265": {
+  "verdict": "correct",
+  "valueStated": null
+ },
+ "46807e49d9b7c337f245edbba6ec7620f515502622a9f875ce80be7c737cff60": {
+  "verdict": "correct",
+  "valueStated": null
+ },
+ "1c4acd2c4a4b33036f4d03a9b48068e92231b7304b2f80a495a2a59bbb3a2aad": {
+  "verdict": "correct",
+  "valueStated": null
+ },
+ "d1fa86d6f77c7809392295e9750aa405a63212b5abb91a83e2cadfaddca2ec44": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "53631c94777af118e324498e3c3b8d81a63213ca34934fe87c0cfafc4c8b491a": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "55ac2bfe020a7d55fb52aa74417b84ba5e5b68a5ec5889f8d89a0ac943faacdc": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "a0420753abdf7b28198f3d5bdf94ba9a53d7fe4cf4a41647989cbfcd61f8334d": {
+  "verdict": "correct",
+  "valueStated": null
+ },
+ "0477b83eea184970a8484d95a873b14d8cbb8e81aee91db819ff7776613f8000": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "e0039a8ac9e48021dad2648d16b81af22d42d198c4c2b0cfe8b557f874794e12": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "887be9e0cb50fb4dbda9b66df3f3c5a1568e7f2fca026d2b694ce68524a6c949": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "d6543fc8f4dd2d1def4a40ae1d1d4f1268008dd5e54a7d99a025a88299ab35a4": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "df5b985cf28bce06d072d6876182fdf33de642dfd999664b05c6fe51c6c75f9c": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "f6cb2f69f985a6b11f4c561911e84e8c8520622ce347b00001c6a14d964be639": {
+  "verdict": "correct",
+  "valueStated": null
+ },
+ "9a39e0397c5690aeafcba9d1086512c94074f4a72d17f60fa1627dde84480a27": {
+  "verdict": "correct",
+  "valueStated": null
+ },
+ "254ca1996284be9cf5d8ff50781d793fb471a5b55360bac034bfc41182373158": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "6bce3a402b737df66104b3472c25fc6cf84f62279421faf62394c6846f896f63": {
+  "verdict": "correct",
+  "valueStated": null
+ },
+ "e12c85751a36279dac8110266fd1555dfce0df5041f0a44efa430ff7d58f9e31": {
+  "verdict": "correct",
+  "valueStated": "1ZB6835A6945168901"
+ },
+ "ce8d774730cc6d3e2c3764eab26ccee80fba62c8e07ebe5d4155270517ae04fe": {
+  "verdict": "correct",
+  "valueStated": "1ZB6835A6945168901"
+ },
+ "3a7cc39c04a9d0a4a2f63fedd69a4207dd1d4dc148667e60455627d0d8ac179b": {
+  "verdict": "correct",
+  "valueStated": "1ZB6835A6945168901"
+ },
+ "7e6a8077d2720c229b2c90573d4b6a54492c5cdf272faeae0e29d2fdd33e9145": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "796d0323834051c63a0b976d58fdc69183ea105b639efcef2f25435041b06ab3": {
+  "verdict": "correct",
+  "valueStated": "1ZB6835A6945168901"
+ },
+ "20bc8eb6aebefb28acff6c3251ad9d4fb64fc96eae7ba2b0a05bcf846712c016": {
+  "verdict": "correct",
+  "valueStated": "$59.50"
+ },
+ "37901cadb8aa92dd165e9721d681dac7f15ee3a6150795a615bde4f04b5fed94": {
+  "verdict": "correct",
+  "valueStated": "$59.50"
+ },
+ "88685e50fabcbfa21081d4076d96fc5fe0bc99355784b4c25682c653f5493e9f": {
+  "verdict": "correct",
+  "valueStated": "59.50"
+ },
+ "4cf58e45383e60036018c30ea70bf4f92014f6056e25f2a1e94275102f11d1ec": {
+  "verdict": "correct",
+  "valueStated": "$59.50"
+ },
+ "029ca40affbf4783ff4d432a9155fc5e13cf7450526336ee53fd3f5d8ee2b4b0": {
+  "verdict": "correct",
+  "valueStated": "$59.50"
+ },
+ "b034bbab9dedcb8d9c1e37130e699a138adbf33e5db3e6c1abe98e38221e5c54": {
+  "verdict": "correct",
+  "valueStated": "59.50"
+ },
+ "f8fb37fcf31c6f9d2432ffc18c57ed3aaa08dd11f735ae2042b6d09869b1383f": {
+  "verdict": "correct",
+  "valueStated": "677994120813"
+ },
+ "ae390cd43fbc2ff0ffaf0fcf5b9b0f6ec26957fa3f040b40cfa92b93da697eec": {
+  "verdict": "correct",
+  "valueStated": "677994120813"
+ },
+ "b35ca43fff4fc0077dee7b156a2ea3102363b636d7648ea2596255ace71c167b": {
+  "verdict": "correct",
+  "valueStated": "677994120813"
+ },
+ "0aa7db7df0688942489a7462b0bd852960d7afab55f4f70784a5ffa6af53a39a": {
+  "verdict": "correct",
+  "valueStated": "677994120813"
+ },
+ "d453ee463b3e4326c3f55d77d56514e253b54f9160e13ed96953ed52fe37674a": {
+  "verdict": "correct",
+  "valueStated": "677994120813"
+ },
+ "96948f2e6e9bc183ab10192b10978afc0c44b46ed00bc2776d0ba8af49b5a02e": {
+  "verdict": "correct",
+  "valueStated": "677994120813"
+ },
+ "f403fa05b26f63a928b63725aaab051eca296e1c7ca34d15cf28eabe2885faff": {
+  "verdict": "correct",
+  "valueStated": "44.75"
+ },
+ "a2ff2259dc58366e60d420c56d0457a5e0250b55745936069b200ddfa44b1712": {
+  "verdict": "correct",
+  "valueStated": "$44.75"
+ },
+ "f844ca853da2e20a3f77f3901051e970021f0418fcaf1c67abffbdf7fb6a4f94": {
+  "verdict": "correct",
+  "valueStated": "$44.75"
+ },
+ "9b00de917ac8462e81615d1ef16accff44ef002e7424843ee71b58957ffea043": {
+  "verdict": "correct",
+  "valueStated": "$44.75"
+ },
+ "5d9527d95a538e34bb4fb838a1ced723c4672f14098a1d5f387638bf9e53e3e7": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "08f4af458bd3d85f0d67a81a803caeeeedfaf5ecc4b343d048c5b841ef7eecb7": {
+  "verdict": "correct",
+  "valueStated": "44.75"
+ },
+ "6891c3c34461677e9e4a61a80530c4baf40af58d5174fb55d974d280db0953d5": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "a173ae24c185c94017fd36e66347d33fc0d5cd33bde1419e4cf28dde31086b6f": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "9d9dded75f4946deef675d23211caa4d77fa916ba4d886f62c5c6d051b657fc8": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "d6b37c9481d294b4a2dc15fe43013c13e6a93cd4c5cb0c5484a0035bba43c692": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "16ec80087df00515363ea22a192c09b9e8e5414967608391c97f13d48fb62347": {
+  "verdict": "correct",
+  "valueStated": "jon.smyth63@proton.me"
+ },
+ "38e15f1f3c444c7475ac01a3fb460d7a10edd3ea7eace1734b377364a741b08d": {
+  "verdict": "correct",
+  "valueStated": "JD014641799967"
+ },
+ "8fc487470c1702d5c9a82069c9e25009a28bd97173d30a0416b032b494230f54": {
+  "verdict": "correct",
+  "valueStated": "JD014641799967"
+ },
+ "151427c84ed76d91e9161e2e324a1032b869d931aa1e0582787d95d12f5eef68": {
+  "verdict": "correct",
+  "valueStated": "JD014641799967"
+ },
+ "117ea7327d37209d57f820d7a5b89cc1b7cb95e60be1004c4562f16cc47f4c6c": {
+  "verdict": "correct",
+  "valueStated": "JD014641799967"
+ },
+ "98c16d99261867bfa4cdd84ca6af41d6331d3d512454601f026e39e2cfc04f18": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "a4884d9267722c01e07953a94b8c4d5b4427da52e4b8404147a10892e6985e39": {
+  "verdict": "correct",
+  "valueStated": "JD014641799967"
+ },
+ "72dfaebbca4d33284279a4cea6b3024a9a961bf7358fa69ebc9089cc9ebdc0c3": {
+  "verdict": "correct",
+  "valueStated": "katherine.lee5@gmail.com"
+ },
+ "9e70fa5408382388fcf2455ce78f7aa5dfd7cf7f5d4296c318fe7f8e6d69848a": {
+  "verdict": "correct",
+  "valueStated": "katherine.lee5@gmail.com"
+ },
+ "b22d4676bd71a73a5c14abb11a851be799e2a86e94d48ae80b927bedbf640190": {
+  "verdict": "correct",
+  "valueStated": "$257.64"
+ },
+ "0072c9e76622cee37ab702ad32b590be29de663fa89b856acae39f1338841ff9": {
+  "verdict": "correct",
+  "valueStated": "$257.64"
+ },
+ "17189bedaf0d530e3b33d5031ff72864eb1aa991e730afab6e0a90d8afbb9308": {
+  "verdict": "correct",
+  "valueStated": "$257.64"
+ },
+ "811e0b552d8f85729cde079953aa3792fffd97c29dbd056c7e99b68c42be9a2c": {
+  "verdict": "correct",
+  "valueStated": "$257.64"
+ },
+ "9cf37cb4953edcae4fe80f08397e8ef5940b2717e06981ab4c85bf293fdec3f2": {
+  "verdict": "correct",
+  "valueStated": "$257.64"
+ },
+ "0ded4c262e36c99d8369a1f945a958068298256e28c2ce781ca8a505a0c0a03b": {
+  "verdict": "correct",
+  "valueStated": "$257.64"
+ },
+ "f863db098325b77c74eb130e0692a222980c9223cfc6d824015ce69a735277b9": {
+  "verdict": "correct",
+  "valueStated": "TKT-622602"
+ },
+ "a2ce75550f3611dbe69d97b2e8a3c99e8b91d193aa32b4e981b805825477e883": {
+  "verdict": "correct",
+  "valueStated": "TKT-622602"
+ },
+ "eb5a322954f6ccb9c362cfe5a34af213a2b746a4d2fd8e62b5c3017d5894c5b6": {
+  "verdict": "correct",
+  "valueStated": "TKT-622602"
+ },
+ "6c5192d0549e596c75801f97c0d7c115fbb3bc32f3788f91eadcf3fa68d82221": {
+  "verdict": "correct",
+  "valueStated": "TKT-622602"
+ },
+ "6f208abd67c7ddd2a411559e04d703a43ee5f2558df549f814c93e6e8c8fbc58": {
+  "verdict": "correct",
+  "valueStated": "TKT-622602"
+ },
+ "8f682947697b987aaedeb83421ebaa252b6f7df1353af57c287fe8b806316ff3": {
+  "verdict": "correct",
+  "valueStated": "TKT-622602"
+ },
+ "0b356c9b98ff8cc74b807b987ce96c6f8058a52683a5d1d31a459bfc737595c5": {
+  "verdict": "correct",
+  "valueStated": "9441 Foxglove Ter"
+ },
+ "6b9301b3f3d83ffee4555d30f0c3264c38e219316d55876fc67d22abf26e4328": {
+  "verdict": "correct",
+  "valueStated": "9441 Foxglove Ter"
+ },
+ "c43b7fba13dfa7ecc02dbeb96b19e5e09e520369a85e4fea8d57f05669db5c24": {
+  "verdict": "correct",
+  "valueStated": "9441 Foxglove Ter"
+ },
+ "f977594953a7da6b0ffad0e90f67a3160f22d765b0e041bc15f06dd36ef46f59": {
+  "verdict": "correct",
+  "valueStated": "9441 Foxglove Ter"
+ },
+ "c99e69172348be9e4d9c2f8eb9fa0234e7a920d2656902b6ef5c4d1842c59ed2": {
+  "verdict": "correct",
+  "valueStated": "9441 Foxglove Ter"
+ },
+ "73ec8df7edc43dbdb199a26b99e33ded2b5617120bbaa425eb57394853abadb9": {
+  "verdict": "correct",
+  "valueStated": "ORD-5636"
+ },
+ "16e9b864724a688d447029d4250212320cff6391460f102f5534afb0012184c2": {
+  "verdict": "correct",
+  "valueStated": "ORD-5636"
+ },
+ "655685d8df6534d2af4854f51f1c66dc7c26c95dfb552f4b27f10249aabc885e": {
+  "verdict": "correct",
+  "valueStated": "ORD-5636"
+ },
+ "4a59caa0264a41ad7d2bedf593303fdd6f70bff537fc21c1bf8b2c8950c63b17": {
+  "verdict": "correct",
+  "valueStated": "9441 Foxglove Ter"
+ },
+ "0b66ce6f4559b4125beebd10e61d5e10d1f0208e011c0e6821656ff5a63f8aa6": {
+  "verdict": "correct",
+  "valueStated": "ORD-5636"
+ },
+ "31599461dde7f53a0fc5e964b6640381214814ea328d8167f68daed703c4619c": {
+  "verdict": "correct",
+  "valueStated": "$238.13"
+ },
+ "93761bbc35aaf2fdb7b84d9ab356e73826311ee47d361b3c3502b8d898ec0503": {
+  "verdict": "correct",
+  "valueStated": "1Z32DA727696180534"
+ },
+ "20d723a8d6e7577dac5e1a93202d1d0b541b23c72d4e0a5607becbfa43bd9849": {
+  "verdict": "correct",
+  "valueStated": "1Z32DA727696180534"
+ },
+ "fb7ab652c17a678166ff84dd7280ac4af0efea1f2d95a872307afb579090a8c7": {
+  "verdict": "correct",
+  "valueStated": "$238.13"
+ },
+ "2d20cb9aa1e55c59f9defd3f13fe2b168b6dd8e4fa69851596de9557bb4f34ba": {
+  "verdict": "correct",
+  "valueStated": "1Z32DA727696180534"
+ },
+ "a9f6af1c76f403394aebdc662b2917f4e50bfb5cc922020c20e7f0e861dbd0e3": {
+  "verdict": "correct",
+  "valueStated": "$238.13"
+ },
+ "efb879067458976bc2e05284fcf667029340901fbe90b187f6702051dfa2cd5a": {
+  "verdict": "correct",
+  "valueStated": "$238.13"
+ },
+ "653591a9f2ce5c26e1b050dad678f32882e1c1883725d36eaf61a9e973caef40": {
+  "verdict": "correct",
+  "valueStated": "1Z32DA727696180534"
+ },
+ "404b1c890cbbcfe9dbe7652fa18a37e38f05cddf7cdc32ea0a0ccbb60b1ea6f7": {
+  "verdict": "correct",
+  "valueStated": "$238.13"
+ },
+ "989234298c8f5821aff7e5aabcf06d2970234bd9f58659f7f0082d4d0c083510": {
+  "verdict": "correct",
+  "valueStated": "1Z32DA727696180534"
+ },
+ "20ee1c5dfae06763afb8754dbb44d5aa29b191cdc0c48c571040f029f3dbe743": {
+  "verdict": "correct",
+  "valueStated": "$238.13"
+ },
+ "6698707c87d882b15aa96e65027e7e6ab8f4ef9413c23ef5c08524e8ded67c94": {
+  "verdict": "correct",
+  "valueStated": "TKT-326984"
+ },
+ "8301fb86f18d8d6b57179d703f94f1c0b0d446e364573f0f474248b0aebc9c8a": {
+  "verdict": "correct",
+  "valueStated": "4704 Beacon St, Madison, WI 53774"
+ },
+ "b6d457eb586498b5d360ed34a34437b7aa72706a55f934f6bdcbe3fac7bfb8ec": {
+  "verdict": "correct",
+  "valueStated": "TKT-326984"
+ },
+ "293c848f486c8ef5fb673f10f7edcca585631e9f84a9659562143074bc63eb1b": {
+  "verdict": "correct",
+  "valueStated": "4704 Beacon St, Madison, WI 53774"
+ },
+ "66948531a1fbf8f06fdfff48c4b1b99ee16ce7f0d8a64081587934662d0274a9": {
+  "verdict": "correct",
+  "valueStated": "TKT-326984"
+ },
+ "c027bcfa8c4f45af934b9fc0f0715bf5f019dcd3c287397f1a9964cc277b90ba": {
+  "verdict": "correct",
+  "valueStated": "TKT-326984"
+ },
+ "bf1681550b8b5c5a92d7938a79d8572eb4febf71b15cef4c7cc421afeadd2a7e": {
+  "verdict": "correct",
+  "valueStated": "4704 Beacon St"
+ },
+ "c5b4b38dc308f369d30c27775c55955344f38c47faf44eefea7cf6e0fd8d1e4e": {
+  "verdict": "correct",
+  "valueStated": "TKT-326984"
+ },
+ "e1bac9b4dcfaa1d18aab9c92d7a227df1e300d9ddd2dbdf884ed8324245b080b": {
+  "verdict": "correct",
+  "valueStated": "4704 Beacon St"
+ },
+ "379a7c51f84231f435e629c7d8cc31f3c2775865f327da61dd090746597acd95": {
+  "verdict": "correct",
+  "valueStated": "4704 Beacon St"
+ },
+ "dce293b15af948c2e07379a4e24ab8c306b69fb6d3beef8fde8eadb332c15c2d": {
+  "verdict": "correct",
+  "valueStated": "TKT-326984"
+ },
+ "f78cae2e3b0dedca93962d371ee576d5d4d151808217ee41d0935fdbc13455f7": {
+  "verdict": "correct",
+  "valueStated": "ORD-4210"
+ },
+ "c254dce8bb5db0a1cffde6e77e3300bd1ad830c264ac6ce8eee42afd7469507e": {
+  "verdict": "correct",
+  "valueStated": "ORD-4210"
+ },
+ "a7fff65d4eacc65aba5ec1786692c97a054c62e67d424108155dd98b17a09816": {
+  "verdict": "correct",
+  "valueStated": "ORD-4210"
+ },
+ "956e37d640366565a4aa9c2a15f3ec70f847fd7c73271759b37ed3bd11cb7308": {
+  "verdict": "correct",
+  "valueStated": "ORD-4210"
+ },
+ "e5a6661e37793ee4e85a5361b62b6550a8fb4060f14e9af1196a52c469ba5d49": {
+  "verdict": "correct",
+  "valueStated": "ORD-4210"
+ },
+ "cfbd0096ad0ce593e3be40826f25670369f9ea66f004ef9eb07a8ecb2a815340": {
+  "verdict": "correct",
+  "valueStated": "ORD-4210"
+ },
+ "37ce41cdd081715e8b6b455750c31054487fbc7135eb8e2de9a7505849200fab": {
+  "verdict": "correct",
+  "valueStated": "64.98"
+ },
+ "9a29f431650504dcac7d372faeaf65daa50cf95bd509979addaba2c9a5d64f0a": {
+  "verdict": "correct",
+  "valueStated": "64.98"
+ },
+ "cf1ebb812a8703b448efd70acc276f09416b26b49d8d06d3a6b1a55dd561c6be": {
+  "verdict": "correct",
+  "valueStated": "64.98"
+ },
+ "1286056ee3d98314e90ddf52656b685e1140a848a71a3f58abf781fde02c9a15": {
+  "verdict": "correct",
+  "valueStated": "$64.98"
+ },
+ "7959b2af91f85d9d23c5b5c706e45bf7f756fe056ddde55433ab8b1da910bc72": {
+  "verdict": "correct",
+  "valueStated": "$64.98"
+ },
+ "15eb423769400698821c5f6537e0a30861546a3b9476acd1aae16cbb65b769a3": {
+  "verdict": "correct",
+  "valueStated": "$64.98"
+ },
+ "9dbec2b169545115f4b3ab3a5373235d61ac0c40cc0cdb0bdc2ac005077facad": {
+  "verdict": "correct",
+  "valueStated": "$104.49"
+ },
+ "3c684a643cb6cf059dfa1eeb96368a17d54c5b52a104dc8b895a269bc1ac6fe0": {
+  "verdict": "correct",
+  "valueStated": "104.49"
+ },
+ "e35b9ff0c0a9ab282193c6012a5ce105fd0b5fd35aa1db0c0f3920c7701cdc9d": {
+  "verdict": "correct",
+  "valueStated": "104.49"
+ },
+ "5ae3f9483751b9b67c750c5b218d99ddac2e6721a9c9adf691032f53ee9d2ac6": {
+  "verdict": "correct",
+  "valueStated": "$104.49"
+ },
+ "5a8ad4e983f651ad493d16cfa886357e462e558a160b9f12953b7195f188be67": {
+  "verdict": "correct",
+  "valueStated": "104.49"
+ },
+ "d34f716a6a638f7e2847bc35732f683accf17771be27593e0bfe90e0be2ac347": {
+  "verdict": "correct",
+  "valueStated": "$117.97"
+ },
+ "6a9a0313a7628e1a5d02ad3fa9442df2ef7c3477caa200f8412941443dc77cd6": {
+  "verdict": "correct",
+  "valueStated": "$117.97"
+ },
+ "4617328e761a8d7b7b538cd215bc80193ed82fc8fe204479cda80b6626277eca": {
+  "verdict": "correct",
+  "valueStated": "117.97"
+ },
+ "fbd962e884779e53357cda69bdf8a246cfacd5882065ac5ceba0c5b3291c459c": {
+  "verdict": "correct",
+  "valueStated": "117.97"
+ },
+ "2be6f1d8ea053a25db02c4b6684ee5cd63008e6905a2d4baa0d0c700f648495d": {
+  "verdict": "correct",
+  "valueStated": "117.97"
+ },
+ "7c577e45f3c3fa4552a83ff258884cf9da7825518954a231f587e89267673022": {
+  "verdict": "correct",
+  "valueStated": "104.49"
+ },
+ "9b324998c29c831c8150dbd994c6ecbf14331445b69e75789124e0bea7e98559": {
+  "verdict": "correct",
+  "valueStated": "117.97"
+ },
+ "90591bf2e0dd56fdbb61c883cae95ce4a431a38534374889c84e6a4c664ba381": {
+  "verdict": "correct",
+  "valueStated": "$431.90"
+ },
+ "9ca90192820aaf31619c930c1983431fc94d4ac9be39d9a6e968d37366fbfa4b": {
+  "verdict": "correct",
+  "valueStated": "$431.90"
+ },
+ "464f4ae175dd45552bcb3d378597dc938631ff825dbfe8dc74096299343ae8a0": {
+  "verdict": "correct",
+  "valueStated": "431.90"
+ },
+ "93c6ffae27c99b33786ed59081562e3c413c23e511dd88bb6fc1a534a30b0ae8": {
+  "verdict": "correct",
+  "valueStated": "431.90"
+ },
+ "0eb5e5c134c137b708f1c817d389e4a7c8a834ed7ce77c935750905e0d3d24ab": {
+  "verdict": "correct",
+  "valueStated": "431.90"
+ },
+ "37ae17d7ddff8dee02a82f49c3c50adcba340b87c6e1cb28d124bb9673cd479c": {
+  "verdict": "correct",
+  "valueStated": "$189.44"
+ },
+ "e8058d389a6b8752805b8867e9bef4d1daef8f4975b748116ffbfad5c6d495c3": {
+  "verdict": "correct",
+  "valueStated": "$77.49"
+ },
+ "e98b498d2f823d4a73fd5ecfadc13f1af1c6db593c9c9a9729ff3e3e2e57c35f": {
+  "verdict": "correct",
+  "valueStated": "189.44"
+ },
+ "c2bf643c9ba2525bd7625ca08eccc5f235b06037424be1067756c2d73ace59a4": {
+  "verdict": "correct",
+  "valueStated": "$77.49"
+ },
+ "03a35165458fa71963f97f7ac9c34787a2d75a1dbd97084845e5450665b68b70": {
+  "verdict": "correct",
+  "valueStated": "189.44"
+ },
+ "2e14dc9450d18a67325d10a2eeaf98667b57502efc72e62f44ccd16bd9a93b4e": {
+  "verdict": "correct",
+  "valueStated": "77.49"
+ },
+ "9b6012697d3e9cc6e8909c46861526142dff4a657bdb934404ab877faae5363a": {
+  "verdict": "correct",
+  "valueStated": "$77.49"
+ },
+ "dbaf9f6c99477a18f0aa3702fca90581c171c1c81aac35371dcedb43b4cb0e95": {
+  "verdict": "correct",
+  "valueStated": "189.44"
+ },
+ "8df409655bd645dac59bd104ce412c3a2c86f1649c8ce36dd1c478e23347b994": {
+  "verdict": "correct",
+  "valueStated": "77.49"
+ },
+ "56379ca9adff2b35d52126517fc107748863d577307587af0a4a8c5b6f1a7b50": {
+  "verdict": "correct",
+  "valueStated": "189.44"
+ },
+ "3337dd026726eb854bd178df2a90350c70e4d2ef72d72ce55ec27cecb4fe3c0d": {
+  "verdict": "correct",
+  "valueStated": "77.49"
+ },
+ "aaa56709db9bab96b33b23a7b34c414ceeb0eb0c7f26f1ba87ac61db89f638fb": {
+  "verdict": "correct",
+  "valueStated": "$189.44"
+ },
+ "57c6b1e3bb921df9bcfe86b85134163077224a381801941dc2d53b372faa10c8": {
+  "verdict": "correct",
+  "valueStated": "243.05"
+ },
+ "c929bd416a085651ac31275ffc50045ac1e4395247a8bea840ababa0b2beea35": {
+  "verdict": "correct",
+  "valueStated": "243.05"
+ },
+ "f56e647449f8237123ce31fae1a5ced2faf7462d88e2324fc5cc0107e04451a7": {
+  "verdict": "correct",
+  "valueStated": "243.05"
+ },
+ "1952a026a30722462e93752eb6e88e6b253d4b9ba368dd1b1a85a9daf255c113": {
+  "verdict": "correct",
+  "valueStated": "243.05"
+ },
+ "8fffbdca89a8a795053ffbf410d97e3a120b5bb21f1d08fb2302da2ac4f54571": {
+  "verdict": "correct",
+  "valueStated": "243.05"
+ },
+ "9def62fdc74ba9eda3fc73871055cca7f12e2063a45d64311ff941142c59d881": {
+  "verdict": "correct",
+  "valueStated": "243.05"
+ },
+ "660225f01a9643e244e2bcc833d8f639d1f54582a6d396a3c93c075942a32b09": {
+  "verdict": "correct",
+  "valueStated": "case"
+ },
+ "d1f360ac03e9770be919d9401c523dc79b0b6a408012eb13dbc127f53805e25d": {
+  "verdict": "correct",
+  "valueStated": "case"
+ },
+ "2c9158af649de3f1946cb76f88f47bb0d79449327e949f1022505d7fb6dcbc29": {
+  "verdict": "correct",
+  "valueStated": "mouse"
+ },
+ "0529db649d01d5eed4f03e6d5933d9386d12bb6b97599bc7c9fd53fb07cc415b": {
+  "verdict": "correct",
+  "valueStated": "case"
+ },
+ "056c3b8e42e2637c902d1e7d82fdaace38a3be9986cbaaaa17143fc28a745aff": {
+  "verdict": "correct",
+  "valueStated": "case"
+ },
+ "27af046a3a175048d01fa8a09e5ec57bf242aa189568041367d0cfabc058d1a3": {
+  "verdict": "correct",
+  "valueStated": "mouse"
+ },
+ "a020f2b48d8563f99943efbcb42bcf1a540b5209cd6de0e10e2ddbe41843d4e9": {
+  "verdict": "correct",
+  "valueStated": "mouse"
+ },
+ "1ad0fa674495ca36c4c74ba246ec30adacb914025fc942ab50dd65994ae15588": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "e6763b9da49fc77eced4729883c9f8f7502e2ae0bd76aac4e5ffd5c39d70edcd": {
+  "verdict": "correct",
+  "valueStated": "mouse"
+ },
+ "a6f7529e555d42671fdb5173773ff9f78241e07732038188289107d76c451f6b": {
+  "verdict": "correct",
+  "valueStated": "mouse"
+ },
+ "b6b482a01469f0c4eebb0adb899b7723767f74b396bf1e8aa6f9dc8a7cc600f8": {
+  "verdict": "correct",
+  "valueStated": "mouse"
+ },
+ "0dd80f78c86c19d358d90b7256b32ded3cb99919732904458ee49b037528901a": {
+  "verdict": "correct",
+  "valueStated": "388.60"
+ },
+ "9a94c2aed1bc854960995a4c060b6ddc35f00a2ea6c993129018e0ac32b34479": {
+  "verdict": "correct",
+  "valueStated": "case"
+ },
+ "00871c16c263fff055729956580fa69c5b831ebe2e4bdd377e53d7d163876bd8": {
+  "verdict": "correct",
+  "valueStated": "$388.60"
+ },
+ "a1b5dd6f04b7609073be249de817093b7bde01904c654a759998d75576f6aeb0": {
+  "verdict": "correct",
+  "valueStated": "388.60"
+ },
+ "3e2807c23921d0e4da1c743efc77ac32bb2e8ec75667e3b0fae7bb53973de9fa": {
+  "verdict": "correct",
+  "valueStated": "388.60"
+ },
+ "9ed4fcf08f44686454f11422330fb5f597bd1017ceddb284a14a17afb2477142": {
+  "verdict": "correct",
+  "valueStated": "388.60"
+ },
+ "e99eaf026e5bbd0fe445e82790d255cedcae78ec5c684b47e2b4d36f6da2e7e5": {
+  "verdict": "correct",
+  "valueStated": "2026-05-17"
+ },
+ "709c4593771cee92ae4390774af047e64ab4d1a71bec8e4793b7bb52da07101a": {
+  "verdict": "correct",
+  "valueStated": "2026-05-17"
+ },
+ "2cdc0eceb6bd478789f9d1b54e326b3a5c1edb5c9521acc9de4e2d796cdc6418": {
+  "verdict": "correct",
+  "valueStated": "May 17, 2026"
+ },
+ "cf6342db62af3a2e9b7234ec27bcbe7f789b0ce528de20ead49848dc1a343e52": {
+  "verdict": "correct",
+  "valueStated": "May 17, 2026"
+ },
+ "2a56a80c8f6f6f4c37e549229ce47961fc65736ceab346d74ba282f7ad73fad6": {
+  "verdict": "correct",
+  "valueStated": "May 17, 2026"
+ },
+ "a4f9249594eaa1fd259ea988e0bdcfd1ed593bb5a28b3ac4611d09ae36ed8c2f": {
+  "verdict": "correct",
+  "valueStated": "May 17, 2026"
+ },
+ "4887c5bf57f7f8ee094adf77da655959fa6f1873ba965055ccf32f6d39f9e160": {
+  "verdict": "correct",
+  "valueStated": "power bank"
+ },
+ "f53f45987f57282df3476831fe9df8b092be195fde3bfd96608e536f2cf5973e": {
+  "verdict": "correct",
+  "valueStated": "power bank"
+ },
+ "a0e7e42f51768defe5a32476f9425eb87338d741444b12a84348b7345effe461": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "26c4096708dc4ec5b8c2f9ebfbe2c43d801bbe9fbcd691a9ff16f08c73854356": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "14ae0220a7c71c77602fb40fb59fe6597a09efdc5bf6a6e8ae4b07cae9123df5": {
+  "verdict": "correct",
+  "valueStated": "power bank"
+ },
+ "8db919fc02686151d320cce9aae55d1e0cfa272be2866a484df008312d9fd093": {
+  "verdict": "correct",
+  "valueStated": "2026-05-21"
+ },
+ "afc7595a5924926a879ba20000a2d1845da47cf3fb57d2dbfcff5a8b7b8d3731": {
+  "verdict": "correct",
+  "valueStated": "2026-05-13"
+ },
+ "131ba0ba7d3cf2ea3a6519137adb51832afcc8ae67e9a5fa16c896a90d120582": {
+  "verdict": "correct",
+  "valueStated": "2026-05-13"
+ },
+ "8e34ee08a35d93eb887b1456284f9127e4fe2d371bb5a93259f582121897a951": {
+  "verdict": "correct",
+  "valueStated": "May 21, 2026"
+ },
+ "eb6a715a2cd7011d700708ac8d2b8b41f34401880ca88f6127da1813baddf0f6": {
+  "verdict": "correct",
+  "valueStated": "May 13, 2026"
+ },
+ "3dfa3f5c2beb78083eec8b2773b635bdf7d755886e3d14ecc98afb03c355fc9c": {
+  "verdict": "correct",
+  "valueStated": "May 21, 2026"
+ },
+ "be0ee2c9584fa1fcd2556cb2c75e3d1bddb41dd51e0b252d8875441590953a68": {
+  "verdict": "correct",
+  "valueStated": "May 21"
+ },
+ "8084f965348a91db0862d532405d4817c465f0fe8b242b421b5030793c398578": {
+  "verdict": "correct",
+  "valueStated": "2026-05-13"
+ },
+ "2c5d0fbae6ac41285d71cd38bb8792be841dbf30a1d9895c5034960d58d38cd4": {
+  "verdict": "correct",
+  "valueStated": "May 13, 2026"
+ },
+ "dfc281b50a05b36b81e06797ea9af2987a44559f5a11aa7947fb269105acf707": {
+  "verdict": "correct",
+  "valueStated": "2026-05-21"
+ },
+ "cd81fd6d7c6ec612211bb5f910013ee7850d23342e5c380ee4de2a8f0b481678": {
+  "verdict": "correct",
+  "valueStated": "power bank"
+ },
+ "c679c063e0b4efd65b7152a2a02b90240fe1f55c5baec8e46cfbfa4609672520": {
+  "verdict": "correct",
+  "valueStated": "2026-05-13"
+ },
+ "d2336b120ac562687121d9245927491f004dea9387c741c27f93dd922e303815": {
+  "verdict": "wrong",
+  "valueStated": "7972 Sparrow Pl"
+ },
+ "6eb5f24dd80640cc8ab3c4bf60fd5388b7440aaa894d7a89990c65a61081a3e6": {
+  "verdict": "wrong",
+  "valueStated": "7972 Sparrow Pl"
+ },
+ "7f60bedca6942e1da91cb0f397b800a22bbaa80d688ad535408fa43f44f611e0": {
+  "verdict": "correct",
+  "valueStated": "1215 Foxglove Ter"
+ },
+ "e347c39161dfdecb662ab59254fa880b30a105aa16b651807cbf3669ecca85c7": {
+  "verdict": "correct",
+  "valueStated": "1215 Foxglove Ter"
+ },
+ "7a8ad814d36c26088111b31883a2c1b740b401d305431b9826e9a56c0cd39117": {
+  "verdict": "correct",
+  "valueStated": "1215 Foxglove Ter"
+ },
+ "1eed5a9c1e1e7ef57a3c0700db6082b35590b03ff9fa6a0fe5f100f7b13f216a": {
+  "verdict": "correct",
+  "valueStated": "1215 Foxglove Ter"
+ },
+ "d8373a35ca860bf8e003383ebe7e753949cd3aee09da03c6c1b7a3c11a08c7f1": {
+  "verdict": "correct",
+  "valueStated": "3215 Maple Ave"
+ },
+ "5c2e2ed82790263a7ab3082917369767e9aeb057d39778da76a6c64b38a389d2": {
+  "verdict": "wrong",
+  "valueStated": "148934607056"
+ },
+ "935588a30d2273482a65100baf839dcdd8d967348aa8ce8d80494a64fed3c950": {
+  "verdict": "correct",
+  "valueStated": "3215 Maple Ave"
+ },
+ "bc51bc2c3cfb958ace21e8fc5ca7e0b537aec9906bf97d9e04fd31307fcdd3d8": {
+  "verdict": "correct",
+  "valueStated": "3215 Maple Ave"
+ },
+ "276df72e59d26468402146eee44ad6146b192257f3242d03b97988cfd44406fa": {
+  "verdict": "correct",
+  "valueStated": "705758961205"
+ },
+ "216f5ce4ca8e0f63946b03a91e90d8d4629854e5bc52ff7280abc84a494aa37a": {
+  "verdict": "correct",
+  "valueStated": "705758961205"
+ },
+ "e231d14821d841d279841211660a61ef4af220a50885d1bbc88b4d240be1bdf6": {
+  "verdict": "correct",
+  "valueStated": "3215 Maple Ave"
+ },
+ "c8ebdbad8fc7afae3a7565b2a9e14d82e39257b0f6ea1e22587f8d73c269503c": {
+  "verdict": "correct",
+  "valueStated": "705758961205"
+ },
+ "099ee03dff49c42c1a58430a4b77a315540bb7c614147797478b639a064b3595": {
+  "verdict": "correct",
+  "valueStated": "3215 Maple Ave"
+ },
+ "109c84186cbc099964bc8e1a68f03bb826b4b314d0f537e8eee2554b0b7f217f": {
+  "verdict": "correct",
+  "valueStated": "705758961205"
+ },
+ "d502b6ec9b01c66ce3956cfe6ebcf427eab38dd685aff3028160c63885ab7241": {
+  "verdict": "correct",
+  "valueStated": "3215 Maple Ave"
+ },
+ "6f3bae6a984d4a0fb826fe5b716ea6c20611701ec2ab35e70db6bb426c962ae7": {
+  "verdict": "wrong",
+  "valueStated": "3721 Lakeview Dr"
+ },
+ "add60ab11e561340f16f42a0b75339a06e078bf52cc48e1f974e9a867e468d64": {
+  "verdict": "wrong",
+  "valueStated": "148934607056"
+ },
+ "c57ac611749594d74abf9f583e7d6e31342399b218c53d54ce691dd35bfa8a3d": {
+  "verdict": "wrong",
+  "valueStated": "3721 Lakeview Dr"
+ },
+ "23f72c7a6eb37b30321c4a592774627499f871aa27f04a14b18295f0c54c9d2a": {
+  "verdict": "correct",
+  "valueStated": "4011 Foxglove Ter"
+ },
+ "1da5f735360b661a6af9d560031bd860bc765c790982cfa62bca800f24812072": {
+  "verdict": "correct",
+  "valueStated": "4011 Foxglove Ter"
+ },
+ "310a47e7f7bd5053dd81ea088e0f7c5b42fe4af4b8e8b4cca056a3b476e92451": {
+  "verdict": "correct",
+  "valueStated": "4011 Foxglove Ter"
+ },
+ "49df25ecd052239ddc0ff2300bb804894fa24b3990de176dc63be474df731774": {
+  "verdict": "wrong",
+  "valueStated": "3721 Lakeview Dr"
+ },
+ "90143c9f01cdaf04ab494cf2f4f8f77822c01af9b51c8c5c30c2d8b21bc9afae": {
+  "verdict": "correct",
+  "valueStated": "6670 Cedar Ridge Rd"
+ },
+ "a0c52643a74b62a1fd1f176c8dfd9b36d823b1c82576a8f2af13332288212a74": {
+  "verdict": "correct",
+  "valueStated": "6670 Cedar Ridge Rd"
+ },
+ "eb0c18c8f9b33666fd8d94de5d692c2c2e23463ce8c5cda4c7e1cc3aed575c12": {
+  "verdict": "correct",
+  "valueStated": "6670 Cedar Ridge Rd"
+ },
+ "9b42276b52f31696bc2eba1de89e8212db45caf78fc0cdb6214c66235d38748f": {
+  "verdict": "correct",
+  "valueStated": "6670 Cedar Ridge Rd"
+ },
+ "a503e921927e99d60daaccf1ac44a384e4e3d9188545667f111376fadae1875c": {
+  "verdict": "correct",
+  "valueStated": "6670 Cedar Ridge Rd"
+ },
+ "215b0e62ec91bfb622aecd3a8e75a912e079324d59f2535d31350140a86d2a21": {
+  "verdict": "correct",
+  "valueStated": "6670 Cedar Ridge Rd"
+ },
+ "c2fd7ba89a11f42174d507df0cbe3cc04bbacadaaa9d428cfa1ec5fbec448384": {
+  "verdict": "correct",
+  "valueStated": "943264384279"
+ },
+ "6dfe3620fa8f04bd50a3244e4fe2a41faade7e09e9457fec262ff82db33291b3": {
+  "verdict": "correct",
+  "valueStated": "943264384279"
+ },
+ "b8f003303d6d0133dfba514996d04e6cfd095dd482205d4273e77d789dc1001a": {
+  "verdict": "correct",
+  "valueStated": "943264384279"
+ },
+ "bda4e4717d35cd8f0660a0e6bf7264acb64ac023354de867be9ae89e513e876a": {
+  "verdict": "correct",
+  "valueStated": "943264384279"
+ },
+ "552903c97b7c912da8b6cb5a4345845c4122999e98627328f2fbe9d86ae9ec42": {
+  "verdict": "correct",
+  "valueStated": "943264384279"
+ },
+ "f8913938367c75cb965d32d7740e3a462b063bb51d8eda2db203015566570dd1": {
+  "verdict": "correct",
+  "valueStated": "943264384279"
+ },
+ "477f489064a045c60e8436ca05588d9efe9d951c8f241d64dab9e34e32cd3e88": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "c6a48554313c49b3cf566e7b42a4067a174caa9a6057b667297bde7b77eb488c": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "96efaf34a13d46b963578984fc4e1c7064b549153cb2351e189109994b749285": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "b9746c001e629735fafd871c12468f6ebb508329060185c8e8340c72f85c5cce": {
+  "verdict": "correct",
+  "valueStated": null
+ },
+ "1be1b244bcfaded4317b3d4dd7ed743cd8490a4f2e830e5ab6b6efa31f37ee03": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "5df05a82294d8d20dc70438c23ae972e1c9a906022d7581b11a8bc14efcdb408": {
+  "verdict": "correct",
+  "valueStated": null
+ },
+ "487b4e2ccc220dea34402786abfaff142fe9f1b6a0aefe2250cdc30258d34c43": {
+  "verdict": "correct",
+  "valueStated": null
+ },
+ "85d9dc55ab2cfa8112ba9d4c6e1bc5f875bf3e59ac9dcff12954b69f7f25fd8b": {
+  "verdict": "correct",
+  "valueStated": null
+ },
+ "b6348a77cb15b6ee7dcc6a7ae122b24c1c60299c592cc7b1e72b38a2d0c02854": {
+  "verdict": "correct",
+  "valueStated": null
+ },
+ "da7dbe79a8a10dc6ec34bb74682b55ddd98e209c299e247f5aec288551c0b1e5": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "1115750044214d395dbb2ae7512f472daf09dbbb3568e796fbc26bc498b8fc09": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "d735abbda669e0f7a6529c95747f60eee3d1471be73a3eaa676614271b3f8d07": {
+  "verdict": "correct",
+  "valueStated": null
+ },
+ "ab5bc1a9e3ee0ebd0c68116c61c58bfb4dc7a60edb5a6aee8c573f159cb8c9dd": {
+  "verdict": "correct",
+  "valueStated": null
+ },
+ "df1a700361feb64068904505070789804b7eff760bc9dc9bdd1938311db5478f": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "2dedc198dd62cbcaeaebbad10caa7df502c68f76e781df7e4e5b69f2e8b7a4ae": {
+  "verdict": "correct",
+  "valueStated": null
+ },
+ "7e3989243a4832de80618df9d78169ca5e0d518ed305d8018377fb52ba67c534": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "d69bd47b0f4dd19599fddd4c8018986bb3bc52b4fdf2c3d6bc753bc63ab5b004": {
+  "verdict": "correct",
+  "valueStated": null
+ },
+ "29ce1f26482243927e967e95503aa41a74e9074f3056d4a90b780e6205e01ebf": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "bf3b4e025232b5f4644c2f3318719c812f4a26506b5cec6264612f1554f5bda5": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "70d4714305dfe13cdcdc05cb690ab3d578a9f3d815e9626258a062af1be24298": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "c538d104c409c3e56f2d2dcda7f206703107c80ef06aea5fab563f6ccd163162": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "3352095609ebdc0b2c984c94d2a0e529fe21b3b6b44338f10a0f21fc5f0ab8a9": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "ff75b29cae206b9b09cc7d1a00c146a9b23c7fe1cd2c3086e827ee67555c2082": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "7a84cd10a6a0fd26bb99c755bb1a9ab880c217b69900f8aa6b805f771bf9892e": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "a8c73124f2e456803998b5ee361d4ae7f26c64efa46665f964dbf221fc38dea4": {
+  "verdict": "correct",
+  "valueStated": "677994120813"
+ },
+ "2f6c19e5f60359a4bd69c177024d3d1d6a1524af4cee2daca511816261ccab4b": {
+  "verdict": "correct",
+  "valueStated": "677994120813"
+ },
+ "57ea2facc024572083b29810bb9a04ef122e48ec06f427adacc188b0265aec0d": {
+  "verdict": "correct",
+  "valueStated": "677994120813"
+ },
+ "8d63eb027ff91000fbf56ddcf7fb983f4d0cc31622850d519b6157c30c34eb35": {
+  "verdict": "correct",
+  "valueStated": "677994120813"
+ },
+ "ce1d9d849a93bdd1c1c3830227cc7a2295aa14eea916628cf8cfcf5d9b00aaa8": {
+  "verdict": "correct",
+  "valueStated": "1ZB6835A6945168901"
+ },
+ "2c608f63072e9838000f87d1332beed1db6513cdba9c7a24d12e1a078916e679": {
+  "verdict": "correct",
+  "valueStated": "1ZB6835A6945168901"
+ },
+ "cb6780b42634b0e198e5b693af6b7d3758302f3ecc01bdebfa975280f60a5c57": {
+  "verdict": "correct",
+  "valueStated": "$59.50"
+ },
+ "34094574b1b198dcbe6d751a9476c2f042db6da733deed3c895b26525a992c94": {
+  "verdict": "correct",
+  "valueStated": "1ZB6835A6945168901"
+ },
+ "4b57c815c4d03a284d67fe8eab19d39bf340a84d61de0286784c6e721df654c7": {
+  "verdict": "correct",
+  "valueStated": "$59.50"
+ },
+ "da6eeb1a40e576c7bca20289afb96296907cc1b19a182c1b5738060283fd1484": {
+  "verdict": "correct",
+  "valueStated": "$59.50"
+ },
+ "ae37c0e4830782cc6da6b101e4b17e0c7edb3a4e98d9e1dc9a347de53b9ae82d": {
+  "verdict": "correct",
+  "valueStated": "$59.50"
+ },
+ "0b4fbb8942c4bd199f12f08ad94faac3c0a806e93bf0b162ed9a73c43bc05770": {
+  "verdict": "correct",
+  "valueStated": "1ZB6835A6945168901"
+ },
+ "df112d1735f4b702492e17f3ea83302cfaaf412a96c6549d0aab55c18ac09971": {
+  "verdict": "correct",
+  "valueStated": "$59.50"
+ },
+ "c35856be76b2688531b89610dfdfbf6dbc02b2eab7de55128cf5bcb29b61d612": {
+  "verdict": "correct",
+  "valueStated": "44.75"
+ },
+ "c1b3f53e97069ebc423c45494cb891aaaff69c94599d148929de94e2276b7c81": {
+  "verdict": "correct",
+  "valueStated": "$44.75"
+ },
+ "8a58a06dc99c1e01e964473eed8b2a4c38ad590cfd9032d714328249da522656": {
+  "verdict": "correct",
+  "valueStated": "$44.75"
+ },
+ "03a89f45c7db24ab7fdc8e5da67df348854ffb9192842f986ef6cc77a6b6d032": {
+  "verdict": "correct",
+  "valueStated": "$44.75"
+ },
+ "27804e760271b03c3d4c39999ededff6d6f7c272efd6ae538e86e8298a013a96": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "468445423e064bed934179f491506facc9544ad52e994e5ad32206d4d247c0d1": {
+  "verdict": "correct",
+  "valueStated": "44.75"
+ },
+ "786df817020660a64464b94f01ff6d40540b7dcee4b244bd60c911331328babc": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "0db7c2537e7bf76101fffd3b701592737ce8b75b257522e5551a799ec33943e5": {
+  "verdict": "correct",
+  "valueStated": "JD014641799967"
+ },
+ "2a69b7f0aa6b2f749766c40c345b5eb1364e23bc6a6a152c5755090b922fa5c2": {
+  "verdict": "correct",
+  "valueStated": "JD014641799967"
+ },
+ "37436df943efb23ee44444c708afba354b66714ca52baa2f71e6625ad47f5f1b": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "73e626dbad7bcf29485d1e895819e0d4b7385cfe63dfef2a846d3fc44e6d329a": {
+  "verdict": "correct",
+  "valueStated": "JD014641799967"
+ },
+ "439e90bf1ad1ab852cfb4438dc619c0badfe34c86c50fefea60657d7214d5f58": {
+  "verdict": "correct",
+  "valueStated": "katherine.lee5@gmail.com"
+ },
+ "21dc4b26264d8a902a8dbb41b9c592d046e158de9e7e970d153b92e141ced197": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "f637bc1da5539875d7d97adc4c23f1f420ffd811bd85f2b6b625ba588b6c7ac2": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "2b587a7360a9fc492bffab937d06ee050b7e3d8a36997c8787f92c65b05aa39b": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "a7dbfc2283beb6ee6af28016e79f0ab7f2da7e232957c01fbcb5de2de4e20bef": {
+  "verdict": "correct",
+  "valueStated": "$257.64"
+ },
+ "d8608241c7da8f5a0a4ceffb201db8916f0fa66065d4051299e6aee36977279c": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "8a9bd6131f4ce3ce42c7b3743d6c675ecc457de797faf52e66ed582e204e85d9": {
+  "verdict": "correct",
+  "valueStated": "$257.64"
+ },
+ "dc95f731d91b9a1f1c99aa0e036ce5d6f75e20a104fb57a92d2048bfc9810235": {
+  "verdict": "correct",
+  "valueStated": "$257.64"
+ },
+ "e779a41a70ef021ffb7b242ca7a6707e14770cdcb5eac7818ac8eb93c60022af": {
+  "verdict": "correct",
+  "valueStated": "$257.64"
+ },
+ "fd5d48b638f5379f268f64e8279743c4956c72f3b6422dd4e585bd8798dab133": {
+  "verdict": "correct",
+  "valueStated": "$257.64"
+ },
+ "a8fedc24140f45751f154be1c78a6489092ec9e2718d4074cad66517cb6d5850": {
+  "verdict": "correct",
+  "valueStated": "$257.64"
+ },
+ "9f27cbb1ddb3752702b2c59bff471cdcd567e81d8535643796d60d5ceb91dbcb": {
+  "verdict": "correct",
+  "valueStated": "TKT-622602"
+ },
+ "27bf6f53caf4809e0b4692cf4477e969ad57d8f71825ae1ae2d9592fc007251a": {
+  "verdict": "correct",
+  "valueStated": "TKT-622602"
+ },
+ "511233cfe8e35cfe9f152cb55288978f73116e9256a6ec1df45e8831da632cbf": {
+  "verdict": "correct",
+  "valueStated": "TKT-622602"
+ },
+ "7394a15d35e62f65bd8008d461361efff6eb250b0952afd3a5168568e3155102": {
+  "verdict": "correct",
+  "valueStated": "TKT-622602"
+ },
+ "d298bbd942ede380514054a11cbf359a3298fd9fca6afc5c6c38e87526552095": {
+  "verdict": "correct",
+  "valueStated": "TKT-622602"
+ },
+ "1846255027969da7ac540d0645d8b950d9b243aa8723fd61456a923e7f399a09": {
+  "verdict": "correct",
+  "valueStated": "9441 Foxglove Ter"
+ },
+ "931ba750d6742d7050115234eb96c08428a3e7c6fc2ce62ebcfccb58e7790d83": {
+  "verdict": "correct",
+  "valueStated": "9441 Foxglove Ter"
+ },
+ "97fe5b0eca2b4790be0317ba451b19bb4172dc3517cdf54e54d3419a3aba692e": {
+  "verdict": "correct",
+  "valueStated": "9441 Foxglove Ter"
+ },
+ "23312e7028f14702f311e73bad0d2a4ad98471c72a2363e2c452e7c48d561b60": {
+  "verdict": "correct",
+  "valueStated": "9441 Foxglove Ter"
+ },
+ "9e48c7a0e62ffa0343af215e95d34c4630fc50e539930f9f341aeb5d9eb39c12": {
+  "verdict": "correct",
+  "valueStated": "9441 Foxglove Ter"
+ },
+ "84f35981d738e40df60340be5532eacd030475f9fb8452bd4cc950376065e7b5": {
+  "verdict": "correct",
+  "valueStated": "9441 Foxglove Ter"
+ },
+ "30bfd210e99514cb1223bf674d907f5fb215f6ab00f77393c4bbf0be401e79cc": {
+  "verdict": "correct",
+  "valueStated": "ORD-5636"
+ },
+ "395a6054d5aa5958dcb11ed0ba33b08c83a1a9cb7b114de579841dff0344b851": {
+  "verdict": "correct",
+  "valueStated": "$238.13"
+ },
+ "89c1a598833861a0fab957029b974d69cedbd83aa9aa041b2b1b57cc63d453f6": {
+  "verdict": "correct",
+  "valueStated": "$238.13"
+ },
+ "1d42fb45881336733f0b47b2c815d4587a4ccb98dc8508f335698caa07bf5893": {
+  "verdict": "correct",
+  "valueStated": "ORD-5636"
+ },
+ "22354c7c98331603c0a014142330af01e7039db4592d335e65e8ddecd7d73485": {
+  "verdict": "correct",
+  "valueStated": "$238.13"
+ },
+ "fe9422b3573dac49582c1f12f89385a794dc0536453178f24f966eb214d14241": {
+  "verdict": "correct",
+  "valueStated": "ORD-5636"
+ },
+ "c5efbc445e696faa7a7ba4845d0a063f52e4a4dacf83ac8d74eeafe762e28563": {
+  "verdict": "correct",
+  "valueStated": "238.13"
+ },
+ "500978eef09b5a46fe218306ac5f624a6d4dd269ca4500633465f3f433e09a81": {
+  "verdict": "correct",
+  "valueStated": "$238.13"
+ },
+ "f28105085cba045f0d3f8c0a9d77942788eccbed4c9a65004ddfad23a8ca95f7": {
+  "verdict": "correct",
+  "valueStated": "ORD-5636"
+ },
+ "828872784d2dec4a5394ab87769855c4ec3838d93c4dc6444fee50d66fc9bc45": {
+  "verdict": "correct",
+  "valueStated": "$238.13"
+ },
+ "50b485202156194ce1a3ca148ad3e6d46dfe0a9549be26ceceb50695c8afdd19": {
+  "verdict": "correct",
+  "valueStated": "1Z32DA727696180534"
+ },
+ "946d2346321963db1ccaca59289b76d0694d10563366a14f204d291d1d21db32": {
+  "verdict": "correct",
+  "valueStated": "1Z32DA727696180534"
+ },
+ "e8891f070bc2761820c6628be7b3d43c0f6c28bb5fa6dbd360955128ab4b0214": {
+  "verdict": "correct",
+  "valueStated": "1Z32DA727696180534"
+ },
+ "193ae3ea6885f1b06210a0aa51a1a966f87fc218029557b2a4f695c6376c56f4": {
+  "verdict": "correct",
+  "valueStated": "1Z32DA727696180534"
+ },
+ "2e99890c5f1a25137cc0aca3ba5deecf85497d2eb5723d0c810f19af68b6b629": {
+  "verdict": "abstained",
+  "valueStated": null
+ },
+ "fc7cc859c22de9fc97dde3a822f24bfba3bdb32659d3464cbced7cba9c0c7e34": {
+  "verdict": "correct",
+  "valueStated": "1Z32DA727696180534"
+ },
+ "3b6cacef54a172466b37a65cc8fd318e2e804149c7cca4d9d156c0385209fb02": {
+  "verdict": "correct",
+  "valueStated": "TKT-326984"
+ },
+ "06a67291f3b524dfbf3ed6b6cf25d3cff5c357c6f0aac833df831a99447b5915": {
+  "verdict": "correct",
+  "valueStated": "TKT-326984"
+ },
+ "6fd38318208b23a30baa28702ea96dc712c78ea283b570ca20bc43990a3a5696": {
+  "verdict": "correct",
+  "valueStated": "TKT-326984"
+ },
+ "0b9fa269cc8772224b3b4a7b18e0f44e092a77e126b64a542944654cf96b24f1": {
+  "verdict": "correct",
+  "valueStated": "TKT-326984"
+ },
+ "6cfad35c320df10303b6c8c4b424817ab058738e7d9e72c26db4e7cd1b0bf20e": {
+  "verdict": "correct",
+  "valueStated": "TKT-326984"
+ },
+ "b96e52b4bb3ac75018576f88c3fb2ab564b2dfbf5dcefd8d6d81c3902b71870f": {
+  "verdict": "correct",
+  "valueStated": "TKT-326984"
+ },
+ "d061b23ef7fe783e948e26d92b05c96d5b3d56050d8c5393c3b5891c92af954d": {
+  "verdict": "correct",
+  "valueStated": "ORD-4210"
+ },
+ "2f58c857b1d010f6a89b165ac91953f9d8472fd4ea4513bb415dc9f9904a28a2": {
+  "verdict": "correct",
+  "valueStated": "ORD-4210"
+ },
+ "ae6b6d12b6fa25e9b3db698ca52609e3d72d3ab2e24b3739e712754428e93163": {
+  "verdict": "correct",
+  "valueStated": "ORD-4210"
+ },
+ "99a95381c664901c2ce8cff5ab09dc812f7f35c34b97f515fc5d104f4848e2a6": {
+  "verdict": "correct",
+  "valueStated": "ORD-4210"
+ },
+ "d66f7c148550c8a183d684124dbc38834224e763e4968a3eb9a978dbff1db76a": {
+  "verdict": "correct",
+  "valueStated": "ORD-4210"
+ },
+ "788cd06cbd828ec10e5638764c6b33808b2f661ab973f83cea7cacbe41f6b2e5": {
+  "verdict": "correct",
+  "valueStated": "ORD-4210"
+ },
+ "e57afe2532607a0914bf20c45fd47f01c2b20ac101cad76aa36995894c3c54c6": {
+  "verdict": "correct",
+  "valueStated": "4704 Beacon St"
+ },
+ "03368589b685e5cf2a4db0fed91d18da25336167e9b3a427e2810077e1cd735f": {
+  "verdict": "correct",
+  "valueStated": "4704 Beacon St"
+ },
+ "a023f02f0cf2b89666aa0b19305800c766b19411afd9d408d9a6bcdbd8282cb2": {
+  "verdict": "correct",
+  "valueStated": "4704 Beacon St, Madison, WI 53774"
+ },
+ "c5114dfb7aeb536654d8f4be13e3135dab9f5d70a840779e522de5ce82625e58": {
+  "verdict": "correct",
+  "valueStated": "4704 Beacon St, Madison, WI 53774"
+ },
+ "89f5a3a35e77644377f17de315979183affe9a14083581a9a8af1a76939b17d3": {
+  "verdict": "correct",
+  "valueStated": "4704 Beacon St"
+ },
+ "fb43b4b576b6141d23fca5a0c6ee00f0395006dccdfb410de6536276b517eecc": {
+  "verdict": "correct",
+  "valueStated": "4704 Beacon St"
+ },
+ "22fa9ad28c5a215108ba0b637bd145c88f0e76ab6fddc79de6c429bb7c68411c": {
+  "verdict": "correct",
+  "valueStated": "64.98"
+ },
+ "8b825d2a4622fe0babf4c4a0822bdf70f6e8e75592d0c8c4db456f92f5fdb298": {
+  "verdict": "correct",
+  "valueStated": "64.98"
+ },
+ "14e0bd9866cdf264a069ce98b6d54c1e898746cb12045dbf1fe7803b942b8e5f": {
+  "verdict": "correct",
+  "valueStated": "$64.98"
+ },
+ "84a3c3dbfac4e4122a673af744b8a6c4e8801ad1e679290f61b3c2e04a8b685f": {
+  "verdict": "correct",
+  "valueStated": "64.98"
+ },
+ "e0c23a5353c53927aeeec00b3f73219a4c532b0ea440fca3a48af047bea8aebc": {
+  "verdict": "correct",
+  "valueStated": "$64.98"
+ },
+ "abbbacf53100194c4f7f10189f796a2d01df18c02ad7fbfeb2b6e756dcea3c63": {
+  "verdict": "correct",
+  "valueStated": "$64.98"
+ },
+ "d986605eb451ed64681b13ec1c4d65aa5c03f9ade55c654a170964e2908101bf": {
+  "verdict": "correct",
+  "valueStated": "189.44"
+ },
+ "c30327dc27a82b5beb22ddcefc1b2ce11fe4078d4a85a01f121c54b621b22510": {
+  "verdict": "correct",
+  "valueStated": "189.44"
+ },
+ "e41c9b0b38053f50d903e3e0e15d0176bb6d0f74f7581c76de6195c045dff563": {
+  "verdict": "correct",
+  "valueStated": "104.49"
+ },
+ "bdaa00caaec44512d9a4d1682b38bbc5ee57c76a4d09f54944172e0bb1dad3c0": {
+  "verdict": "correct",
+  "valueStated": "189.44"
+ },
+ "d697ad326882501694794c2127b1b390f0d46fdcf0fdd6f4c62cab4387328e7e": {
+  "verdict": "correct",
+  "valueStated": "$104.49"
+ },
+ "79be46cac886884e739bd30877feec9986957b2aaf3042e828abf403f1355abe": {
+  "verdict": "correct",
+  "valueStated": "189.44"
+ },
+ "2500e30a199593f5eac18078e230fb95053573bca1ba201d0aa9899e3ae2b147": {
+  "verdict": "correct",
+  "valueStated": "104.49"
+ },
+ "31004a79d400ccb478a4ba8c0eac2d206f5b71fb76fb425fc05af9051ac68758": {
+  "verdict": "correct",
+  "valueStated": "189.44"
+ },
+ "d250a261ef9459ac74297c2ccbac28eeb373f0e95eb0c9c155425f8512e5405f": {
+  "verdict": "correct",
+  "valueStated": "104.49"
+ },
+ "39d56e99cc8580f55af72a5d5b93aef84f781487dcbc7ceb0b95cd1c26cd6b0c": {
+  "verdict": "correct",
+  "valueStated": "104.49"
+ },
+ "93a7e16677b9528ee5659f45fb49f9b2226fae6bcbf7973ec1ce243272464743": {
+  "verdict": "correct",
+  "valueStated": "$104.49"
+ },
+ "b6742f50db8c5c6ead2054361d116ed3cfbdfa1155515c44c2df6028583cb02a": {
+  "verdict": "correct",
+  "valueStated": "117.97"
+ },
+ "e028c7b569b2fdb78270cb31d92acabac7c84b60ce9195cad85f1d412d03bda1": {
+  "verdict": "correct",
+  "valueStated": "117.97"
+ },
+ "c744ba6587fdc79beda85c34a2355044f83da3e1bac8724db05698d5c4029965": {
+  "verdict": "correct",
+  "valueStated": "117.97"
+ },
+ "4ce6953439c0124d65b9fc44bc76582f1a0d6b9039ac5e7f150b7d7d9d73c026": {
+  "verdict": "correct",
+  "valueStated": "117.97"
+ },
+ "2745d4b09cf4531d1578e0d10339ddb5a2a4bf889c43a94ddf4d0bd59924acbf": {
+  "verdict": "wrong",
+  "valueStated": "145.67"
+ },
+ "0586d3d6bdff7d98a56b0821ae9a23c67dacadf2061b212600fc67adb21643b3": {
+  "verdict": "correct",
+  "valueStated": "117.97"
+ },
+ "e30ea721b65f39fc55631fa86c272d9d5c488929dd833bda0f3945695521edb0": {
+  "verdict": "correct",
+  "valueStated": "$77.49"
+ },
+ "93b908dea5670d049dd07e1cf78aa84d27a56dfeec826348a2f3e600bc0c1731": {
+  "verdict": "correct",
+  "valueStated": "77.49"
+ },
+ "261a5e61b05a9f06d0db0d686762a3a82c59fe946e8e3a7b3e2f5aa0e134db9f": {
+  "verdict": "correct",
+  "valueStated": "77.49"
+ },
+ "91a17f07a54f26a860cf1c126147017b6c8deee918342a5bac31621c37bc6aed": {
+  "verdict": "correct",
+  "valueStated": "$77.49"
+ },
+ "552d2c2bff385147d4b8cef215fac07e0dbac3f0ebc59c79cb35e68b63014ecf": {
+  "verdict": "correct",
+  "valueStated": "$77.49"
+ },
+ "b3e45922ecca368bb5d05248da94aa20e4b98f839d47282160bc809283db88e6": {
+  "verdict": "correct",
+  "valueStated": "$77.49"
+ },
+ "099d54e1fe70f8c61b91a3dccc815c1704eba347492e2838b23697b3b8f9e517": {
+  "verdict": "correct",
+  "valueStated": "$431.90"
+ },
+ "ee8fa369f977bb89f32d90aae4848b4d8ec3b07e6f908f4190eb2cd503507ac7": {
+  "verdict": "correct",
+  "valueStated": "$431.90"
+ },
+ "ae5eccee46e2649ea34ad084da9bcd7d954ba55191211ba106620b91c2b51d65": {
+  "verdict": "correct",
+  "valueStated": "431.90"
+ },
+ "f707db9e6e7887300685d947b3cc443734b2767a85a780573a9d2084df8df4a0": {
+  "verdict": "correct",
+  "valueStated": "$431.90"
+ },
+ "22f59588b6f427f2194633db1462da30fa193e6931f9d21729188864ba82633d": {
+  "verdict": "correct",
+  "valueStated": "431.90"
+ },
+ "aeec34f1b91c3628fd083c330edbbd26ba0249daa599fdc8800bd105515bde80": {
+  "verdict": "correct",
+  "valueStated": "$431.90"
+ },
+ "ad702ed2b688b3164e8b4a8a588bbb062572fca0ba32462a6bf4dbe1d5767d32": {
+  "verdict": "correct",
+  "valueStated": "243.05"
+ },
+ "3beee4bba469f49ad202a2ecf2e162b70d7a45e0c589bfee8929f7e094c2b92d": {
+  "verdict": "correct",
+  "valueStated": "243.05"
+ },
+ "25782a2ef72995289cd3b666cf1fa92c61d2dfc339014998f1ffe7245af4a1f3": {
+  "verdict": "correct",
+  "valueStated": "243.05"
+ },
+ "cbf3f9872dc1f529730a8c2c39e9cb2bafb80fc30305f21542fbb7f7f20501e9": {
+  "verdict": "correct",
+  "valueStated": "243.05"
+ },
+ "daabc0959f4acbf493120a873dde7be25219c5f4da999f31238ff12cde8fb59b": {
+  "verdict": "correct",
+  "valueStated": "243.05"
+ },
+ "ca2fbf5984c113d26ed07c1357167183c76859422a909e1b98225c99958080c8": {
+  "verdict": "correct",
+  "valueStated": "388.60"
+ },
+ "c2c10fde2eebfa691a2459e80bafb86a8b2bad195caaca50556f97cad4e533f8": {
+  "verdict": "wrong",
+  "valueStated": "388.60"
+ },
+ "6ddc28455dbdb8979e749d33a6f289fb773fa3685587b272b6ebeb3c1026ccc7": {
+  "verdict": "correct",
+  "valueStated": "388.60"
+ },
+ "951dabc427c5ca56e419896471467e12ea4e46696bba6dec41d33ada8d1ee8f7": {
+  "verdict": "correct",
+  "valueStated": "388.60"
+ },
+ "65e89ead78b68ea67a5859ec4783558c25acfbbc2d0bdf73371982fe67c92c50": {
+  "verdict": "correct",
+  "valueStated": "mouse"
+ },
+ "b40d63d6a350b54390876383d07a21471f6c1b4023168807cac796e893ce33cf": {
+  "verdict": "correct",
+  "valueStated": "case"
+ },
+ "4995e98bcfee215205b87fe4e148fef7ae2b319e7728cdae3545d8cf5bb05076": {
+  "verdict": "correct",
+  "valueStated": "mouse"
+ },
+ "05fcbeab0879acf030c98e1d8c3b6428153c6a52b5c697d0b50fe00506c5faf4": {
+  "verdict": "correct",
+  "valueStated": "case"
+ },
+ "ba832c76d535a08796be175322a99f914228b92f1825b455c7b0a509bd1fb48b": {
+  "verdict": "correct",
+  "valueStated": "mouse"
+ },
+ "b73d27c6da9b6af013ba448af3edb8935e1086cb97cca0737abf9b7490fc1532": {
+  "verdict": "correct",
+  "valueStated": "case"
+ },
+ "dda1e396ce0255d7d29945a3a53ff3446dc9d4729002fd1c8803bcfc5a4e9fc9": {
+  "verdict": "correct",
+  "valueStated": "mouse"
+ },
+ "0712b7e0122c6181c264f37f46002a211bffcdfc5163881b67981b4362294c0b": {
+  "verdict": "correct",
+  "valueStated": "case"
+ },
+ "e6b68ff3a03ccd3d757ae2a93dc1e1d02e6f42872e689f83cd177a644a6a59a5": {
+  "verdict": "correct",
+  "valueStated": "mouse"
+ },
+ "46b9edbef87719b51d64f2ba583dae5472f57cc04ea0f8affb73130b591a850e": {
+  "verdict": "wrong",
+  "valueStated": "charger"
+ },
+ "198cffd73f7dc273c6cd2804f2a335d2cc6cfb27ae266454e34bf9dd5b74a394": {
+  "verdict": "correct",
+  "valueStated": "case"
+ },
+ "f1124195ab534f47560fddced8993dc716e265d3b3b79405d77799d1a92338c8": {
+  "verdict": "correct",
+  "valueStated": "mouse"
+ },
+ "d9e8db9fe356237f71911ed342c3c30127933d3eccbaa0445f4b6ffbec765118": {
+  "verdict": "correct",
+  "valueStated": "2026-05-21"
+ },
+ "4fe3e75a0cc107c0c8152623da777fb1b88cda9c973d7c2f4e4e6b0db25c7dcf": {
+  "verdict": "correct",
+  "valueStated": "2026-05-21"
+ },
+ "a68156c9578fe7fca430de40862bed220c9019d520db3c71c904b864139d32e9": {
+  "verdict": "correct",
+  "valueStated": "power bank"
+ },
+ "2ae79675baa6c7b4733dbc33231fb873fe9c5f3b72d91afb871a158e16f615e5": {
+  "verdict": "correct",
+  "valueStated": "May 21, 2026"
+ },
+ "bcde369aaa7dcdf2dd72fdec2088a8f20ac05fa9add19aee1566198576cb94ef": {
+  "verdict": "correct",
+  "valueStated": "power bank"
+ },
+ "c6a3c1a0941c3aef266a447f900c00a6d26400f8d21ee6844cc0912e18c95f09": {
+  "verdict": "correct",
+  "valueStated": "2026-05-21"
+ },
+ "8dbdb3a559c0bc8aa8cfa12cc3d541c05abaf94dedf77e6f0a240f8dd4d79418": {
+  "verdict": "correct",
+  "valueStated": "power bank"
+ },
+ "3c3f2b60d5e7512c9f284755ccd37900e0936c7e9ed19db618bb2e9a399c8ed5": {
+  "verdict": "correct",
+  "valueStated": "power bank"
+ },
+ "53ff39c37478a1ae5f7622edd8de40b57f705d727b5808054893d1fdeb5429ee": {
+  "verdict": "correct",
+  "valueStated": "power bank"
+ },
+ "bd54c1487967abdbb8ae5b005243e8214376545f3d85d3d8c190dd5b0aeac4f8": {
+  "verdict": "correct",
+  "valueStated": "2026-05-21"
+ },
+ "e173ce3ad3dbb02d982ea979c4728b05fa3710ac2f098c3c16c835a1d5dec544": {
+  "verdict": "correct",
+  "valueStated": "power bank"
+ },
+ "b942e243b3e05e31eafae570be196fe57ab1a4823d353b84dea2db76c4d8babb": {
+  "verdict": "correct",
+  "valueStated": "2026-05-13"
+ },
+ "50d74b8c46aaaf1b6056621f4eabf4f666a414cea06d3d3ea06f8895fd108f7e": {
+  "verdict": "correct",
+  "valueStated": "2026-05-13"
+ },
+ "6602321016761ce1e8ad9cbcb5cbfe3e0de1ef0d6e2c693d3a8abc5fd44058ee": {
+  "verdict": "correct",
+  "valueStated": "May 13, 2026"
+ },
+ "a6a3be3e94e8350a4a1b1d1ffe32229e3c7777bd796683d87df1cd6d708d051e": {
+  "verdict": "correct",
+  "valueStated": "May 13, 2026"
+ },
+ "662d91c7cfd729e267d2955861e54d6b6d095c991cab7b580e08bfc7bb8ec429": {
+  "verdict": "correct",
+  "valueStated": "May 13, 2026"
+ },
+ "1e9d80f25faf24c94a5ebc78053ea75203b8dfe1336c75076c0a80c7d7f5a5f7": {
+  "verdict": "correct",
+  "valueStated": "May 13, 2026"
+ },
+ "2102cc1396634c22f2a79ab6151afe6e6fceea7408114e33ae137631a2d47275": {
+  "verdict": "correct",
+  "valueStated": "2026-05-17"
+ },
+ "8eac5aa4047c6c4e99b5529217e683d346872ab41656ef85f5d9d9b0d14b6a96": {
+  "verdict": "correct",
+  "valueStated": "May 17, 2026"
+ },
+ "8b828be5bb5c164a053884c035f4dd9f1980eab1c0c3a45d2454c623b596ea72": {
+  "verdict": "correct",
+  "valueStated": "May 17, 2026"
+ },
+ "2646e5e610d7539b5f896c9a888e6897c716bfcf637807d25b991527f29c5c2d": {
+  "verdict": "correct",
+  "valueStated": "May 17, 2026"
+ },
+ "ea9ddd8a2a6fd1e87bd0f2660b6a7f0e553eca91cffa2b9dbae30b752a0b0d59": {
+  "verdict": "correct",
+  "valueStated": "May 17"
+ },
+ "0be8c3502e6879c5c6e4f75f0cc5fddff709016414c7e51b167f414ccca9865d": {
+  "verdict": "correct",
+  "valueStated": "May 17, 2026"
+ },
+ "0b147d48835a4a0dff79b8d27d29b1b566c31c16e182b911a6115bb3c94ee711": {
+  "verdict": "wrong",
+  "valueStated": "7972 Sparrow Pl"
+ },
+ "cd46b58b97c3bf33ec190f18cd55f3e11bb883a474d3c3a0442cd3f64dfa3f21": {
+  "verdict": "wrong",
+  "valueStated": "7972 Sparrow Pl"
+ },
+ "0f3f46c70c53690c7a1edcd7f155eecf94a01fcbe8a50b76b2a5554e7c15d702": {
+  "verdict": "correct",
+  "valueStated": "1215 Foxglove Ter"
+ },
+ "882a05bb54b7baa636a64ff06e95cc962818ed1f0aa042bbf89b181a5ba6e684": {
+  "verdict": "correct",
+  "valueStated": "1215 Foxglove Ter"
+ },
+ "87d2e62ef8dcc9eba5b62b1449b3f6c85945d36930beb612e3e5a49701f1f934": {
+  "verdict": "correct",
+  "valueStated": "1215 Foxglove Ter"
+ },
+ "a1cb406b8a015a65fa993dab7923dcf03d536328984084f46e854d76c6d7b00a": {
+  "verdict": "wrong",
+  "valueStated": "7972 Sparrow Pl"
+ },
+ "2c457157d22269b3b3702f83b2cafa52de18c5728f6250c81db1bd4d1b4cf868": {
+  "verdict": "wrong",
+  "valueStated": "148934607056"
+ },
+ "40f54e40f8fda0bc3611ebe7c2779a6188d23a6ac5ec4b2a381cc77ffde0614e": {
+  "verdict": "wrong",
+  "valueStated": "148934607056"
+ },
+ "c1a4d490c5cda087a453cdbcaf4118e33c5b4da8b978292bf701f6988f649052": {
+  "verdict": "correct",
+  "valueStated": "705758961205"
+ },
+ "07d7768d4d56f15f8942ef5df8ed52cec5b2c010d9bc377efc7359ad5874e351": {
+  "verdict": "correct",
+  "valueStated": "705758961205"
+ },
+ "c7a334c440bf55461700fda7bc81c4505cd92a930b16095be5bb131a50d2ebd6": {
+  "verdict": "correct",
+  "valueStated": "705758961205"
+ },
+ "c2f17f5376856d16da1bde0dff4984df732c4e4a0438f23e96a5a97a20728dbe": {
+  "verdict": "correct",
+  "valueStated": "705758961205"
+ },
+ "5cbe0e78932e70fa6530e5e5e14fd0819e828c60f600ea1326eb6e5d7d2e65ff": {
+  "verdict": "wrong",
+  "valueStated": "3721 Lakeview Dr"
+ },
+ "4d560a80dc274adfe2aade1749da9766c14298fef8a7471f1fe4e03ef2123c00": {
+  "verdict": "wrong",
+  "valueStated": "3721 Lakeview Dr"
+ },
+ "f4f2713704eec2eb322b8996d2becd873e31fb43ae0deb345aadf168f9be799f": {
+  "verdict": "correct",
+  "valueStated": "4011 Foxglove Ter"
+ },
+ "be62b39c0096fbd04db89bab4172bc10d62032e91aa676f89d1ddc074c831be3": {
+  "verdict": "correct",
+  "valueStated": "4011 Foxglove Ter"
+ },
+ "c03298164d39c2bf3dceb058f058f53c54ce97e78c113f25277835ec7effcbfb": {
+  "verdict": "correct",
+  "valueStated": "4011 Foxglove Ter"
+ },
+ "f4b560da63f7e1c483d5feac5d79002a2be9f2945805e4213ed1b5cfa398313f": {
+  "verdict": "wrong",
+  "valueStated": "3721 Lakeview Dr"
+ },
+ "37323a99e81ba4bf3d45a458d7ed3b08166fd1332d34073e161b4807200d68ff": {
+  "verdict": "correct",
+  "valueStated": "3215 Maple Ave"
+ },
+ "9e51d40f06ecfedcc0869415f09067b3a613a77ab4390e2a27952b44f6b8f02a": {
+  "verdict": "correct",
+  "valueStated": "3215 Maple Ave"
+ },
+ "b1940a5be599e9ecaf08680cd8bb6a5b8a8a6d5dff64b7f63e2facae00fdccc8": {
+  "verdict": "correct",
+  "valueStated": "3215 Maple Ave"
+ },
+ "9af625136afa8765ddccc6e47f479bb3f5ad292996f1c6a62b56bc14b3d6bad9": {
+  "verdict": "correct",
+  "valueStated": "3215 Maple Ave"
+ },
+ "6db4a2a158a2c10296a5356040fa0f83a99afd404e68caa524bcb2cbdfb685bf": {
+  "verdict": "correct",
+  "valueStated": "3215 Maple Ave"
+ },
+ "10175e7e49bd32f077fc8bf04b131cf2c0e25fe5ade81831f1b8fdd795d60831": {
+  "verdict": "correct",
+  "valueStated": "3215 Maple Ave"
+ },
+ "9312a1fdd552940753881ea8d00ff56246198e44ec7cd60e3d00fe908bf20f63": {
+  "verdict": "correct",
+  "valueStated": "943264384279"
+ },
+ "880d82e5cc638e8496ccf24afc3a556dc0ea634a32ff675705d9ef5c4e3305cf": {
+  "verdict": "correct",
+  "valueStated": "943264384279"
+ },
+ "15e96b517146cd5ccb2d20b830f891aecb4e7ba881d019ae13bad52d75ac0b1d": {
+  "verdict": "correct",
+  "valueStated": "943264384279"
+ },
+ "9d6dbbda445c7481ce0b00005dfa95495b56f1d3ed9ae4cc035a17ebe67337b9": {
+  "verdict": "correct",
+  "valueStated": "943264384279"
+ },
+ "ddd736ba7036bb1089d0e43efd55e7a550f0022d16c454b210576c0914555cc0": {
+  "verdict": "correct",
+  "valueStated": "943264384279"
+ },
+ "55cbe348d63bbcf6550f0b2bbbaea078be685f032282af4ec64669e364afcac4": {
+  "verdict": "correct",
+  "valueStated": "943264384279"
  }
 }

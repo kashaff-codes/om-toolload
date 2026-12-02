@@ -8,8 +8,20 @@ Observational Memory compresses a long conversation into notes written by a mode
 - One line to add. It returns the four transform hooks that `observationalMemory.hooks` accepts.
 - Also ships `auditRetention`, which reports the tool values a memory log no longer contains.
 
-<!-- results:start -->
-<!-- results:end -->
+## Measured
+
+From the [om-toolload](https://github.com/kashaff-codes/om-toolload) benchmark: long support threads of about 48,000 tokens, a question about one exact value from a tool result, `claude-haiku-5-5` as agent, Observer and Reflector, and OM set to compress about ten times per thread.
+
+| Threads | Plain OM | With pinned values | Full context |
+|---|---|---|---|
+| Recorded [tau-bench](https://github.com/sierra-research/tau-bench) conversations, 38 cases, 1 run | 12 of 38 | 34 of 38 | 38 of 38 |
+| Synthetic, 40 cases, 3 runs (an earlier inline version of these hooks) | 102 of 119 | 115 of 119 | 110 of 119 |
+
+On the tau-bench threads the value the question needed was in the log for 6 of 30 checkable answers without the hooks and 27 of 30 with them; the other three were in a final session that had not been observed yet. The four misses with the hooks were the agent declining to share another customer's order, with the value in its memory.
+
+What it cost there: the agent read a median of 24,924 tokens per question against 4,571 for plain OM and 80,187 for full context. Because that benchmark's reflection threshold (2,000 tokens) is smaller than the pinned block, OM reflected on every turn and answers took a median of 12 s. At OM's default threshold of 40,000 the block fits; that setting has not been measured yet.
+
+One case where it hurt: when a customer stated a new value that no tool result ever showed, the agent sometimes answered from the older pinned tool record (4 of 17 case runs on the synthetic threads; plain OM got all 17).
 
 ## Install
 

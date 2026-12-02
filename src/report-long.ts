@@ -94,7 +94,8 @@ if (planned.length) {
     const d = pairedBootstrap(perCase(a), perCase(b))
     const m = mcnemar(perCase(a).map(x => x > 0.5), perCase(b).map(x => x > 0.5))
     cmp[`${a}-${b}`] = { difference: d, mcnemar: m }
-    out.push(`| ${what} (${a} - ${b}) | ${signed(d)} | ${pval(m.p)} |`)
+    // the L-numbers are the long suite's hypotheses; the tau suite has its own
+    out.push(`| ${suite.name === 'tau' ? what.replace(/^L\d: /, '').replace(/^./, c => c.toUpperCase()) : what} (${a} - ${b}) | ${signed(d)} | ${pval(m.p)} |`)
   }
   summary.comparisons = cmp
 }

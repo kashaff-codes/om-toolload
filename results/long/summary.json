@@ -1,0 +1,265 @@
+{
+  "runId": "2026-12-01T19-25-50-324Z",
+  "primaryScorer": "judge",
+  "runs": [
+    1,
+    2,
+    3
+  ],
+  "incompleteRuns": [],
+  "cases": 40,
+  "versions": {
+    "@mastra/core": "1.78.0",
+    "@mastra/memory": "1.38.0",
+    "@mastra/libsql": "1.26.2",
+    "actor": "anthropic/claude-haiku-5-5",
+    "observer": "anthropic/claude-haiku-5-5",
+    "judge": "claude-haiku-5-5",
+    "numCtx": "12288",
+    "omMessageTokens": "30000",
+    "omObservationTokens": "40000",
+    "recentMessages": "4"
+  },
+  "main": {
+    "C1": {
+      "accuracy": {
+        "point": 0.925,
+        "lo": 0.825,
+        "hi": 1
+      },
+      "runSd": 0.001110288979210815,
+      "silentFailureRate": 0.075,
+      "abstentionRate": 0,
+      "medianAgentInputTokens": 84600,
+      "medianLatencyMs": 2470
+    },
+    "C3": {
+      "accuracy": {
+        "point": 0.9000000000000001,
+        "lo": 0.8083333333333333,
+        "hi": 0.975
+      },
+      "runSd": 0.026618649240685414,
+      "silentFailureRate": 0.07499999999999998,
+      "abstentionRate": 0.025,
+      "medianAgentInputTokens": 21716,
+      "medianLatencyMs": 4019
+    },
+    "C4": {
+      "accuracy": {
+        "point": 0.95,
+        "lo": 0.8833333333333334,
+        "hi": 1
+      },
+      "runSd": 0.024680180920430363,
+      "silentFailureRate": 0.008333333333333333,
+      "abstentionRate": 0.041666666666666664,
+      "medianAgentInputTokens": 19696,
+      "medianLatencyMs": 1597
+    },
+    "C6": {
+      "accuracy": {
+        "point": 0.95,
+        "lo": 0.8833333333333334,
+        "hi": 1
+      },
+      "runSd": 0.024680180920430363,
+      "silentFailureRate": 0.008333333333333333,
+      "abstentionRate": 0.041666666666666664,
+      "medianAgentInputTokens": 22957,
+      "medianLatencyMs": 2175
+    },
+    "C7": {
+      "accuracy": {
+        "point": 0.8583333333333334,
+        "lo": 0.7666666666666666,
+        "hi": 0.9416666666666664
+      },
+      "runSd": 0.031458187744306546,
+      "silentFailureRate": 0.016666666666666666,
+      "abstentionRate": 0.12499999999999997,
+      "medianAgentInputTokens": 6172,
+      "medianLatencyMs": 2217
+    },
+    "C5": {
+      "accuracy": {
+        "point": 0.9666666666666666,
+        "lo": 0.925,
+        "hi": 1
+      },
+      "runSd": 0.029244636087052373,
+      "silentFailureRate": 0.03333333333333333,
+      "abstentionRate": 0,
+      "medianAgentInputTokens": 11487,
+      "medianLatencyMs": 14184
+    }
+  },
+  "comparisons": {
+    "C4-C1": {
+      "difference": {
+        "point": 0.025,
+        "lo": -0.07500000000000002,
+        "hi": 0.13333333333333333
+      },
+      "mcnemar": {
+        "b": 3,
+        "c": 3,
+        "p": 1
+      }
+    },
+    "C7-C1": {
+      "difference": {
+        "point": -0.06666666666666665,
+        "lo": -0.19166666666666668,
+        "hi": 0.05833333333333333
+      },
+      "mcnemar": {
+        "b": 3,
+        "c": 5,
+        "p": 0.7265625000000002
+      }
+    },
+    "C7-C4": {
+      "difference": {
+        "point": -0.09166666666666666,
+        "lo": -0.17500000000000002,
+        "hi": -0.016666666666666673
+      },
+      "mcnemar": {
+        "b": 2,
+        "c": 4,
+        "p": 0.6875
+      }
+    },
+    "C5-C7": {
+      "difference": {
+        "point": 0.10833333333333332,
+        "lo": 0.016666666666666666,
+        "hi": 0.21666666666666662
+      },
+      "mcnemar": {
+        "b": 5,
+        "c": 1,
+        "p": 0.21875000000000006
+      }
+    },
+    "C6-C4": {
+      "difference": {
+        "point": 0,
+        "lo": 0,
+        "hi": 0
+      },
+      "mcnemar": {
+        "b": 0,
+        "c": 0,
+        "p": 1
+      }
+    },
+    "C3-C1": {
+      "difference": {
+        "point": -0.025000000000000005,
+        "lo": -0.075,
+        "hi": 0.008333333333333333
+      },
+      "mcnemar": {
+        "b": 0,
+        "c": 1,
+        "p": 1
+      }
+    }
+  },
+  "lossAttribution": {
+    "C4": {
+      "kept": 58,
+      "checkable": 74,
+      "nonCorrect": 6,
+      "dropped": 4,
+      "missed": 0
+    },
+    "C6": {
+      "kept": 58,
+      "checkable": 74,
+      "nonCorrect": 6,
+      "dropped": 4,
+      "missed": 0
+    },
+    "C7": {
+      "kept": 55,
+      "checkable": 74,
+      "nonCorrect": 17,
+      "dropped": 10,
+      "missed": 2
+    },
+    "C5": {
+      "kept": 66,
+      "checkable": 74,
+      "nonCorrect": 4,
+      "dropped": 0,
+      "missed": 4
+    }
+  },
+  "retentionByReflections": {
+    "C4": {
+      "0": {
+        "kept": 58,
+        "n": 74
+      },
+      "1-2": {
+        "kept": 0,
+        "n": 0
+      },
+      "3 or more": {
+        "kept": 0,
+        "n": 0
+      }
+    },
+    "C7": {
+      "0": {
+        "kept": 0,
+        "n": 6
+      },
+      "1-2": {
+        "kept": 11,
+        "n": 12
+      },
+      "3 or more": {
+        "kept": 44,
+        "n": 56
+      }
+    },
+    "C5": {
+      "0": {
+        "kept": 0,
+        "n": 6
+      },
+      "1-2": {
+        "kept": 9,
+        "n": 9
+      },
+      "3 or more": {
+        "kept": 57,
+        "n": 59
+      }
+    }
+  },
+  "cost": {
+    "C4": {
+      "medianIngestUsd": 0.013726,
+      "medianObservationCycles": 2,
+      "medianReflections": 0,
+      "endToEnd": 13.694270974748846
+    },
+    "C7": {
+      "medianIngestUsd": 0.0599997,
+      "medianObservationCycles": 11,
+      "medianReflections": 7,
+      "endToEnd": 29.238493723849373
+    },
+    "C5": {
+      "medianIngestUsd": 0.0829565,
+      "medianObservationCycles": 11,
+      "medianReflections": 11,
+      "endToEnd": 9.411483253588516
+    }
+  }
+}
