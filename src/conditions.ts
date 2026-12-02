@@ -6,7 +6,8 @@ import { Memory } from '@mastra/memory'
 import { estimateTokenCount } from 'tokenx'
 import { env, omModel } from './models.js'
 import { messageText } from './seed.js'
-import { LONG } from './suite.js'
+import { LONG, TAU } from './suite.js'
+import { pinnedValues } from '../packages/pinned-values/src/index.js'
 
 // C7 exists only in the long suite, where C2 is dropped.
 export type ConditionId = 'C1' | 'C2' | 'C3' | 'C4' | 'C5' | 'C6' | 'C7'
@@ -32,6 +33,11 @@ export const CONDITION_LABELS: Record<ConditionId, string> = LONG
       C6: 'OM + retrieval',
       C7: 'OM, frequent compression',
     }
+
+// Other memory approaches, run by src/run-baselines.ts on the long and tau suites.
+export type BaselineId = 'C8' | 'C9'
+export const BASELINE_CONDITIONS: BaselineId[] = ['C8', 'C9']
+export const BASELINE_LABELS: Record<BaselineId, string> = { C8: 'Rolling summary (8k recent + LLM summary)', C9: 'Mem0 (open source, defaults)' }
 
 // OM defaults are 30k/40k. Threads here are ~4-9k tokens (sized for a 16k local context),
 // so thresholds are scaled down until both observation and reflection fire. Recorded in
@@ -159,6 +165,28 @@ const embedder = () => ({
 
 export const pinFileFor = (dbFile: string) => `${dbFile}.pins.json`
 
+// tau suite: C5 is the published add-on (packages/pinned-values) at its defaults, not the
+// extractor above, whose field list was written for this benchmark's own mock tools.
+function addonHooks(stats: OMStats, pin: boolean) {
+  const base = hooks(stats, false)
+  if (!pin) return base
+  const addon = pinnedValues()
+  return {
+    ...base,
+    beforeObservation: (input: any) => {
+      base.beforeObservation(input)
+      addon.beforeObservation(input)
+    },
+    afterObservation: (input: any) => {
+      const out = addon.afterObservation(input)
+      stats.observationOutputTokens += estimateTokenCount(out?.observations ?? input.observations)
+      return out
+    },
+    beforeReflection: addon.beforeReflection,
+    afterReflection: addon.afterReflection,
+  }
+}
+
 export function buildMemory(cond: ConditionId, dbFile: string, stats: OMStats, phase: 'ingest' | 'ask') {
   const storage = new LibSQLStore({ id: `om-${cond}-${phase}`, url: `file:${dbFile}` })
   if (cond === 'C1') return { storage, memory: new Memory({ storage, options: { lastMessages: 1000 } }) }
@@ -184,7 +212,7 @@ export function buildMemory(cond: ConditionId, dbFile: string, stats: OMStats, p
           observation: { messageTokens: thresholds.messageTokens, bufferTokens: false },
           reflection: { observationTokens: thresholds.observationTokens },
           ...(retrieval ? { retrieval: { scope: 'thread' as const } } : {}),
-          hooks: hooks(stats, cond === 'C5', LONG ? pinFileFor(dbFile) : null),
+          hooks: TAU ? addonHooks(stats, cond === 'C5') : hooks(stats, cond === 'C5', LONG ? pinFileFor(dbFile) : null),
         },
       },
     }),

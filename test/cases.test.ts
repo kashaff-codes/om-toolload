@@ -1,16 +1,16 @@
 // Dataset integrity: the known answers really are in each thread, the abstention answers
 // really are not, and the seeder replays the committed fixtures byte for byte.
-import { readdirSync, readFileSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { Case } from '../src/schema.js'
-import { normalizeId } from '../src/scorers/exact.js'
+import { normalizeId, valuePresent } from '../src/scorers/exact.js'
 import { messageText, sessionMessages } from '../src/seed.js'
 import { loadFixture } from '../src/tools/index.js'
 import { nearMiss } from '../src/tools/fixtures.js'
 
 const cases = readdirSync('cases').filter(f => f.endsWith('.json')).map(f => Case.parse(JSON.parse(readFileSync(`cases/${f}`, 'utf8'))))
 const threadText = (c: Case) =>
-  c.sessions.flatMap(s => s.turns.map(t => (t.role === 'tool' ? JSON.stringify(t.args) + JSON.stringify(loadFixture(t.fixture)) : t.text))).join('\n')
+  c.sessions.flatMap(s => s.turns.map(t => (t.role === 'tool' ? JSON.stringify(t.args) + JSON.stringify(loadFixture(t.fixture!)) : t.text))).join('\n')
 
 describe('case set', () => {
   it('has the pre-registered category counts', () => {
@@ -64,5 +64,29 @@ describe('seeder', () => {
     expect(parts[0].toolInvocation.state).toBe('result')
     expect(parts.at(-1).type).toBe('text')
     expect(messageText(asst)).toContain('->')
+  })
+})
+
+// The tau suite's cases are built from recorded tau-bench conversations.
+describe('tau cases', () => {
+  const dir = 'cases-tau'
+  const tau = existsSync(dir) ? readdirSync(dir).filter(f => f.endsWith('.json')).map(f => Case.parse(JSON.parse(readFileSync(`${dir}/${f}`, 'utf8')))) : []
+  const text = (c: Case) => c.sessions.flatMap(s => s.turns.map(t => (t.role === 'tool' ? JSON.stringify(t.args) + JSON.stringify(t.result) : t.text))).join('\n')
+  it('has 40 cases, each naming its source recordings', () => {
+    expect(tau.length).toBe(40)
+    for (const c of tau) expect(c.source?.sessions.length, c.id).toBe(c.sessions.length)
+  })
+  it('holds each expected value in the thread, and no session ends on a tool result', () => {
+    for (const c of tau) {
+      if (c.expected.type === 'exact' || c.expected.type === 'number') expect(valuePresent(text(c), c.expected), c.id).toBe(true)
+      for (const s of c.sessions) expect(s.turns.at(-1)!.role, c.id).not.toBe('tool')
+    }
+  })
+  it('asks abstention cases about an order that was never opened', () => {
+    for (const c of tau.filter(c => c.expected.type === 'abstain')) {
+      const id = c.question.match(/#W\d+/)![0]
+      const opened = c.sessions.flatMap(s => s.turns).some(t => t.role === 'tool' && (t.result as any)?.order_id === id)
+      expect(opened, c.id).toBe(false)
+    }
   })
 })

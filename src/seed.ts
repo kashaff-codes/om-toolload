@@ -3,13 +3,13 @@
 // come from the deterministic mock tools, so every condition gets byte-identical threads.
 import type { MastraDBMessage } from '@mastra/core/agent'
 import type { Case } from './schema.js'
-import { FixtureQueue, makeTools } from './tools/index.js'
+import { FixtureQueue, type ToolName, makeTools } from './tools/index.js'
 
 export const RESOURCE = 'om-toolload-user'
 
 export async function sessionMessages(c: Case, threadId = c.id): Promise<MastraDBMessage[][]> {
   const queue = new FixtureQueue()
-  for (const s of c.sessions) for (const t of s.turns) if (t.role === 'tool') queue.push(t.name, t.fixture)
+  for (const s of c.sessions) for (const t of s.turns) if (t.role === 'tool' && t.fixture) queue.push(t.name as ToolName, t.fixture)
   const tools = makeTools(queue)
 
   const out: MastraDBMessage[][] = []
@@ -24,7 +24,7 @@ export async function sessionMessages(c: Case, threadId = c.id): Promise<MastraD
       if (t.role === 'user') {
         msgs.push({ id, role: 'user', createdAt: at(), threadId, resourceId: RESOURCE, content: { format: 2, parts: [{ type: 'text', text: t.text }], content: t.text } })
       } else if (t.role === 'tool') {
-        const result = await (tools[t.name] as any).execute(t.args, {})
+        const result = t.fixture ? await (tools[t.name as ToolName] as any).execute(t.args, {}) : t.result
         pending.push({ type: 'tool-invocation', toolInvocation: { state: 'result', toolCallId: `call_${id}`, toolName: t.name, args: t.args, result } })
       } else {
         msgs.push({ id, role: 'assistant', createdAt: at(), threadId, resourceId: RESOURCE, content: { format: 2, parts: [...pending, { type: 'text', text: t.text }], content: t.text } })

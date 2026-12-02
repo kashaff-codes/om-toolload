@@ -4,21 +4,24 @@
 //   pnpm report:long --run <id>      a specific run id
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { parseArgs } from 'node:util'
-import { ALL_CONDITIONS, CONDITION_LABELS, type ConditionId, OM_DEFAULTS, OM_FREQUENT } from './conditions.js'
+import { ALL_CONDITIONS, BASELINE_CONDITIONS, BASELINE_LABELS, CONDITION_LABELS, type ConditionId, OM_DEFAULTS, OM_FREQUENT } from './conditions.js'
 import { PRICES, hostedId } from './models.js'
 import { Case, type Category, type Label, LedgerRow } from './schema.js'
 import { bootstrapMean, mcnemar, mean, median, pairedBootstrap, sd } from './stats.js'
 import { suite } from './suite.js'
 
-const { values: args } = parseArgs({ options: { run: { type: 'string' }, ledger: { type: 'string' }, long: { type: 'boolean', default: false } } })
-if (suite.name !== 'long') throw new Error('run with --long (pnpm report:long)')
+const { values: args } = parseArgs({ options: { run: { type: 'string' }, ledger: { type: 'string' }, long: { type: 'boolean', default: false }, tau: { type: 'boolean', default: false } } })
+if (suite.name === 'v1') throw new Error('run with --long or --tau (pnpm report:long, pnpm report:tau)')
+const TITLE = suite.name === 'tau' ? 'tau-bench suite' : 'Long suite'
 const DIR = suite.resultsDir
 const jsonl = (f: string) => (existsSync(f) ? readFileSync(f, 'utf8').trim().split('\n').filter(Boolean).map(l => JSON.parse(l)) : [])
 
 const all = jsonl(args.ledger ?? `${DIR}/ledger.jsonl`).map(r => LedgerRow.parse(r))
 const runId = args.run ?? all.map(r => r.runId).sort().at(-1)!
 const errors = jsonl(`${DIR}/errors.jsonl`).filter(e => e.runId === runId)
-const conds = ALL_CONDITIONS.filter(k => all.some(r => r.runId === runId && r.condition === k))
+// baselines (src/run-baselines.ts) are stored as conditions C8 and C9 of the same run
+const LABELS: Record<string, string> = { ...CONDITION_LABELS, ...BASELINE_LABELS }
+const conds = ([...ALL_CONDITIONS, ...BASELINE_CONDITIONS] as ConditionId[]).filter(k => all.some(r => r.runId === runId && r.condition === k))
 const cases = new Map([...new Set(all.map(r => r.caseId))].map(id => [id, Case.parse(JSON.parse(readFileSync(`${suite.casesDir}/${id}.json`, 'utf8')))]))
 
 // A case run that failed twice is dropped from every condition of that run. A run counts
@@ -48,7 +51,7 @@ const signed = (c: { point: number; lo: number; hi: number }) => {
 const num = (x: number) => (Number.isNaN(x) ? 'n/a' : Math.round(x).toLocaleString('en-US'))
 const pval = (p: number) => (p < 0.001 ? '< 0.001' : p.toFixed(3))
 const of = (xs: boolean[]) => (xs.length ? `${xs.filter(Boolean).length} of ${xs.length}` : 'n/a')
-const name = (k: ConditionId) => `${k} ${CONDITION_LABELS[k]}`
+const name = (k: ConditionId) => `${k} ${LABELS[k]}`
 const om = conds.filter(k => ['C4', 'C5', 'C6', 'C7'].includes(k))
 const price = (model: string) => PRICES[hostedId(model) ?? ''] ?? { input: 0, output: 0 }
 
@@ -57,7 +60,7 @@ const summary: Record<string, unknown> = { runId, primaryScorer: primary, runs: 
 
 // ---- main table ----
 const tokens = [...new Set(rows.map(r => r.threadTokens))]
-out.push(`### Long suite (${ids.length} cases, ${complete.length} run${complete.length === 1 ? '' : 's'}, scored by the ${primary} scorer)\n`)
+out.push(`### ${TITLE} (${ids.length} cases, ${complete.length} run${complete.length === 1 ? '' : 's'}, scored by the ${primary} scorer)\n`)
 out.push(`Threads of ${num(Math.min(...tokens))}-${num(Math.max(...tokens))} tokens (tokenx) and ${Math.min(...rows.map(r => r.sessionCount ?? 0))}-${Math.max(...rows.map(r => r.sessionCount ?? 0))} sessions. Agent ${rows[0]?.versions.actor}, Observer and Reflector ${rows[0]?.versions.observer}. C4 and C6 use OM's default thresholds (${num(OM_DEFAULTS.messageTokens)} / ${num(OM_DEFAULTS.observationTokens)}); C7 and C5 compress far more often (${num(OM_FREQUENT.messageTokens)} / ${num(OM_FREQUENT.observationTokens)}), a stress setting that stands in for a much longer thread.\n`)
 out.push('| Condition | Accuracy [95% CI] | Run SD | Silent failures | Abstained | Agent input tokens (median) | Latency (median) |')
 out.push('|---|---|---|---|---|---|---|')
@@ -78,6 +81,8 @@ const PLANNED: [ConditionId, ConditionId, string][] = [
   ['C5', 'C7', 'L4: pinned values vs plain, both under frequent compression'],
   ['C6', 'C4', 'L5: retrieval vs plain, both at default thresholds'],
   ['C3', 'C1', 'L6: semantic recall vs full context'],
+  ['C8' as ConditionId, 'C4', 'Rolling summary vs OM at default thresholds'],
+  ['C9' as ConditionId, 'C4', 'Mem0 vs OM at default thresholds'],
 ]
 const planned = PLANNED.filter(([a, b]) => conds.includes(a) && conds.includes(b))
 if (planned.length) {
@@ -183,14 +188,15 @@ if (errors.length) out.push(`\n${errors.length} case run${errors.length > 1 ? 's
 if (incomplete.length) out.push(`\nRun${incomplete.length > 1 ? 's' : ''} ${incomplete.join(', ')} did not finish (spend cap) and ${incomplete.length > 1 ? 'are' : 'is'} not in these tables.`)
 const costs = jsonl(`${DIR}/costs.jsonl`)
 const total = (f: string) => costs.reduce((a, c) => a + (c[f] ?? 0), 0)
-out.push(`\nAPI spend logged for the long suite, pilots included: $${(total('judgeUsd') + total('observerUsd') + total('actorUsd')).toFixed(2)} (Observer and Reflector $${total('observerUsd').toFixed(2)}, agent $${total('actorUsd').toFixed(2)}, judge $${total('judgeUsd').toFixed(2)}).`)
+out.push(`\nAPI spend logged for the ${suite.name} suite, pilots included: $${(total('judgeUsd') + total('observerUsd') + total('actorUsd')).toFixed(2)} (Observer and Reflector $${total('observerUsd').toFixed(2)}, agent $${total('actorUsd').toFixed(2)}, judge $${total('judgeUsd').toFixed(2)}).`)
 
 const md = out.join('\n')
 writeFileSync(`${DIR}/report.md`, md + '\n')
 writeFileSync(`${DIR}/summary.json`, JSON.stringify(summary, null, 2) + '\n')
 if (existsSync('README.md')) {
   const readme = readFileSync('README.md', 'utf8')
-  const re = /<!-- report-long:start -->[\s\S]*<!-- report-long:end -->/
-  if (re.test(readme)) writeFileSync('README.md', readme.replace(re, () => `<!-- report-long:start -->\n${md}\n<!-- report-long:end -->`))
+  const [open, close] = [`<!-- report-${suite.name}:start -->`, `<!-- report-${suite.name}:end -->`]
+  const [from, to] = [readme.indexOf(open), readme.indexOf(close)]
+  if (from !== -1 && to > from) writeFileSync('README.md', `${readme.slice(0, from)}${open}\n${md}\n${readme.slice(to)}`)
 }
 console.log(md)

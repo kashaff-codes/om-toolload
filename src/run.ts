@@ -16,12 +16,8 @@ import { Case, LedgerRow } from './schema.js'
 import { judgeLabel, judgeScorer, spend } from './scorers/judge.js'
 import { scoreExact, valuePresent } from './scorers/exact.js'
 import { RESOURCE, messageText, sessionMessages } from './seed.js'
-import { LONG, suite } from './suite.js'
-
-export const ACTOR_INSTRUCTIONS = `You are a customer support agent for an online electronics store.
-Answer the customer's question from what you remember of your earlier conversations with them, including the results of the order, shipment, customer and ticket lookups you ran then. You cannot run new lookups.
-Reply in one or two sentences. State the exact value first (IDs, tracking numbers, amounts, dates, addresses), copied exactly.
-If the answer is not in your memory, say "I don't know" instead of guessing.`
+import { ACTOR_INSTRUCTIONS } from './instructions.js'
+import { suite } from './suite.js'
 
 export const DRY_CASES = ['exact-001', 'multi-001', 'update-004', 'distractor-001', 'abstain-001']
 
@@ -37,6 +33,7 @@ const { values: args } = parseArgs({
     observer: { type: 'string' },
     ledger: { type: 'string', default: `${suite.resultsDir}/ledger.jsonl` },
     long: { type: 'boolean', default: false },
+    tau: { type: 'boolean', default: false },
     // hard stop on total API spend for this invocation (agent + Observer + judge), in USD
     cap: { type: 'string' },
     // cases run at once; hosted models only (a local GPU serves one request at a time)

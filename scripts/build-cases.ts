@@ -565,7 +565,7 @@ mkdirSync(suite.fixturesDir)
 function threadTokens(sessions: { turns: Turn[] }[]) {
   let tokens = 0, tools = 0
   for (const s of sessions) for (const t of s.turns) {
-    if (t.role === 'tool') { tools++; tokens += estimateTokenCount(JSON.stringify(fixtures.get(t.fixture)) + JSON.stringify(t.args)) }
+    if (t.role === 'tool') { tools++; tokens += estimateTokenCount(JSON.stringify(fixtures.get(t.fixture!)) + JSON.stringify(t.args)) }
     else tokens += estimateTokenCount(t.text)
   }
   return { tokens, tools }

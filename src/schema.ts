@@ -8,9 +8,12 @@ export const Turn = z.discriminatedUnion('role', [
   z.object({ role: z.literal('assistant'), text: z.string() }),
   z.object({
     role: z.literal('tool'),
-    name: z.enum(['getOrder', 'getShipment', 'getCustomer', 'searchTickets']),
+    name: z.string(),
     args: z.record(z.string(), z.unknown()),
-    fixture: z.string(),
+    // v1 and long suites: the name of a committed fixture file (one of the four mock tools)
+    fixture: z.string().optional(),
+    // tau suite: the tool's recorded result, inline
+    result: z.unknown().optional(),
   }),
 ])
 export type Turn = z.infer<typeof Turn>
@@ -45,6 +48,8 @@ export const Case = z.object({
   expected: Expected,
   distractors: z.array(z.string()),
   abstainIsCorrect: z.boolean(),
+  // tau suite: where each session came from
+  source: z.object({ dataset: z.string(), sessions: z.array(z.string()) }).optional(),
 })
 export type Case = z.infer<typeof Case>
 

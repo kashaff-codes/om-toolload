@@ -1,0 +1,35 @@
+{
+  "name": "mastra-pinned-values",
+  "version": "0.1.0",
+  "description": "Keep exact tool values (IDs, tracking numbers, amounts, addresses) in Mastra Observational Memory, and audit which ones a memory log has lost.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "@mastra/memory": ">=1.38.0"
+  },
+  "keywords": ["mastra", "observational-memory", "agent-memory", "ai-agents", "tool-calls", "evals"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kashaff-codes/om-toolload.git",
+    "directory": "packages/pinned-values"
+  },
+  "homepage": "https://github.com/kashaff-codes/om-toolload/tree/main/packages/pinned-values#readme"
+}
