@@ -17,6 +17,7 @@
     "bench:long": "tsx src/run.ts --long",
     "bench:fix": "tsx src/run.ts --conditions C5,C6",
     "report": "tsx src/report.ts",
+    "report:long": "tsx src/report-long.ts --long",
     "spike": "tsx scripts/spike.ts",
     "typecheck": "tsc",
     "test": "vitest run",
