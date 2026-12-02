@@ -17,7 +17,7 @@ Observational Memory compresses a long conversation into notes written by a mode
 npm install mastra-pinned-values
 ```
 
-Needs `@mastra/memory` 1.38 or later (the version that has `beforeReflection` and `afterReflection`).
+Tested with `@mastra/memory` 1.38.0. It needs a version whose `observationalMemory.hooks` accepts `beforeReflection` and `afterReflection`.
 
 ## Use
 
