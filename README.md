@@ -513,7 +513,8 @@ log no longer contains, with no model calls.
 
 Study 3's C5 is this package at its default settings. Study 2's C5 is an earlier inline
 version with a field list written for this repo's mock tools. Its README covers options
-and limits. It is not on npm yet.
+and limits. It is on npm: `npm install mastra-pinned-values`
+([npmjs.com/package/mastra-pinned-values](https://www.npmjs.com/package/mastra-pinned-values)).
 
 ## The demo agent
 
